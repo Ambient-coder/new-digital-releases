@@ -49,12 +49,17 @@ def build(films):
         if f.get("runtime"): m["runtime"] = f["runtime"]
         metas.append(m)
     save("films.json", films)
+    library = (ROOT / "catalog/movie/arthouse-library.json").exists()   # made by tmdb.py
+    catalogs = [{"type": "movie", "id": "arthouse-library", "name": "New Arthouse & International",
+                 "extra": [{"name": "skip"}]}] if library else []
+    catalogs.append({"type": "movie", "id": CATALOG_ID,
+                     "name": "Hand-picked New Releases" if library else "New Digital Releases"})
     save("manifest.json", {
-        "id": "io.github.ambient-coder.new-digital-releases", "version": "1.0.0",
+        "id": "io.github.ambient-coder.new-digital-releases", "version": "1.1.0" if library else "1.0.0",
         "name": "New Digital Releases",
-        "description": "Films newly available digitally, updated daily.",
-        "resources": ["catalog"], "types": ["movie"], "idPrefixes": ["tt"],
-        "catalogs": [{"type": "movie", "id": CATALOG_ID, "name": "New Digital Releases"}]})
+        "description": "Films newly available digitally, updated daily."
+                       + (" Uses the TMDB API but is not endorsed or certified by TMDB." if library else ""),
+        "resources": ["catalog"], "types": ["movie"], "idPrefixes": ["tt"], "catalogs": catalogs})
     save(f"catalog/movie/{CATALOG_ID}.json", {"metas": metas})
     print(f"{len(films)} films, {len(metas)} in catalog")
 
