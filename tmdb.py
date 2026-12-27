@@ -25,6 +25,9 @@ STUDIOS = {"Walt Disney Pictures", "Marvel Studios", "Lucasfilm Ltd.", "Pixar", 
            "Columbia Pictures", "Sony Pictures Animation", "TriStar Pictures", "Screen Gems", "Illumination",
            "DreamWorks Animation", "Amazon MGM Studios", "Metro-Goldwyn-Mayer", "Lionsgate", "Blumhouse Productions"}
 
+def stop(message):
+    print(f"::error title=Library::{message}"); sys.exit(1)
+
 def get(path, **params):
     key = os.environ["TMDB_API_KEY"].strip()
     headers = {"Accept": "application/json"}
@@ -36,12 +39,12 @@ def get(path, **params):
             with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=30) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:   # never print the URL: it may hold the key
-            if e.code == 401: sys.exit("TMDB refused the key (401). Check the TMDB_API_KEY secret.")
+            if e.code == 401: stop("TMDB refused the key (401). Check the TMDB_API_KEY secret.")
             if e.code == 404: return None
-            if e.code != 429 and e.code < 500: sys.exit(f"TMDB error {e.code} on {path}")
+            if e.code != 429 and e.code < 500: stop(f"TMDB error {e.code} on {path}")
         except (urllib.error.URLError, TimeoutError): pass
         time.sleep(2 ** attempt)
-    sys.exit(f"TMDB did not answer on {path}")
+    stop(f"TMDB did not answer on {path}")
 
 def candidates(today):
     base = {"with_release_type": 4, "release_date.gte": today - dt.timedelta(days=WINDOW_DAYS),
@@ -91,7 +94,7 @@ def write(metas):
 
 def main():
     if not os.environ.get("TMDB_API_KEY", "").strip():
-        sys.exit("No TMDB_API_KEY yet: add it under Settings > Secrets and variables > Actions.")
+        print("::notice title=Library::No TMDB_API_KEY secret yet, so nothing was built."); return
     today = dt.datetime.now(dt.timezone.utc).date()
     ids = candidates(today)
     detail = lambda i: get(f"movie/{i}", append_to_response="release_dates,external_ids,credits")
@@ -101,8 +104,8 @@ def main():
         first = judge(m, today)
         if first: kept[m["external_ids"]["imdb_id"]] = (first, m["popularity"], m)
     chosen = sorted(kept.values(), key=lambda t: t[:2], reverse=True)[:MAX_FILMS]
-    print(f"{len(ids)} candidates, {len(kept)} kept, {len(chosen)} listed")
-    if len(chosen) < 10: sys.exit("Suspiciously few films; keeping the previous library.")
+    print(f"::notice title=Library::{len(ids)} candidates, {len(kept)} kept, {len(chosen)} listed")
+    if len(chosen) < 10: stop("Suspiciously few films; keeping the previous library.")
     write([meta(m, first) for first, _, m in chosen])
     for first, _, m in chosen[:40]: print(first, m["original_language"], m["title"])
 
