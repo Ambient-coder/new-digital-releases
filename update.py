@@ -4,6 +4,8 @@
   update.py status                       accounts, seen post IDs, unmatched posts
   update.py add --imdb tt123 --title T --year 2026 --post URL [--director D] [--language L]
                 [--runtime "98 min"] [--letterboxd URL] [--description TEXT]
+  update.py backfill --imdb tt123 --title T --year 2026 --date 2026-09-01
+                                         older film whose post link is unknown (approximate date)
   update.py skip --post URL              post is not a film release
   update.py unmatched --post URL --text "..."   film not found yet; retry next run
   update.py build                        regenerate manifest + catalog
@@ -24,8 +26,14 @@ def post(url):
     if not m: sys.exit(f"bad post URL: {url}")
     return m[1], m[2]
 
+def when(f):
+    """Milliseconds: from the first post's ID, else from the approximate date of a backfilled film."""
+    if f["posts"]: return (int(post(f["posts"][0])[1]) >> 22) + 1288834974657
+    d = datetime.datetime.fromisoformat(f["date"]).replace(tzinfo=datetime.timezone.utc)
+    return int(d.timestamp() * 1000)
+
 def build(films):
-    films = sorted(films, key=lambda f: int(post(f["posts"][0])[1]), reverse=True)
+    films = sorted(films, key=when, reverse=True)
     metas = []
     for f in films[:MAX_CATALOG]:
         i = f["imdb"]
@@ -53,13 +61,22 @@ def main():
     a = s.add_parser("add")
     for r in ("imdb", "title", "year", "post"): a.add_argument("--" + r, required=True)
     for o in ("director", "language", "runtime", "letterboxd", "description"): a.add_argument("--" + o)
+    b = s.add_parser("backfill")
+    for r in ("imdb", "title", "year", "date"): b.add_argument("--" + r, required=True)
     s.add_parser("skip").add_argument("--post", required=True)
     u = s.add_parser("unmatched"); u.add_argument("--post", required=True); u.add_argument("--text", required=True)
     x = ap.parse_args()
     films, state = load("films.json", []), load("state.json", {"seen": {}, "unmatched": []})
     if x.c == "status":
         print(json.dumps({"accounts": load("accounts.json", []), **state}, ensure_ascii=False, indent=2)); return
-    if x.c != "build":
+    if x.c == "backfill":
+        if not re.fullmatch(r"tt\d{7,9}", x.imdb): sys.exit("bad IMDb id")
+        datetime.date.fromisoformat(x.date)
+        if any(f["imdb"] == x.imdb for f in films): print("already listed:", x.title)
+        else:
+            films.append({"imdb": x.imdb, "title": x.title, "year": int(x.year), "posts": [], "date": x.date,
+                          "added": datetime.date.today().isoformat()}); print("added:", x.title)
+    elif x.c != "build":
         handle, pid = post(x.post); handle = handle.lower()
         if x.c == "add":
             if not re.fullmatch(r"tt\d{7,9}", x.imdb): sys.exit("bad IMDb id")
