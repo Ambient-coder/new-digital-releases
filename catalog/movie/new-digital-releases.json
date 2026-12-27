@@ -1,0 +1,69 @@
+{
+  "metas": [
+    {
+      "id": "tt30324264",
+      "type": "movie",
+      "name": "Only Rebels Win",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt30324264/img",
+      "background": "https://images.metahub.space/background/medium/tt30324264/img",
+      "posterShape": "poster",
+      "director": [
+        "Danielle Arbid"
+      ],
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt38574284",
+      "type": "movie",
+      "name": "Snake",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38574284/img",
+      "background": "https://images.metahub.space/background/medium/tt38574284/img",
+      "posterShape": "poster",
+      "director": [
+        "Roberto De Paolis"
+      ],
+      "runtime": "93 min"
+    },
+    {
+      "id": "tt41240964",
+      "type": "movie",
+      "name": "Mr. Nelson, Did You Kill People?",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt41240964/img",
+      "background": "https://images.metahub.space/background/medium/tt41240964/img",
+      "posterShape": "poster",
+      "director": [
+        "Shinya Tsukamoto"
+      ],
+      "runtime": "116 min"
+    },
+    {
+      "id": "tt35603011",
+      "type": "movie",
+      "name": "Low Expectations",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt35603011/img",
+      "background": "https://images.metahub.space/background/medium/tt35603011/img",
+      "posterShape": "poster",
+      "director": [
+        "Eivind Landsvik"
+      ],
+      "runtime": "100 min"
+    },
+    {
+      "id": "tt37118301",
+      "type": "movie",
+      "name": "Minotaur",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt37118301/img",
+      "background": "https://images.metahub.space/background/medium/tt37118301/img",
+      "posterShape": "poster",
+      "director": [
+        "Andrey Zvyagintsev"
+      ],
+      "runtime": "142 min"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "io.github.ambient-coder.new-digital-releases",
+  "version": "1.0.0",
+  "name": "New Digital Releases",
+  "description": "Films newly available digitally, updated daily.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "new-digital-releases",
+      "name": "New Digital Releases"
+    }
+  ]
+}

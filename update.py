@@ -1,0 +1,83 @@
+#!/usr/bin/env python3
+"""Maintains the addon. Edit accounts.json by hand; everything else goes through here.
+
+  update.py status                       accounts, seen post IDs, unmatched posts
+  update.py add --imdb tt123 --title T --year 2026 --post URL [--director D] [--language L]
+                [--runtime "98 min"] [--letterboxd URL] [--description TEXT]
+  update.py skip --post URL              post is not a film release
+  update.py unmatched --post URL --text "..."   film not found yet; retry next run
+  update.py build                        regenerate manifest + catalog
+"""
+import argparse, datetime, json, pathlib, re, sys
+ROOT = pathlib.Path(__file__).resolve().parent
+CATALOG_ID, MAX_CATALOG = "new-digital-releases", 100
+
+def load(n, d):
+    p = ROOT / n
+    return json.loads(p.read_text("utf-8")) if p.exists() else d
+def save(n, v):
+    p = ROOT / n
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(v, ensure_ascii=False, indent=2) + "\n", "utf-8")
+def post(url):
+    m = re.fullmatch(r"https://x\.com/(\w{1,15})/status/(\d+)", url)
+    if not m: sys.exit(f"bad post URL: {url}")
+    return m[1], m[2]
+
+def build(films):
+    films = sorted(films, key=lambda f: int(post(f["posts"][0])[1]), reverse=True)
+    metas = []
+    for f in films[:MAX_CATALOG]:
+        i = f["imdb"]
+        m = {"id": i, "type": "movie", "name": f["title"], "releaseInfo": str(f["year"]),
+             "poster": f"https://images.metahub.space/poster/medium/{i}/img",
+             "background": f"https://images.metahub.space/background/medium/{i}/img",
+             "posterShape": "poster"}
+        if f.get("description"): m["description"] = f["description"]
+        if f.get("director"): m["director"] = [f["director"]]
+        if f.get("runtime"): m["runtime"] = f["runtime"]
+        metas.append(m)
+    save("films.json", films)
+    save("manifest.json", {
+        "id": "io.github.ambient-coder.new-digital-releases", "version": "1.0.0",
+        "name": "New Digital Releases",
+        "description": "Films newly available digitally, updated daily.",
+        "resources": ["catalog"], "types": ["movie"], "idPrefixes": ["tt"],
+        "catalogs": [{"type": "movie", "id": CATALOG_ID, "name": "New Digital Releases"}]})
+    save(f"catalog/movie/{CATALOG_ID}.json", {"metas": metas})
+    print(f"{len(films)} films, {len(metas)} in catalog")
+
+def main():
+    ap = argparse.ArgumentParser(); s = ap.add_subparsers(dest="c", required=True)
+    s.add_parser("status"); s.add_parser("build")
+    a = s.add_parser("add")
+    for r in ("imdb", "title", "year", "post"): a.add_argument("--" + r, required=True)
+    for o in ("director", "language", "runtime", "letterboxd", "description"): a.add_argument("--" + o)
+    s.add_parser("skip").add_argument("--post", required=True)
+    u = s.add_parser("unmatched"); u.add_argument("--post", required=True); u.add_argument("--text", required=True)
+    x = ap.parse_args()
+    films, state = load("films.json", []), load("state.json", {"seen": {}, "unmatched": []})
+    if x.c == "status":
+        print(json.dumps({"accounts": load("accounts.json", []), **state}, ensure_ascii=False, indent=2)); return
+    if x.c != "build":
+        handle, pid = post(x.post); handle = handle.lower()
+        if x.c == "add":
+            if not re.fullmatch(r"tt\d{7,9}", x.imdb): sys.exit("bad IMDb id")
+            if not re.fullmatch(r"\d{4}", x.year): sys.exit("bad year")
+            old = next((f for f in films if f["imdb"] == x.imdb), None)
+            if old:
+                if x.post not in old["posts"]: old["posts"].append(x.post)
+                print("already listed:", old["title"])
+            else:
+                f = {"imdb": x.imdb, "title": x.title, "year": int(x.year), "posts": [x.post],
+                     "added": datetime.date.today().isoformat()}
+                f.update({k: getattr(x, k) for k in ("director", "language", "runtime", "letterboxd", "description") if getattr(x, k)})
+                films.append(f); print("added:", x.title)
+        state["unmatched"] = [p for p in state["unmatched"] if p["post"] != x.post]
+        if x.c == "unmatched":
+            state["unmatched"].append({"post": x.post, "text": x.text})
+        seen = set(state["seen"].get(handle, [])) | {pid}
+        state["seen"][handle] = sorted(seen, key=int, reverse=True)[:200]
+        save("state.json", state)
+    build(films)
+main()
