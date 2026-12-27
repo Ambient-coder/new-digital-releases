@@ -1,8 +1,8 @@
 {
   "id": "io.github.ambient-coder.new-digital-releases",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "name": "New Digital Releases",
-  "description": "Films newly available digitally, updated daily.",
+  "description": "Arthouse and international films newly available digitally, updated daily. Uses the TMDB API but is not endorsed or certified by TMDB.",
   "resources": [
     "catalog"
   ],
@@ -16,7 +16,12 @@
     {
       "type": "movie",
       "id": "new-digital-releases",
-      "name": "New Digital Releases"
+      "name": "New Digital Releases",
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
     }
   ]
 }

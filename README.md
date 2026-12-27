@@ -11,7 +11,7 @@ handles to `accounts.json`. `films.json` holds every film; `update.py` rebuilds 
 
 ## Arthouse & international library
 
-`tmdb.py` runs daily on GitHub Actions and lists films first released digitally in the last
+Mixed into the same catalog as the films from X. `tmdb.py` runs daily on GitHub Actions and lists films first released digitally in the last
 6 months that premiered at a festival or are well-rated and not in English. The filters are at
 the top of the file. It needs a repository secret named `TMDB_API_KEY`.
 

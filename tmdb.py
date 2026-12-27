@@ -10,8 +10,7 @@ import concurrent.futures as cf, datetime as dt, json, os, pathlib, re, sys, tim
 import urllib.error, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent
-WINDOW_DAYS, MAX_FILMS, PAGE = 183, 300, 100
-CATALOG_ID = "arthouse-library"
+WINDOW_DAYS, MAX_FILMS = 183, 300
 MIN_RUNTIME = 60
 RATED_VOTES, RATED_AVERAGE = 40, 6.8        # the "well rated" route, non-English only
 MAX_BUDGET = 40_000_000
@@ -85,12 +84,9 @@ def meta(m, first):
     if m.get("backdrop_path"): x["background"] = f'https://image.tmdb.org/t/p/w1280{m["backdrop_path"]}'
     return x
 
-def write(metas):
-    folder = ROOT / "catalog/movie"; (folder / CATALOG_ID).mkdir(parents=True, exist_ok=True)
-    for old in (folder / CATALOG_ID).glob("skip=*.json"): old.unlink()
-    for n in range(0, max(len(metas), 1) + PAGE, PAGE):
-        p = folder / (f"{CATALOG_ID}/skip={n}.json" if n else f"{CATALOG_ID}.json")
-        p.write_text(json.dumps({"metas": metas[n:n + PAGE]}, ensure_ascii=False, indent=1) + "\n", "utf-8")
+def write(entries):
+    """library.json holds TMDB's films; update.py mixes them with the tweeted ones into the catalog."""
+    (ROOT / "library.json").write_text(json.dumps(entries, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
 def main():
     if not os.environ.get("TMDB_API_KEY", "").strip():
@@ -106,7 +102,7 @@ def main():
     chosen = sorted(kept.values(), key=lambda t: t[:2], reverse=True)[:MAX_FILMS]
     print(f"::notice title=Library::{len(ids)} candidates, {len(kept)} kept, {len(chosen)} listed")
     if len(chosen) < 10: stop("Suspiciously few films; keeping the previous library.")
-    write([meta(m, first) for first, _, m in chosen])
+    write([{"date": first, "meta": meta(m, first)} for first, _, m in chosen])
     for first, _, m in chosen[:40]: print(first, m["original_language"], m["title"])
 
 if __name__ == "__main__": main()

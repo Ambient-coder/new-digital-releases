@@ -12,7 +12,7 @@
 """
 import argparse, datetime, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent
-CATALOG_ID, MAX_CATALOG = "new-digital-releases", 100
+CATALOG_ID, MAX_CATALOG, PAGE = "new-digital-releases", 400, 100
 WINDOW_DAYS = 183  # the catalog shows only films released digitally in about the last 6 months
 
 def load(n, d):
@@ -27,18 +27,21 @@ def post(url):
     if not m: sys.exit(f"bad post URL: {url}")
     return m[1], m[2]
 
+def ms(day):
+    return int(datetime.datetime.fromisoformat(day).replace(tzinfo=datetime.timezone.utc).timestamp() * 1000)
+
 def when(f):
     """Milliseconds: from the first post's ID, else from the approximate date of a backfilled film."""
     if f["posts"]: return (int(post(f["posts"][0])[1]) >> 22) + 1288834974657
-    d = datetime.datetime.fromisoformat(f["date"]).replace(tzinfo=datetime.timezone.utc)
-    return int(d.timestamp() * 1000)
+    return ms(f["date"])
 
 def build(films):
     films = sorted(films, key=when, reverse=True)
     cutoff = (datetime.datetime.now(datetime.timezone.utc).timestamp() - WINDOW_DAYS * 86400) * 1000
     recent = [f for f in films if when(f) >= cutoff]
-    metas = []
-    for f in recent[:MAX_CATALOG]:
+    # Films from TMDB (library.json, made by tmdb.py); a film that is also tweeted appears once, dated by the tweet.
+    merged = {e["meta"]["id"]: (ms(e["date"]), e["meta"]) for e in load("library.json", []) if ms(e["date"]) >= cutoff}
+    for f in recent:
         i = f["imdb"]
         m = {"id": i, "type": "movie", "name": f["title"], "releaseInfo": str(f["year"]),
              "poster": f"https://images.metahub.space/poster/medium/{i}/img",
@@ -47,21 +50,21 @@ def build(films):
         if f.get("description"): m["description"] = f["description"]
         if f.get("director"): m["director"] = [f["director"]]
         if f.get("runtime"): m["runtime"] = f["runtime"]
-        metas.append(m)
+        merged[i] = (when(f), {**m, **merged[i][1]} if i in merged else m)
+    metas = [m for _, m in sorted(merged.values(), key=lambda t: t[0], reverse=True)][:MAX_CATALOG]
     save("films.json", films)
-    library = (ROOT / "catalog/movie/arthouse-library.json").exists()   # made by tmdb.py
-    catalogs = [{"type": "movie", "id": "arthouse-library", "name": "New Arthouse & International",
-                 "extra": [{"name": "skip"}]}] if library else []
-    catalogs.append({"type": "movie", "id": CATALOG_ID,
-                     "name": "Hand-picked New Releases" if library else "New Digital Releases"})
     save("manifest.json", {
-        "id": "io.github.ambient-coder.new-digital-releases", "version": "1.1.0" if library else "1.0.0",
+        "id": "io.github.ambient-coder.new-digital-releases", "version": "1.2.0",
         "name": "New Digital Releases",
-        "description": "Films newly available digitally, updated daily."
-                       + (" Uses the TMDB API but is not endorsed or certified by TMDB." if library else ""),
-        "resources": ["catalog"], "types": ["movie"], "idPrefixes": ["tt"], "catalogs": catalogs})
-    save(f"catalog/movie/{CATALOG_ID}.json", {"metas": metas})
-    print(f"{len(films)} films, {len(metas)} in catalog")
+        "description": "Arthouse and international films newly available digitally, updated daily. "
+                       "Uses the TMDB API but is not endorsed or certified by TMDB.",
+        "resources": ["catalog"], "types": ["movie"], "idPrefixes": ["tt"],
+        "catalogs": [{"type": "movie", "id": CATALOG_ID, "name": "New Digital Releases", "extra": [{"name": "skip"}]}]})
+    save(f"catalog/movie/{CATALOG_ID}.json", {"metas": metas[:PAGE]})
+    for old in (ROOT / "catalog/movie" / CATALOG_ID).glob("skip=*.json"): old.unlink()
+    for n in range(PAGE, len(metas) + PAGE, PAGE):          # further pages; the last one is empty or partial
+        save(f"catalog/movie/{CATALOG_ID}/skip={n}.json", {"metas": metas[n:n + PAGE]})
+    print(f"{len(films)} tweeted films, {len(metas)} in catalog")
 
 def main():
     ap = argparse.ArgumentParser(); s = ap.add_subparsers(dest="c", required=True)

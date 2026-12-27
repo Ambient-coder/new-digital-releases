@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["tmdb.py", ".github/workflows/library.yml"]
+    paths: ["tmdb.py", "update.py", ".github/workflows/library.yml"]
 permissions:
   contents: write
 concurrency: library
