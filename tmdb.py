@@ -3,8 +3,9 @@
 
 A film gets in when its FIRST digital release anywhere was in the last WINDOW_DAYS days, it is a
 feature with an IMDb ID, no big studio made it, and either
-  - it premiered at a film festival (TMDB notes this on premiere dates), or
-  - it is not in English and is well rated by enough people.
+  - it premiered at a major film festival (TMDB notes this on premiere dates), or
+  - it is not in English and is well liked, with a lower bar if a smaller festival showed it.
+Films that belong to a franchise are left out.
 """
 import concurrent.futures as cf, datetime as dt, json, os, pathlib, re, sys, time
 import urllib.error, urllib.parse, urllib.request
@@ -15,10 +16,16 @@ MIN_RUNTIME = 60
 RATED_VOTES, RATED_AVERAGE = 40, 6.8        # the "well rated" route, non-English only
 MAX_BUDGET = 40_000_000
 TV_MOVIE = 10770
-FESTIVAL = re.compile(r"festival|\bfest\b|festspiele|berlinale|cannes|venice|venezia|locarno|sundance|sxsw|tribeca|"
-                      r"rotterdam|iffr|\btiff\b|toronto|busan|\bbiff\b|karlovy|san sebasti|telluride|"
-                      r"quinzaine|un certain regard|semaine de la critique|visions du r|cph:?dox|idfa|"
-                      r"hot docs|fidmarseille|mostra|fespaco|marrakech|el gouna|tallinn|pöff", re.I)
+# Major festivals are enough by themselves; smaller ones only count for well-liked films not in English.
+MAJOR = re.compile(r"berlin|cannes|venice|venezia|biennale|locarno|sundance|sxsw|south by southwest|tribeca|"
+                   r"rotterdam|iffr|\btiff\b|toronto|busan|\bbiff\b|karlovy|san sebasti|donostia|telluride|"
+                   r"new york film|\bnyff\b|london film|\bbfi\b|quinzaine|directors.? fortnight|un certain regard|"
+                   r"semaine de la critique|critics.? week|visions du r|cph:?dox|idfa|hot docs|true/false|"
+                   r"fidmarseille|s[ãa]o paulo|fespaco|marrake|gouna|cairo|carthage|red sea|tallinn|p[öo]ff|"
+                   r"tokyo international|rome film|torino|annecy|g[öo]teborg|sarajevo|thessaloniki|mar del plata", re.I)
+FESTIVAL = re.compile(r"festival|\bfest\b|festspiele|mostra", re.I)
+SMALL_VOTES, SMALL_AVERAGE = 10, 6.3
+ACTION = 28
 STUDIOS = {"Walt Disney Pictures", "Marvel Studios", "Lucasfilm Ltd.", "Pixar", "20th Century Studios",
            "Warner Bros. Pictures", "New Line Cinema", "DC Studios", "Universal Pictures", "Paramount Pictures",
            "Columbia Pictures", "Sony Pictures Animation", "TriStar Pictures", "Screen Gems", "Illumination",
@@ -69,9 +76,14 @@ def judge(m, today):
     if (m.get("runtime") or 0) < MIN_RUNTIME or any(g["id"] == TV_MOVIE for g in m["genres"]): return None
     if (m.get("budget") or 0) > MAX_BUDGET: return None
     if STUDIOS & {c["name"] for c in m["production_companies"]}: return None
-    festival = any(r["type"] == 1 and FESTIVAL.search(r.get("note") or "") for r in dates)
-    rated = (m["original_language"] != "en" and m["vote_count"] >= RATED_VOTES and m["vote_average"] >= RATED_AVERAGE)
-    return first if festival or rated else None
+    if m.get("belongs_to_collection"): return None       # franchises and sequels
+    notes = [r.get("note") or "" for r in dates if r["type"] == 1]
+    if any(MAJOR.search(n) for n in notes): return first
+    if m["original_language"] == "en": return None
+    votes, average = m["vote_count"], m["vote_average"]
+    if any(FESTIVAL.search(n) for n in notes) and votes >= SMALL_VOTES and average >= SMALL_AVERAGE: return first
+    if votes >= RATED_VOTES and average >= RATED_AVERAGE and ACTION not in {g["id"] for g in m["genres"]}: return first
+    return None
 
 def meta(m, first):
     i = m["external_ids"]["imdb_id"]
