@@ -1,3 +1,1843 @@
 {
-  "metas": []
+  "metas": [
+    {
+      "id": "tt27802226",
+      "type": "movie",
+      "name": "Virginia Woolf's Night & Day",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "In 1910 London, an independent-minded young woman challenges her family’s expectations of marriage to pursue astronomy, questioning the restrictions of society, love, and tradition as she searches for a life of her own.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": "95 min",
+      "poster": "https://image.tmdb.org/t/p/w500/6psNzdIymhnN8KQggL4tiZRNIXg.jpg",
+      "director": [
+        "Tina Gharavi"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg"
+    },
+    {
+      "id": "tt39453578",
+      "type": "movie",
+      "name": "The Good Lawyer",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "After a courtroom overdose lands him in rehab, a lawyer has one week to save his career and prepare for his own trial, with the help of a dogged intern.",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "runtime": "121 min",
+      "poster": "https://image.tmdb.org/t/p/w500/rVkMvD7CpBueGmNIz2uVgluhTjS.jpg",
+      "director": [
+        "Tristan Séguéla"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fzlch1j1aVGJKI0GB6IdgbG5gpJ.jpg"
+    },
+    {
+      "id": "tt43515101",
+      "type": "movie",
+      "name": "All Wishes Come True!",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Eight grassroot mortals use their street smarts and hilarious schemes to defy powerful gods, earning their title as the Eight Immortals.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Crime"
+      ],
+      "runtime": "143 min",
+      "poster": "https://image.tmdb.org/t/p/w500/wJ9FLxq3Q6D4ve8TUepYsr0PL3p.jpg",
+      "director": [
+        "Mu Zhengyang"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/aazqIVNIqgRp3YwUNv5nEhdJE0T.jpg"
+    },
+    {
+      "id": "tt39602215",
+      "type": "movie",
+      "name": "The Samurai and the Prisoner",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "When Lord Murashige rises up against the tyrannical Oda, he finds himself besieged within the walls of his own castle. Isolated, he is confronted with a series of mysterious crimes that shatter the fragile order of his court, plunging the fortress into fear and suspicion. With Oda's army closing in and a traitor hiding among his ranks, Murashige is forced into an uneasy alliance with Kanbei, a brilliant and dangerous strategist held prisoner in the dungeon, as he must outwit his enemies and uncover the truth before time runs out.",
+      "genres": [
+        "Drama",
+        "History",
+        "Mystery"
+      ],
+      "runtime": "147 min",
+      "poster": "https://image.tmdb.org/t/p/w500/1GWVlPM1v6k84LsmDkfDzLlGf0O.jpg",
+      "director": [
+        "Kiyoshi Kurosawa"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dk1EJbIBFKByf1ZyoAIm0GNRnl4.jpg"
+    },
+    {
+      "id": "tt27041231",
+      "type": "movie",
+      "name": "Musk",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "235 min",
+      "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+      "director": [
+        "Alex Gibney"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg"
+    },
+    {
+      "id": "tt34385184",
+      "type": "movie",
+      "name": "Misty Green",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Years after her Hollywood breakthrough, a talented actress whose career has stalled fights for her second act.",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "runtime": "103 min",
+      "poster": "https://image.tmdb.org/t/p/w500/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg",
+      "director": [
+        "Chris Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vb8ynrTs7xp7gaEIplf0zcjJZeh.jpg"
+    },
+    {
+      "id": "tt43656794",
+      "type": "movie",
+      "name": "Making Marie Antoinette",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Eleanor Coppola turns her camera on her daughter, Sofia, as she shoots Marie Antoinette. Catching every detail of the behind-the-scenes and on-set action, Eleanor captures the feat of Sofia’s directing a landmark film aged 34, and muses on what it means for a mother to watch her daughter at work.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "86 min",
+      "poster": "https://image.tmdb.org/t/p/w500/1vt7dhpq5dYA5H5VDEf7IITMbSg.jpg",
+      "director": [
+        "Eleanor Coppola"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/x0jpUyJ5ETwRn5LmAKvDzEVHgb7.jpg"
+    },
+    {
+      "id": "tt36733913",
+      "type": "movie",
+      "name": "Everyone Is Lying to You for Money",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "With any and all things crypto being pushed by celebrities, influencers, and politicians alike, actor-turned-author and director Ben McKenzie decides to investigate. Leveraging his celebrity status to gain access to eager prospectors, McKenzie finds himself unraveling the loosely regulated world of cryptocurrency. This skeptical but evenhanded take on the present and future of what we consider money gives a firsthand account of the chaotic financial frontier of our time.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "90 min",
+      "poster": "https://image.tmdb.org/t/p/w500/oWr91tk4m8YS77sGY64Tg7KQsIb.jpg",
+      "director": [
+        "Ben McKenzie"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1zfDdIeGYSwLi7j1sL9HgEEL30V.jpg"
+    },
+    {
+      "id": "tt30958950",
+      "type": "movie",
+      "name": "Rob N Roll",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "description": "A fierce robber has plotted a major heist. But unfortunately, his plan was unintentionally foiled by two dispirited middle-aged best friends, and the stolen cash disappears.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": "98 min",
+      "poster": "https://image.tmdb.org/t/p/w500/3yZx8wV4YtrgJI6O0vPtDKIDXWh.jpg",
+      "director": [
+        "Albert Mak Kai-Kwong"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4NrQiY1xHPYoRcJh3KEsYid1aLK.jpg"
+    },
+    {
+      "id": "tt22080222",
+      "type": "movie",
+      "name": "Test Screening",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "description": "Oregon, 1982. Four teens suspect that a mysterious upcoming screening at their local cinema is the finale of the Star Wars trilogy, only to discover something far more sinister is taking place.",
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "runtime": "92 min",
+      "poster": "https://image.tmdb.org/t/p/w500/317H0pgNbwNl5cMsKrDCAfWTMAk.jpg",
+      "director": [
+        "Clark Baker"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oVEADQVaoRZawJ81NNSDDNpaGxb.jpg"
+    },
+    {
+      "id": "tt35489550",
+      "type": "movie",
+      "name": "Les Rêveurs",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "Elisabeth, an actress, leads writing workshops at Necker Hospital with teenagers experiencing severe psychological distress. Through her interactions with them, she revisits her own story: her institutionalization at age 14. Little by little, the memories resurface. And with them, the discovery of theater, which one day saved her.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": "106 min",
+      "poster": "https://image.tmdb.org/t/p/w500/6W6nKyFSOcHSX1qq4qDsOR8MaSM.jpg",
+      "director": [
+        "Isabelle Carré"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tMaAiX9Jrv5mj2Ozp7tG8xYp3Nk.jpg"
+    },
+    {
+      "id": "tt22185974",
+      "type": "movie",
+      "name": "Breaking Walls",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "In the late 1980s, in a working-class neighborhood on the outskirts of Bilbao, Basque Country, Spain. A girls' rhythmic gymnastics team has the opportunity to compete in a tournament in Berlin; but since the girls' mothers cannot take time off work, it is the fathers who must accompany them on the trip.",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": "88 min",
+      "poster": "https://image.tmdb.org/t/p/w500/g7gNjaRCkwgd3d6OpC4cRpkolh7.jpg",
+      "director": [
+        "Borja Cobeaga"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nEuYv9Tihw8pZrZufyhzNE2jRB.jpg"
+    },
+    {
+      "id": "tt37803364",
+      "type": "movie",
+      "name": "Possible Love",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "167 min",
+      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+      "director": [
+        "Lee Chang-dong"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg"
+    },
+    {
+      "id": "tt28833698",
+      "type": "movie",
+      "name": "Two to One",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "description": "After the fall of the Berlin Wall, a communist family discovers a bunker full of money soon to be worthless. With the help of their neighbors, they embark on a race against time to enter the capitalist world in style.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Crime",
+        "Romance"
+      ],
+      "runtime": "116 min",
+      "poster": "https://image.tmdb.org/t/p/w500/xsPzWqghFcKSgcts1Ixw5roLi5U.jpg",
+      "director": [
+        "Natja Brunckhorst"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kC1IdzVibYoLrAVrtky7sWI4kPx.jpg"
+    },
+    {
+      "id": "tt39163238",
+      "type": "movie",
+      "name": "When a Witness Recants",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "In 1983, author Ta-Nehisi Coates learned that a 14-year-old boy was murdered in his Baltimore middle school. Upon revisiting the case, he uncovers the truth: Three innocent teenagers were wrongfully convicted and spent 36 years in prison — creating a lasting impact on the accused, the witnesses, and their community.",
+      "genres": [
+        "Documentary",
+        "Animation"
+      ],
+      "runtime": "112 min",
+      "poster": "https://image.tmdb.org/t/p/w500/jWHwiwbLAjLCg9WZlE1eMKvV5Nr.jpg",
+      "director": [
+        "Dawn Porter"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zQO6OyZRA4cXWEU48eAKLs9rbjs.jpg"
+    },
+    {
+      "id": "tt39029729",
+      "type": "movie",
+      "name": "The Mouths",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Seeking a late-night thrill, four university friends visit a legendary cursed tree in a haunted cemetery. When one of them disappears and the others are haunted by terrifying visions of a ghostly woman, they discover some legends demand a deadly price. Feature-length adaptation of Sesuji's \"Kuchi ni Kansuru Ankēto\".",
+      "genres": [
+        "Horror"
+      ],
+      "runtime": "89 min",
+      "poster": "https://image.tmdb.org/t/p/w500/vfVg7yq8vmOndh8LkVtAoVnILX5.jpg",
+      "director": [
+        "Takashi Shimizu"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ueVTN8JbsgJmBDbt6y1lguzyPQA.jpg"
+    },
+    {
+      "id": "tt32192760",
+      "type": "movie",
+      "name": "A New Dawn",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "runtime": "75 min",
+      "poster": "https://image.tmdb.org/t/p/w500/4GafNuDJud38SeXWCBJjx2nJsa1.jpg",
+      "director": [
+        "Yoshitoshi Shinomiya"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/uuVLGMIIGwz9QbBlvDvGlfU5HkI.jpg"
+    },
+    {
+      "id": "tt32322281",
+      "type": "movie",
+      "name": "Fatherhood",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "Between 1979 and 2016, trans people in Norway were forced to undergo sterilisation, depriving them of their right to bear children. Kris has dreamed of becoming a father since kindergarten. Anticipating a euphoric pregnancy, he exudes a sage positivity despite past and present injustices. Together with Sindre and David, and their devoted families, Kris becomes a part of the resistance forging change",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "77 min",
+      "poster": "https://image.tmdb.org/t/p/w500/d45PbkfTJAUBo3qIRhCThLkKfqJ.jpg",
+      "director": [
+        "August B. Hanssen",
+        "Even Benestad"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6MwKuvIWs3PWFzCYNSy6Uldfqqz.jpg"
+    },
+    {
+      "id": "tt34206385",
+      "type": "movie",
+      "name": "Primetime",
+      "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+      "posterShape": "poster",
+      "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "runtime": "110 min",
+      "director": [
+        "Lance Oppenheim"
+      ]
+    },
+    {
+      "id": "tt10377864",
+      "type": "movie",
+      "name": "Beware Boiúna",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A medical mission deep in the Amazon becomes a desperate fight for survival when a colossal ancient predator awakens, turning the jungle into a deadly battleground where nature decides who lives and dies.",
+      "genres": [
+        "Adventure",
+        "Horror",
+        "Thriller"
+      ],
+      "runtime": "103 min",
+      "poster": "https://image.tmdb.org/t/p/w500/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
+      "director": [
+        "Mike P. Nelson"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lQNmDca1jbDtjo7WunEiqhWYtFA.jpg"
+    },
+    {
+      "id": "tt35856037",
+      "type": "movie",
+      "name": "Your Mother Your Mother Your Mother",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within.",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Action",
+        "Drama"
+      ],
+      "runtime": "112 min",
+      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+      "director": [
+        "Bassam Tariq"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg"
+    },
+    {
+      "id": "tt29714073",
+      "type": "movie",
+      "name": "Bad Apples",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A struggling primary school teacher is forced to take drastic action because of a foul-mouthed, violent student, and uncovers how her community will turn a blind eye to the most outrageous events to preserve harmony and their sense of safety.",
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "runtime": "100 min",
+      "poster": "https://image.tmdb.org/t/p/w500/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
+      "director": [
+        "Jonatan Etzler"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ybw7n7aXtAX7EELvo8McJDyOiFF.jpg"
+    },
+    {
+      "id": "tt39150234",
+      "type": "movie",
+      "name": "The History of Concrete",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete.",
+      "genres": [
+        "Documentary",
+        "Comedy"
+      ],
+      "runtime": "101 min",
+      "poster": "https://image.tmdb.org/t/p/w500/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
+      "director": [
+        "John Wilson"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8UN41ApS1BxhGLdU36IVfpQ6a4l.jpg"
+    },
+    {
+      "id": "tt30850718",
+      "type": "movie",
+      "name": "April X",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "When his twin sister April goes missing, Bax searches every corner of their futuristic, post-Soviet cityscape to find her, ultimately descending into madness.",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Science Fiction",
+        "Drama"
+      ],
+      "runtime": "92 min",
+      "poster": "https://image.tmdb.org/t/p/w500/Aqth7r2pr79YPYj6WPGDs23F4Wb.jpg",
+      "director": [
+        "Michel K. Parandi"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/e5HtlJjrEJDoRZOkM6UDXbSokH6.jpg"
+    },
+    {
+      "id": "tt33029532",
+      "type": "movie",
+      "name": "Dead Giveaway",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "Hungover Jill finds a dead stranger in her bed. Her morning gets worse: a bound man in her closet, unconscious roommate, and her friend at knifepoint. She must solve it all before her 3PM brunch.",
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Horror"
+      ],
+      "runtime": "87 min",
+      "poster": "https://image.tmdb.org/t/p/w500/qX6ne6m9L8T2uIpuLJINAasCH9l.jpg",
+      "director": [
+        "Ian Kimble"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kzHRMaWT8FxIvFMEHfBUwgb0F83.jpg"
+    },
+    {
+      "id": "tt34686688",
+      "type": "movie",
+      "name": "Marrow",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A Vodcast host declining in popularity receives the career opportunity of a lifetime when a mysterious stranger invites her into its dangerous world.",
+      "genres": [
+        "Horror"
+      ],
+      "runtime": "96 min",
+      "poster": "https://image.tmdb.org/t/p/w500/jBDIainOGJbpjiyCrfRgPvzpiia.jpg",
+      "director": [
+        "Mitch McLeod"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/i8lshiEJUto0ufc5e99tsQeU1iT.jpg"
+    },
+    {
+      "id": "tt37458193",
+      "type": "movie",
+      "name": "My Best Friend",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "When empty nest syndrome hits, two BFFs follow their teen daughters to Portugal and find love, fun and a whole new meaning of friendship along the way.",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": "125 min",
+      "poster": "https://image.tmdb.org/t/p/w500/wGfTFVeguXDXYrwPQ8QMFsaSK2M.jpg",
+      "director": [
+        "Susana Garcia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/q5IF3IHgKC4cQqQCp0VjllNkJp6.jpg"
+    },
+    {
+      "id": "tt27172706",
+      "type": "movie",
+      "name": "Bloodstained Ivory",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "In his final year of music school, an aspiring concert pianist goes to extreme lengths that slowly destroy his relationships and end in violence.",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": "116 min",
+      "poster": "https://image.tmdb.org/t/p/w500/bvatbJxHHeF0hFzhfQgqA4pbx4b.jpg",
+      "director": [
+        "Klein Haley"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5sC27aTYmaM1t8hIP46TS906RDM.jpg"
+    },
+    {
+      "id": "tt34717620",
+      "type": "movie",
+      "name": "The Incredible Snow Woman",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "Fired from her job, dumped by her partner, and in poor health, 46-year-old adventurer Coline Morel, a Far North specialist, sees her life falling apart. But \"The Incredible Snow Woman\" will attempt one last comeback.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": "111 min",
+      "poster": "https://image.tmdb.org/t/p/w500/i2bH7Wrca5JNUeDcVAsuxzGzWp4.jpg",
+      "director": [
+        "Sébastien Betbeder"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/yW2t0p43PgTjVZ6IqnIm58fq6fL.jpg"
+    },
+    {
+      "id": "tt29373684",
+      "type": "movie",
+      "name": "Hunting Matthew Nichols",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Twenty-three years after her brother mysteriously disappeared on Vancouver Island, a documentary filmmaker sets out to solve his missing person's case. When a disturbing piece of evidence is revealed, she comes to believe he might still be alive.",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "runtime": "89 min",
+      "poster": "https://image.tmdb.org/t/p/w500/d6I1mvnGUaU57kSFeXxNWlQB934.jpg",
+      "director": [
+        "Markian Tarasiuk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kOttC22G94ZxDdEcudcB3Lie94t.jpg"
+    },
+    {
+      "id": "tt37654454",
+      "type": "movie",
+      "name": "Boorman and the Devil",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Featuring commentary from surviving participants, as well as other filmmakers and critics, this documentary chronicles the career of director John Boorman and the tumultuous production of his film Exorcist II: The Heretic, exploring its critical and commercial failure, how it changed the industry, and the importance of risk-taking in art.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "112 min",
+      "poster": "https://image.tmdb.org/t/p/w500/4HJzmhP8iMzkIQ7cjr2zfIcReiK.jpg",
+      "director": [
+        "David Kittredge"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/igS7kqXk6KJX7pe3xOHsWfKrgmp.jpg"
+    },
+    {
+      "id": "tt37522541",
+      "type": "movie",
+      "name": "Apocalypse Z: New World",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Horror"
+      ],
+      "runtime": "96 min",
+      "poster": "https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
+      "director": [
+        "Carles Torrens"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg"
+    },
+    {
+      "id": "tt34339725",
+      "type": "movie",
+      "name": "Mirzapur: The Movie",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Akhandanand Tripathi sits on the throne of Mirzapur. Munna Tripathi is heir apparent. Rati Shankar Shukla is the rival from Jaunpur. And, Guddu and Bablu are the two brothers who came like a tornado and changed things irreversibly. And now comes a new claimant in town. Babban Babua, from the desert of Jaisalmer. A ruthless man who is power hungry.",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime": "197 min",
+      "poster": "https://image.tmdb.org/t/p/w500/tCyTNhOv8NB1iK3U95spJdCaQED.jpg",
+      "director": [
+        "Gurmmeet Singh"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nTkQBI8ldvPByIkxsemGxtKlr8E.jpg"
+    },
+    {
+      "id": "tt38488719",
+      "type": "movie",
+      "name": "SAKAMOTO DAYS",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "After getting married and having a daughter, a retired legendary hitman must protect his family when his past catches up to him.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": "129 min",
+      "poster": "https://image.tmdb.org/t/p/w500/8Q3G7ZWfHiNI3fdx0qZnnQ07GW0.jpg",
+      "director": [
+        "Yuichi Fukuda"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/cD3S6FZfCgNVpSdri7V7qQi17I3.jpg"
+    },
+    {
+      "id": "tt35453503",
+      "type": "movie",
+      "name": "Miss Mermaid",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Freshly divorced, Fanny, a thirty-something from Fécamp, has nothing left of her marriage but a sky-blue sofa, debts she refuses to pay, and an absolute determination never to 'start her life' with a man again. Despite her burning need for freedom, this cleaning lady finds herself stuck back at her parents' house.  That is, until the day she crosses paths with Anemone, a professional mermaid passing through the region. She decides to take the plunge and dive into the world of mermaiding.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": "91 min",
+      "poster": "https://image.tmdb.org/t/p/w500/mHOdJ7cKrASZvGli7GaXbDUSOdd.jpg",
+      "director": [
+        "Pauline Brunner",
+        "Marion Verlé"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/y3KBvJlbvaVO90YErdgiAlB4o16.jpg"
+    },
+    {
+      "id": "tt35856133",
+      "type": "movie",
+      "name": "De Gaulle: Liberté",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "While World War II is raging, General De Gaulle seeks to convince the world that the battle for France not lost. Reality seems determined to prove him wrong. Yet, little by little, resistance fighters, rebellious students and determined soldiers rise up. Their faith, audacity and thirst for freedom defy what history seemed to have written in advance.",
+      "genres": [
+        "History",
+        "Drama",
+        "War"
+      ],
+      "runtime": "159 min",
+      "poster": "https://image.tmdb.org/t/p/w500/297x0HIqSCp19pN9wlduK9PONRv.jpg",
+      "director": [
+        "Antonin Baudry"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xxV9AJ3n5izxUd88UduwroYqXZp.jpg"
+    },
+    {
+      "id": "tt32601650",
+      "type": "movie",
+      "name": "Disforia",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "Set in the near future against the backdrop of widespread looting and societal collapse, the couple formed by Esther and Tomás and their daughter Say move to their summer house so they can promptly sell it and then flee from their country to France, drawing attention from a ring of voyeurs of real-life torture streamed on the dark web.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "runtime": "82 min",
+      "poster": "https://image.tmdb.org/t/p/w500/49pzxbf1Eftz7wQZdVDVl8OM9bg.jpg",
+      "director": [
+        "Christopher Cartagena"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/gYumbUCWyUI6Mutgd7oILOCunk8.jpg"
+    },
+    {
+      "id": "tt33349694",
+      "type": "movie",
+      "name": "His Name Was Not Listed",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "June 21, 1941. Young lieutenant Kolya Pluzhnikov, having received an appointment to a permanent place of service, arrives in Brest. The crowded waiting rooms of the station and the crowd of people weighed down with luggage do not alarm the young man, filled with joyful hopes. Kolya hurries to the location of his unit - the Brest Fortress... The soldier does not have time to enlist in the personnel of the military, and at four in the morning artillery explosions are heard - the war has begun. He was not enlisted in the ranks of the military personnel of the Brest Fortress, but still took part in the first battle in his life, which lasted ten months.",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "runtime": "110 min",
+      "poster": "https://image.tmdb.org/t/p/w500/1g5glAnPYcxhgVhgTrEGYvckEuM.jpg",
+      "director": [
+        "Sergey Korotaev"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/iBHoaNjuPjXVMo8pkomgqAguKzK.jpg"
+    },
+    {
+      "id": "tt38072958",
+      "type": "movie",
+      "name": "Savage Prey",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "In the remote Scottish Highlands, a desperate mother searches for her missing son, finding herself trapped in a twisted struggle for survival.",
+      "genres": [
+        "Thriller"
+      ],
+      "runtime": "90 min",
+      "poster": "https://image.tmdb.org/t/p/w500/sw51DrxbE1PuJxiqfl3dsZHA3tX.jpg",
+      "director": [
+        "David Ryan Keith"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/aLKeC5KEC4YQEwyZcXOivHJHlq4.jpg"
+    },
+    {
+      "id": "tt37405791",
+      "type": "movie",
+      "name": "Hanging by a Wire",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "On a Tuesday morning in August 2023, a group of kids set off for school, climbing into a makeshift cable car for the journey across a mountain pass in northwest Pakistan. What happened next would make headlines around the world. Suddenly, 900 feet above the ground, two cables snapped, putting the teenagers in mortal danger.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "77 min",
+      "poster": "https://image.tmdb.org/t/p/w500/duZIrDULyk3PBIxoUmKXm3uqlBv.jpg",
+      "director": [
+        "Mohammed Naqvi"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/q90G7OV76xR7NOHu8m19iaudHO1.jpg"
+    },
+    {
+      "id": "tt37180686",
+      "type": "movie",
+      "name": "Drive - The Pretenders",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A young mechanic fakes an engagement with racing's most scandalous star — officially for his reputation, secretly for her own shot behind the wheel. But soon the lie threatens to destroy everything — including what's already become so much more than just a deal.",
+      "genres": [
+        "Romance",
+        "Thriller"
+      ],
+      "runtime": "103 min",
+      "poster": "https://image.tmdb.org/t/p/w500/s9syckECnUYhKePQ1A0DC0mFVZ9.jpg",
+      "director": [
+        "Sergej Moya"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/hbz4aeVsjnKb2HRoFbbr46Egh8y.jpg"
+    },
+    {
+      "id": "tt38589433",
+      "type": "movie",
+      "name": "Never After Dark",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A traveling psychic who helps lost souls cross over encounters a powerful entity at a remote house. While investigating its origins, she uncovers dark secrets and faces a deadly threat from an unexpected source.",
+      "genres": [
+        "Horror"
+      ],
+      "runtime": "105 min",
+      "poster": "https://image.tmdb.org/t/p/w500/jguB76QbAx6yExiOLIPvOaxW95b.jpg",
+      "director": [
+        "Dave Boyle"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/o73vpmtXq89bfSUMcAulLVN4TKP.jpg"
+    },
+    {
+      "id": "tt40210362",
+      "type": "movie",
+      "name": "The Last Temptation of Becky",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Now working as a field agent for the CIA, Becky is sent undercover to Poland to infiltrate a family of innkeepers running a tourist venture at The Wolf's Lair, Hitler's WWII bunker. After learning that the father, Wilhelm Reuss, is on a mission to bring about the Fourth Reich, Becky takes matters into her own hands.",
+      "genres": [
+        "Action",
+        "Horror",
+        "Thriller"
+      ],
+      "runtime": "89 min",
+      "poster": "https://image.tmdb.org/t/p/w500/nzSx9jiInWGWumMV1n1qyRqrpbq.jpg",
+      "director": [
+        "Jenn Wexler"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4IyYpwIUAkWE3CiUEg2YItc4mIv.jpg"
+    },
+    {
+      "id": "tt29005651",
+      "type": "movie",
+      "name": "Mariana's Trench",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "description": "Since her little brother Tim drowned in Trieste, Paula has lost the will to live. When she encounters old Helmut, a widower who wants to drive the ashes of his late wife to South Tyrol, she sees a way out – to go to Trieste and take her own life on Tim's birthday. But during the journey, an unexpected friendship develops with Helmut – and her lust for life is reborn.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Adventure"
+      ],
+      "runtime": "88 min",
+      "poster": "https://image.tmdb.org/t/p/w500/g8J1xb9F9WqVUv74cZJ5UDY0jaX.jpg",
+      "director": [
+        "Eileen Byrne"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/gAoOADuIfS5dx41GcFlhNeuJstT.jpg"
+    },
+    {
+      "id": "tt36187539",
+      "type": "movie",
+      "name": "The Rays and Shadows",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Jean and Otto, a French newspaperman and a young German Francophile, are fighting for peace in Europe. Jean’s daughter, Corinne, is launching a brilliant acting career in the film world, but war breaks out and France is occupied. The two friends have a major role to play in this new France. Jean becomes a big press baron and an ardent advocate of collaboration with the occupying forces, while Otto becomes the Reich’s ambassador in Paris. Corinne, meanwhile, finds herself thrown into the lion’s pit.",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "runtime": "199 min",
+      "poster": "https://image.tmdb.org/t/p/w500/cSWYnBFJroVGtf6QeDLAeqhojiS.jpg",
+      "director": [
+        "Xavier Giannoli"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lRi60HBL9fDd3MlouxJU0OUgR2j.jpg"
+    },
+    {
+      "id": "tt28784376",
+      "type": "movie",
+      "name": "Mum, I'm Alien Pregnant",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "When a messy underachiever accidentally gets alien-pregnant, she must overcome skeptical doctors, a useless baby daddy, and her oversharing mum in order to survive and reclaim her life.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Comedy"
+      ],
+      "runtime": "95 min",
+      "poster": "https://image.tmdb.org/t/p/w500/1UWjL6OnlZXAQev3ZTjn83ZCs59.jpg",
+      "director": [
+        "Jordan Mark Windsor",
+        "Sean Wallace"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/2ASkOyNYZvDs3M9xzKhckYmcRz4.jpg"
+    },
+    {
+      "id": "tt13609648",
+      "type": "movie",
+      "name": "Sense and Sensibility",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A charming, witty, and deeply relatable story of love and sisterhood.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": "132 min",
+      "poster": "https://image.tmdb.org/t/p/w500/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",
+      "director": [
+        "Georgia Oakley"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg"
+    },
+    {
+      "id": "tt32358390",
+      "type": "movie",
+      "name": "The Cycle",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "When police discover a corpse beside a crime scene, their only lead is the man's estranged daughter, who must unravel the secret her father thought he took to the grave.",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": "111 min",
+      "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
+      "director": [
+        "Jordan Downey"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bgHW6AJl2SdKzxglvf9tshXbI84.jpg"
+    },
+    {
+      "id": "tt36841161",
+      "type": "movie",
+      "name": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go awry when a wild beast appears in the woods.",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Comedy",
+        "Family"
+      ],
+      "runtime": "81 min",
+      "poster": "https://image.tmdb.org/t/p/w500/gayX49siwXf8eNs16rtk1fI91Ey.jpg",
+      "director": [
+        "Steve Cox",
+        "Matthew Walker"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg"
+    },
+    {
+      "id": "tt37961714",
+      "type": "movie",
+      "name": "Surviving Hurricane Otis",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Two estranged brothers struggle to survive Hurricane Otis in Acapulco, where their bond and courage turn adversity into hope.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "97 min",
+      "poster": "https://image.tmdb.org/t/p/w500/chZa8Jd9kSDj11bekGjwwotFPEw.jpg",
+      "director": [
+        "Jorge Michel Grau"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/cpNMIRCrDl0sxDL1tHBzfWi0UZC.jpg"
+    },
+    {
+      "id": "tt33998222",
+      "type": "movie",
+      "name": "Love Language",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "After a failed engagement, a woman discovers a talent for writing wedding vows, but her growing success and new romance are complicated when she’s hired to write vows for her former college flame’s wedding.",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "runtime": "104 min",
+      "poster": "https://image.tmdb.org/t/p/w500/sCQde3BSMpDgA1qpE0zzboFdwl0.jpg",
+      "director": [
+        "Joey Power"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/snrOynVdMOZVA8aCxOAK9kBRQLm.jpg"
+    },
+    {
+      "id": "tt21740488",
+      "type": "movie",
+      "name": "Junk",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "description": "It’s nighttime in LA: a pill-addled screenwriter struggles with writer’s block; across town, two young drifters with a lost dog search for their stolen car.",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": "99 min",
+      "poster": "https://image.tmdb.org/t/p/w500/2eZwRvxLENG4QmawVCR48LlT3xL.jpg",
+      "director": [
+        "Jack Begert"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nMr0MRxGQPQADYBM25RAwDQrk4B.jpg"
+    },
+    {
+      "id": "tt39162810",
+      "type": "movie",
+      "name": "Paralyzed by Hope: The Maria Bamford Story",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Blurring the line between performance and personal crisis, comedian Maria Bamford turns her mental health journey into material that’s riotously funny and ultimately inspiring. What emerges is a portrait of an artist transforming vulnerability into creative strength through honesty.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "116 min",
+      "poster": "https://image.tmdb.org/t/p/w500/waH2eiMaEW987JUTWyrj4x4d63k.jpg",
+      "director": [
+        "Judd Apatow",
+        "Neil Berkeley"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/toPLP3b8LfH7ix8w7dcrJ9mn5da.jpg"
+    },
+    {
+      "id": "tt20249852",
+      "type": "movie",
+      "name": "Motherwitch",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Cyprus, 1882: Eleni, an outcast painter, tries to resurrect her dead children but instead unleashes mythical creatures upon her village. Only by becoming a good mother to a talented, but abused child can she reverse the curse.",
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "runtime": "104 min",
+      "poster": "https://image.tmdb.org/t/p/w500/kiV9f4B5Pm1NnZsayqnMMoSJnpP.jpg",
+      "director": [
+        "Minos Papas"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fGF08UoyZevgPshHFQZ2n4KLtYx.jpg"
+    },
+    {
+      "id": "tt33772384",
+      "type": "movie",
+      "name": "Meteors",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "France's rural wasteland. Mika and Dan have big dreams but little luck. Cornered after another blunder by Dan, they end up working for Tony, their best friend, who's now the king of construction. Mika and Dan need to find a way out of here, a way out of trouble – simply a way out.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "107 min",
+      "poster": "https://image.tmdb.org/t/p/w500/1mekPmSL6jCKgMJE7SVhqVYkc0T.jpg",
+      "director": [
+        "Hubert Charuel"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5p6C2Hobsv03evXQbJY8czisQMi.jpg"
+    },
+    {
+      "id": "tt34379051",
+      "type": "movie",
+      "name": "By Any Means",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "In 1960s Mississippi, a young Black FBI agent is forced to partner with a notorious mafia hitman to investigate a wave of brutal civil rights murders.",
+      "genres": [
+        "Crime",
+        "History",
+        "Thriller"
+      ],
+      "runtime": "107 min",
+      "poster": "https://image.tmdb.org/t/p/w500/85CvGoeXAcSSWy6So2DRD8ItJAN.jpg",
+      "director": [
+        "Elegance Bratton"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ibinpckYUdPCp4XDo4UfyUBo5kQ.jpg"
+    },
+    {
+      "id": "tt43741215",
+      "type": "movie",
+      "name": "The Intern",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Ki-ho, a retiree with 37 years of experience, joins fashion start-up WOO22. A senior intern, he struggles with its digital, unconventional culture. Despite their differences, Ki-ho and Sun-woo, the start-up's young CEO, learn from each other and form an unexpected bond.",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "runtime": "132 min",
+      "poster": "https://image.tmdb.org/t/p/w500/pDJEuLTnzYMOPsvpyg3VRWilalp.jpg",
+      "director": [
+        "Kim Do-young"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3U0FvbKqf1Q8fUMWNSPxgfcRIyB.jpg"
+    },
+    {
+      "id": "tt36748956",
+      "type": "movie",
+      "name": "Steal This Story, Please!",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "New York-based independent investigative journalist Amy Goodman has been reporting from hotspots around the world for decades: from East Timor to Morocco, Nigeria, and Gaza, and closer to home during 9/11 and the Iraq War. Goodman and a small group of colleagues present the daily online, TV, and radio news program Democracy Now!, which has been on the air since 1996 with no government funding, thanks to contributions from donors, foundations, and news consumers.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "98 min",
+      "poster": "https://image.tmdb.org/t/p/w500/k2ErhhkdIcvdZpb0WbKhjBZWQi0.jpg",
+      "director": [
+        "Carl Deal",
+        "Tia Lessin"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3BJhWB2HAiMRbgYUEMA86Pf0By7.jpg"
+    },
+    {
+      "id": "tt31183235",
+      "type": "movie",
+      "name": "Furcy",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "In 1817, on Bourbon Island (Reunion Island), a compelling narrative unfolds.  Following the passing of his mother, the enslaved Furcy stumbles upon a letter of emancipation amidst her belongings – an unexpected key to his indirect liberation. Aided by the support of abolitionist prosecutor Gilbert Boucher, Furcy courageously embarks on a legal crusade against his master, Joseph Lory, in a bid to substantiate his claim to freedom.  This legal saga, marked by numerous twists and turns, spans almost three decades.  Furcy endures imprisonment and exile in Mauritius for a significant portion of this period. It is only in 1846 that he finally presents his case before the Royal Court of Paris.  Furcy’s triumph in the courtroom distinguishes him as one of the rare slaves in French history to achieve legal emancipation several years prior to the definitive abolition of slavery.",
+      "genres": [
+        "History",
+        "Drama"
+      ],
+      "runtime": "108 min",
+      "poster": "https://image.tmdb.org/t/p/w500/twes6EvoeDDvOObg1zGZ1kXz7Ue.jpg",
+      "director": [
+        "Abd Al Malik"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/f8LsBA4K1FRcBSRM5bUCxkbZAcO.jpg"
+    },
+    {
+      "id": "tt38263629",
+      "type": "movie",
+      "name": "Mag Mag",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "The revenge story of a woman whose partner is murdered by a ghost, and who will soon discover the true identity of the one she must avenge.",
+      "genres": [
+        "Horror"
+      ],
+      "runtime": "112 min",
+      "poster": "https://image.tmdb.org/t/p/w500/4XqjJ4iobn199K9Ox1rUREjV8lN.jpg",
+      "director": [
+        "Yuriyan Retriever"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/g01fDs0AeLU50yCy92jsxCCkEHN.jpg"
+    },
+    {
+      "id": "tt38266673",
+      "type": "movie",
+      "name": "Your Letter",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "A bullied girl transfers schools hoping for peace, but her past trauma isolates her-until she discovers a series of secret letters hidden around the school, leading her on a mysterious quest to uncover their sender's true intent.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Adventure",
+        "Drama"
+      ],
+      "runtime": "98 min",
+      "poster": "https://image.tmdb.org/t/p/w500/lC6PjARz6pq2kDpbnfkefytKf7O.jpg",
+      "director": [
+        "Kim Yong-hwan"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/thsAU92Ei2Nbm38ZdkvHI8xLaSc.jpg"
+    },
+    {
+      "id": "tt29703555",
+      "type": "movie",
+      "name": "Hallowarrior",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Pumpkin, the last girl on earth and sole survivor of a humanity-ending plague, scavenges the wasteland for supplies on the eve of Halloween. Pumpkin’s lonely holiday ritual is interrupted by the arrival of a savage gang of raiders at her doorstep, led by the fearsome Thalia. Outnumbered and armed with candy, wit and weapons, Pumpkin must ferociously fight back to survive the night.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "runtime": "80 min",
+      "poster": "https://image.tmdb.org/t/p/w500/kwbCAGU3yV06GLq9FZd6MVltWGo.jpg",
+      "director": [
+        "Ben Sottak"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/AhDipoeCX5rGckm4r7nLHR46VVZ.jpg"
+    },
+    {
+      "id": "tt37027309",
+      "type": "movie",
+      "name": "Therapy Done Right",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A psychoanalyst who's lost faith in traditional therapy crosses every boundary to help a blocked novelist in this cutting Argentine dark comedy.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": "97 min",
+      "poster": "https://image.tmdb.org/t/p/w500/2gJiHJYhPXQy4ovDD5ZvSjwYfMZ.jpg",
+      "director": [
+        "Hernán Goldfrid"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3eZQoaWm2cDE2QV02GUHUrWsxAC.jpg"
+    },
+    {
+      "id": "tt36271247",
+      "type": "movie",
+      "name": "Clean Hands",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Based on a true story, a veteran narcotics officer turned recovery advocate and his daughter, who struggles with addiction, confront the American drug crisis from opposing sides of the law while navigating their complicated family bond.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": "108 min",
+      "poster": "https://image.tmdb.org/t/p/w500/szIEtkFLOMsPX6AVQSfzalNEEDd.jpg",
+      "director": [
+        "Jake Allyn"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/py3XG3mFkdVMcw7VwfZ4HaXZIIU.jpg"
+    },
+    {
+      "id": "tt7782854",
+      "type": "movie",
+      "name": "Morena",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "description": "Anya and her beloved Yurko come to visit the girl’s parents in the Ukrainian Carpathian village in the summer. At the Ivan Kupala celebration, a local heartthrob named Ivanka, nicknamed Morena, puts her eye on and charms him. Strange and mystical events begin to happen to lovers after meeting with Morena. A conflict breaks out between girls – their relationship turns into a desperate war that leaves blood in their wake. This feud will forever change them.",
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "runtime": "106 min",
+      "poster": "https://image.tmdb.org/t/p/w500/dMDXK9H9cnYyeMlJuiJhoxhrASZ.jpg",
+      "director": [
+        "Serhii Aloshechkin"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zq74aDTrkQh7Zvo3QQL8VyFAJjZ.jpg"
+    },
+    {
+      "id": "tt39150035",
+      "type": "movie",
+      "name": "The Disciple: A Wu-Tang Fable",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "This documentary recounts Cilvaringz's unlikely rise from fan to Wu-Tang Clan fame — and how the infamous \"Once Upon a Time in Shaolin\" album came to be.",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "runtime": "105 min",
+      "poster": "https://image.tmdb.org/t/p/w500/fmPDyVkC6xcvTl0WQOWIwDE0z0S.jpg",
+      "director": [
+        "Joanna Natasegara"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vV3bRz9bDDtrDhBEiJKGVjcd1G5.jpg"
+    },
+    {
+      "id": "tt36508034",
+      "type": "movie",
+      "name": "The Children of the Resistance",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "During the German occupation of World War II, François, Eusèbe, and Lisa, three courageous children, embark on a secret adventure: resisting the Nazis in the heart of France. Through sabotage, hidden messages, and perilous escapes, they carry out clandestine actions right under the enemy's nose. Daring and friendship are their only weapons in the fight against injustice.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "History",
+        "Family"
+      ],
+      "runtime": "99 min",
+      "poster": "https://image.tmdb.org/t/p/w500/imsxGd3NaNzdOSZuRCUxDSOU9zU.jpg",
+      "director": [
+        "Christophe Barratier"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jfffiMPu7xzFbsds9PIUARw7LiQ.jpg"
+    },
+    {
+      "id": "tt6262770",
+      "type": "movie",
+      "name": "Tenzing",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A determined man embarks on a high-stakes quest—and defies seemingly impossible odds—to fulfill his dream of being the first to reach the summit of Mount Everest.",
+      "genres": [
+        "Drama",
+        "History",
+        "Adventure"
+      ],
+      "runtime": "126 min",
+      "poster": "https://image.tmdb.org/t/p/w500/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg",
+      "director": [
+        "Jennifer Peedom"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg"
+    },
+    {
+      "id": "tt32268992",
+      "type": "movie",
+      "name": "Sacrifice",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "At a glitzy Greek island charity gala, a down-on-his-luck movie star lands the heroic role of a lifetime when a volcanic doomsday cult takes him hostage.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Action"
+      ],
+      "runtime": "100 min",
+      "poster": "https://image.tmdb.org/t/p/w500/aq09lGYP1rK0tzse4dJRvYK87od.jpg",
+      "director": [
+        "Romain Gavras"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/12kgv64tdeBHGCtTsZAb7nNaJX5.jpg"
+    },
+    {
+      "id": "tt37284855",
+      "type": "movie",
+      "name": "All That We Never Were",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "19-year-old Leah navigates a coming-of-age journey in the wake of a tragic car accident that claims her parents. Relocated to a coastal town under the care of her brother’s best friend Axel, Leah grapples with grief, haunting nightmares and a fractured sense of self.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": "107 min",
+      "poster": "https://image.tmdb.org/t/p/w500/zqxIT48mWFsC4NSjGEHAcp1pjEo.jpg",
+      "director": [
+        "Jorge Alonso"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/liVDJBzSplrboMCykKydhaaR215.jpg"
+    },
+    {
+      "id": "tt32318707",
+      "type": "movie",
+      "name": "Adam's Sake",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "A head nurse defies hospital rules to let a mother stay with her malnourished son. As they navigate a complex crisis, the nurse's empathy proves just as vital to the boy's healing as medicine.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "78 min",
+      "poster": "https://image.tmdb.org/t/p/w500/2Gdj7NZht38M7BAAn1TbcEdbu5h.jpg",
+      "director": [
+        "Laura Wandel"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1pfkf2gOSmDpayNB9U81B69Vuz6.jpg"
+    },
+    {
+      "id": "tt32472708",
+      "type": "movie",
+      "name": "Sleepless City",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "La Cañada Real, on the outskirts of Madrid, is one of the largest illegal shanty towns in Europe. Tonino, a 15-year-old Roma boy, has always lived here with his family. With his best friend Bilal, they film the world around them using a mobile phone, inspired by the gypsy legends he hears at home. But everything falls apart when a notice of imminent eviction arrives at his home and he discovers that his best friend is leaving La Cañada for good. Tonino finds himself torn between the dream of a new life and his attachment to his family and roots.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "97 min",
+      "poster": "https://image.tmdb.org/t/p/w500/l2JNUcLimAYEhbHKLuRQ44LJJO1.jpg",
+      "director": [
+        "Guillermo Galoe"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/gPc45rItdIFMNM1H2EUALJqFCsX.jpg"
+    },
+    {
+      "id": "tt33571304",
+      "type": "movie",
+      "name": "Garuda: Dare to Dream",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A thirteen-year-old boy battling severe chronic asthma refuses to abandon his ambitions of joining the Indonesian National Youth Football Team, finding an extraordinary path to athletic rehabilitation through the intervention of a mystical Garuda entity and the strategic support of the head coach's daughter.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Family",
+        "Fantasy"
+      ],
+      "runtime": "78 min",
+      "poster": "https://image.tmdb.org/t/p/w500/lqK1P7iLrXnYdXoK2FLv8euV4RF.jpg",
+      "director": [
+        "Ronny Gani"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/yBLyPVE4WgkJCeqOT0iB4CR0J6R.jpg"
+    },
+    {
+      "id": "tt27977862",
+      "type": "movie",
+      "name": "Last Days",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "Determined to fulfill his life’s mission, 26-year-old John Allen Chau embarks on a dangerous adventure across the globe to convert the uncontacted tribe of North Sentinel Island to Christianity, while a detective from the Andaman Islands races to stop him before he does harm to himself or the tribe.",
+      "genres": [
+        "Drama",
+        "Action",
+        "Adventure"
+      ],
+      "runtime": "120 min",
+      "poster": "https://image.tmdb.org/t/p/w500/4m52P8ra8v01nkZHcHYMTwPCf8n.jpg",
+      "director": [
+        "Justin Lin"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9Wk2Uq8tpRad5peHws93L2wo60V.jpg"
+    },
+    {
+      "id": "tt37281055",
+      "type": "movie",
+      "name": "Buddy",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+      "genres": [
+        "Horror",
+        "Comedy",
+        "Fantasy",
+        "Mystery"
+      ],
+      "runtime": "96 min",
+      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "director": [
+        "Casper Kelly"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kghxBvN7f3vUt377yjO4ygbefYN.jpg"
+    },
+    {
+      "id": "tt37818327",
+      "type": "movie",
+      "name": "The Sun Never Sets",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "While on an unexpected break from her older, divorced boyfriend, a woman runs into her ex-partner, plunging her into a volatile love triangle that threatens to undo her life.",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "runtime": "103 min",
+      "poster": "https://image.tmdb.org/t/p/w500/hpzzGHyVN4nE0GzqoAu12ko6ER3.jpg",
+      "director": [
+        "Joe Swanberg"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ckDLzhqHG40CoNUwQWrAvzCYRIe.jpg"
+    },
+    {
+      "id": "tt35455708",
+      "type": "movie",
+      "name": "A Place for Her",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "At the Maison des Femmes, women victims of violence are cared for. Elsewhere, they are threatened, brutalized, raped, mutilated, their suffering ignored. Here, they are listened to, supported, helped and believed. Diane, Manon, Inès, Awa and the others will give them a helping hand until they can stand up again. As a team. Even if it means risking their own equilibrium.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "110 min",
+      "poster": "https://image.tmdb.org/t/p/w500/1CUXmCLU9DkZHH8w4w43ZvOdVTd.jpg",
+      "director": [
+        "Mélisa Godet"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6Ysw2aEUujGSIGve8x9y5uAFwZA.jpg"
+    },
+    {
+      "id": "tt32212403",
+      "type": "movie",
+      "name": "Sunny Dancer",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Reluctantly sent to a summer retreat for young cancer survivors, a teenager in remission unexpectedly finds deep connections and new beginnings among fellow campers.",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "runtime": "106 min",
+      "poster": "https://image.tmdb.org/t/p/w500/mXdejPfToSVFlEzv1QYoIh2N53e.jpg",
+      "director": [
+        "George Jaques"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/hRsl1RMijpUCtLH3nZzRMnTjFYl.jpg"
+    },
+    {
+      "id": "tt37694048",
+      "type": "movie",
+      "name": "New Group",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Ai is a high school girl who feels suffocated by social pressure, but finds it hard to fight going with the flow. One day, the people in her school inexplicably start to form a human pyramid. The principal and other teachers start to act weird and encourage taking part in it, and the various gymnastic formations start to spread and take over the whole town. Eventually only Ai and Yuu, a transfer student who finds it hard to fit in, are left to rebel against the conformity madness.",
+      "genres": [
+        "Science Fiction",
+        "Thriller",
+        "Horror"
+      ],
+      "runtime": "82 min",
+      "poster": "https://image.tmdb.org/t/p/w500/pGFwsjc8hybMa0EKeFrIJAs5k12.jpg",
+      "director": [
+        "Yûta Shimotsu"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/t8twfnytLPitdJzNVU1yjP4gjD7.jpg"
+    },
+    {
+      "id": "tt34966036",
+      "type": "movie",
+      "name": "Free Leonard Peltier",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "A new generation of activists fights to free American Indian Movement leader Leonard Peltier, who spent decades in prison for a disputed conviction.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "108 min",
+      "poster": "https://image.tmdb.org/t/p/w500/76TemyRRwyBfzHxrR9yxj83DMyv.jpg",
+      "director": [
+        "Jesse Short Bull",
+        "David France"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/qMBGmMch1TlYdtXXFuDFTesGP2L.jpg"
+    },
+    {
+      "id": "tt36150957",
+      "type": "movie",
+      "name": "Oasis: Don't Look Back in Anger",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Experience the meteoric rise of Oasis through rare footage and untold stories as the band reunites for Oasis Live '25, chronicling their journey from Manchester streets to global rock stardom.",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "runtime": "123 min",
+      "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+      "director": [
+        "Dylan Southern",
+        "Will Lovelace"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7Ud7QIJo21odjCaev6V4md9sK16.jpg"
+    },
+    {
+      "id": "tt43739386",
+      "type": "movie",
+      "name": "V/H/S/MIXTAPE",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "V/H/S/MIXTAPE cranks the volume on horror with a blood-soaked collection of cursed music videos, terrifying performances, and found footage. Press play. Pray it stops.",
+      "genres": [
+        "Horror",
+        "Music",
+        "Thriller"
+      ],
+      "runtime": "98 min",
+      "poster": "https://image.tmdb.org/t/p/w500/uS8yoiA6NfsuYeOTbVfpem8Ib9.jpg",
+      "director": [
+        "David Moreau",
+        "Renee Zhan",
+        "RZA",
+        "Ernest Dickerson",
+        "Flying Lotus",
+        "Tobias Forge"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/yIDZiYea2Bah1yLYz14jlC89WJ5.jpg"
+    },
+    {
+      "id": "tt37660515",
+      "type": "movie",
+      "name": "Barrio Triste",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "In the 1980s Medellín, Colombia, a group of disaffected teens documents their lives after stealing a TV reporter's camera.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Science Fiction"
+      ],
+      "runtime": "89 min",
+      "poster": "https://image.tmdb.org/t/p/w500/w2zymRakHhwKUnRCLPKrBiL8inL.jpg",
+      "director": [
+        "STILLZ"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9K1kTRBx58q3HqBrGKYe8p9n0uc.jpg"
+    },
+    {
+      "id": "tt39384300",
+      "type": "movie",
+      "name": "Less of a Stranger",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "As the leader of Polish rock band Lady Pank, Jan Borysewicz shapes a generation with his music, while a string of family tragedies shapes him.",
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "runtime": "120 min",
+      "poster": "https://image.tmdb.org/t/p/w500/cXCoJk9AzGzfOSNCRDnLhfhyJHD.jpg",
+      "director": [
+        "Kristoffer Rus"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kKoviQTDH6p9a37CfNoKscxMg4Z.jpg"
+    },
+    {
+      "id": "tt32268691",
+      "type": "movie",
+      "name": "Onslaught",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+      "genres": [
+        "Action",
+        "Horror",
+        "Thriller"
+      ],
+      "runtime": "92 min",
+      "poster": "https://image.tmdb.org/t/p/w500/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
+      "director": [
+        "Adam Wingard"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ewe8HWEMBpACziYjcDkNN7uUxa5.jpg"
+    },
+    {
+      "id": "tt32298494",
+      "type": "movie",
+      "name": "Late Fame",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "At the very end of the 1970s, post office worker Ed Saxberger wrote a book of poetry that nobody cared about. After an eager and flattering fan appears on his doorstep, Saxberger is beckoned into a coterie of young admirers who anoint him a rediscovered genius. The group of downtown bohemians is led by their \"tragic heroine,\" Gloria. Intoxicated by the attention, and Gloria's alluring presence, Saxberger gradually reckons with the authenticity of his newfound poetic circle.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "97 min",
+      "poster": "https://image.tmdb.org/t/p/w500/bcyXE0p4XmZUlcxvTDbvdG9lgsN.jpg",
+      "director": [
+        "Kent Jones"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vZtrJjhxMUhlnvdNd83nFJsWZsO.jpg"
+    },
+    {
+      "id": "tt35677630",
+      "type": "movie",
+      "name": "Crushed",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "A family’s faith and resilience are tested when their daughter is kidnapped, leading to an intense journey of discovery and justice.",
+      "genres": [
+        "Thriller"
+      ],
+      "runtime": "101 min",
+      "poster": "https://image.tmdb.org/t/p/w500/AguvTxDGg9bW1xzFbUSyK0cavmf.jpg",
+      "director": [
+        "Simon Rumley"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wYOmSXCLfKQU5hvkcs06KofEdfx.jpg"
+    },
+    {
+      "id": "tt39453404",
+      "type": "movie",
+      "name": "Schumacher ’94 – The Birth of a Legend",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Michael Schumacher's first World Championship win roars to life through personal interviews and archival footage of the legendary 1994 Formula 1 season.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "105 min",
+      "poster": "https://image.tmdb.org/t/p/w500/em19DrMkLSinf04NEhiRxTnVupI.jpg",
+      "director": [
+        "Christin Freitag"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8ADvnUHcEyt2247A1EL9WK4IdMI.jpg"
+    },
+    {
+      "id": "tt35682658",
+      "type": "movie",
+      "name": "Infirmary",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A guard vanished on his first night at an old psych hospital in 2023. His bodycam footage shows unexplainable incidents that continue to baffle investigators.",
+      "genres": [
+        "Horror"
+      ],
+      "runtime": "85 min",
+      "poster": "https://image.tmdb.org/t/p/w500/bHiAp8WWHgfUrJmRnoiw4URYGcq.jpg",
+      "director": [
+        "Nicholas Pineda"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/A6AjbZs37ZcglsEl5R2Y1Mzmg4p.jpg"
+    },
+    {
+      "id": "tt28553375",
+      "type": "movie",
+      "name": "De Gaulle: Résistance",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "June, 1940. France collapses and signs the armistice. In the midst of the chaos, one man refuses to give up. Alone against the odds, this unknown general flees to London to save what remains of freedom.",
+      "genres": [
+        "History",
+        "Drama",
+        "War"
+      ],
+      "runtime": "158 min",
+      "poster": "https://image.tmdb.org/t/p/w500/ylXQDz9eAQuC785UQaz5wum2GSe.jpg",
+      "director": [
+        "Antonin Baudry"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg"
+    },
+    {
+      "id": "tt39150288",
+      "type": "movie",
+      "name": "The Last First: Winter K2",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A historic race to become the first to summit K2 in winter unravels into tragedy, exposing how ambition, ego, and the pursuit of glory can be as dangerous as the mountain itself.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "98 min",
+      "poster": "https://image.tmdb.org/t/p/w500/97QpXbNNXj2eQ1MdmhFdGlU0jnW.jpg",
+      "director": [
+        "Amir Bar-Lev"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bZDG7ypci7shzYp7jCOW4d1UC8w.jpg"
+    },
+    {
+      "id": "tt37535100",
+      "type": "movie",
+      "name": "Bethlehem Kudumba Unit",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Ashley's homecoming from abroad takes an emotional turn when a wedding next door stirs memories of her first love, Justin.",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": "156 min",
+      "poster": "https://image.tmdb.org/t/p/w500/uaSZiH6yoGaVJcqzKtrfSkqDuHX.jpg",
+      "director": [
+        "Girish A. D."
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zms3m4kVz7RXmobU1B0nhrvUEmP.jpg"
+    },
+    {
+      "id": "tt40553620",
+      "type": "movie",
+      "name": "Midnight Girls",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Set in Nagoya, Japan, four Filipina entertainers form a sisterhood while facing the emotional cost of their jobs. Together, they must decide what they are truly willing to sacrifice for their dreams in a foreign land.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "104 min",
+      "poster": "https://image.tmdb.org/t/p/w500/fWVve8IToTcD2mL3KHXFfMqfpm3.jpg",
+      "director": [
+        "Irene Emma Villamor"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/gLzuU2MA1GrnFNDCFJxaJI8vn59.jpg"
+    },
+    {
+      "id": "tt41791573",
+      "type": "movie",
+      "name": "Dear You",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A debt-ridden grandson travels to Thailand to find the grandfather he believes abandoned their family, hoping the man behind years of qiaopi—overseas remittance and letter traditions—can help pay his debts. Instead, he uncovers a lifelong act of love and sacrifice.",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "runtime": "118 min",
+      "poster": "https://image.tmdb.org/t/p/w500/rjmhzdVS3Ia535pFawju857e2Na.jpg",
+      "director": [
+        "Lan Hongchun"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/uq6oeqeXTYPjiave6hpvvGSgSQ0.jpg"
+    },
+    {
+      "id": "tt35405429",
+      "type": "movie",
+      "name": "Chers parents",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A trio of siblings faces turmoil when their parents reveal they've won the lottery but refuse to share a cent, unraveling buried secrets, unspoken tensions, and deep-seated jealousy that shake the family to its core.",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": "86 min",
+      "poster": "https://image.tmdb.org/t/p/w500/rOYf8JDUsCI4EoHeS2p399Q9wyi.jpg",
+      "director": [
+        "Emmanuel Patron"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/n2fbbUv9zSqbjgawJKLpPw064YW.jpg"
+    },
+    {
+      "id": "tt29356163",
+      "type": "movie",
+      "name": "PAW Patrol: The Dino Movie",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family",
+        "Fantasy",
+        "Comedy"
+      ],
+      "runtime": "88 min",
+      "poster": "https://image.tmdb.org/t/p/w500/cxXSF4aY5N2cOGwaga5OnpPFHzk.jpg",
+      "director": [
+        "Cal Brunker"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg"
+    },
+    {
+      "id": "tt36983905",
+      "type": "movie",
+      "name": "The Uprising",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "As war and plague devastate 14th-century England, a humble peasant ignites a rebellion, uniting an army of commoners to defy the King’s might in a desperate fight for justice and survival.",
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "runtime": "128 min",
+      "poster": "https://image.tmdb.org/t/p/w500/7TUl15TOsIvndKlgMWTtLgtEzZP.jpg",
+      "director": [
+        "Paul Greengrass"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg"
+    },
+    {
+      "id": "tt36282134",
+      "type": "movie",
+      "name": "Mononoke the Movie: Chapter III - The Curse of the Serpent",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "When tragedy strikes within the walls of the Ōoku, twisted human passions and festering grudges spawn the Medicine Seller's most fearsome opponent yet.",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Mystery"
+      ],
+      "runtime": "88 min",
+      "poster": "https://image.tmdb.org/t/p/w500/nANxmUdcF2cyBNjBMeG1LaXnw0n.jpg",
+      "director": [
+        "Kenji Nakamura",
+        "Tomoaki Koshida"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5bMDrznr5P9GcClJF0OeE4NxZn9.jpg"
+    },
+    {
+      "id": "tt31852634",
+      "type": "movie",
+      "name": "Crossing Lines",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "Cairo, a reformed criminal, enjoys his new life as a gang exit counselor. When his nephew Hamza disappears, Cairo discovers he had secretly joined his former gang. Despite his pledge to avoid violence, frustration with the police's lack of action pushes Cairo to seek help from his former underworld connections. His investigation leads him into Copenhagen's criminal scene. Despite his efforts to avoid violence, his past instincts resurface.",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Action"
+      ],
+      "runtime": "103 min",
+      "poster": "https://image.tmdb.org/t/p/w500/y46hn6OvMtqLAUU6Gjn6g5IMwp1.jpg",
+      "director": [
+        "Jahfar Muataz"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/yXDHUjzIFUwKJ5YgisNUvxalfF2.jpg"
+    },
+    {
+      "id": "tt30834999",
+      "type": "movie",
+      "name": "Family",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "A 10-year-old girl begins to believe her parents are trying to kill her. Convinced a sinister spirit is to blame, she spirals into a haunting fantasy world that mirrors her deepest fears.",
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "runtime": "95 min",
+      "poster": "https://image.tmdb.org/t/p/w500/cTXGUz1Mle56A6vAK2GAf1j8Wtn.jpg",
+      "director": [
+        "Benjamin Finkel"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zC6PVkXlTKDhThohbLl2qycCcjI.jpg"
+    }
+  ]
 }
