@@ -13,6 +13,7 @@
 import argparse, datetime, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent
 CATALOG_ID, MAX_CATALOG = "new-digital-releases", 100
+WINDOW_DAYS = 183  # the catalog shows only films released digitally in about the last 6 months
 
 def load(n, d):
     p = ROOT / n
@@ -34,8 +35,10 @@ def when(f):
 
 def build(films):
     films = sorted(films, key=when, reverse=True)
+    cutoff = (datetime.datetime.now(datetime.timezone.utc).timestamp() - WINDOW_DAYS * 86400) * 1000
+    recent = [f for f in films if when(f) >= cutoff]
     metas = []
-    for f in films[:MAX_CATALOG]:
+    for f in recent[:MAX_CATALOG]:
         i = f["imdb"]
         m = {"id": i, "type": "movie", "name": f["title"], "releaseInfo": str(f["year"]),
              "poster": f"https://images.metahub.space/poster/medium/{i}/img",
