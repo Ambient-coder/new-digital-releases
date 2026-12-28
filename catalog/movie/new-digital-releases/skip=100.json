@@ -57,23 +57,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg"
     },
     {
-      "id": "tt37961714",
-      "type": "movie",
-      "name": "Surviving Hurricane Otis",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Two estranged brothers struggle to survive Hurricane Otis in Acapulco, where their bond and courage turn adversity into hope.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "97 min",
-      "poster": "https://image.tmdb.org/t/p/w500/chZa8Jd9kSDj11bekGjwwotFPEw.jpg",
-      "director": [
-        "Jorge Michel Grau"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/cpNMIRCrDl0sxDL1tHBzfWi0UZC.jpg"
-    },
-    {
       "id": "tt33998222",
       "type": "movie",
       "name": "Love Language",
@@ -90,6 +73,23 @@
         "Joey Power"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/snrOynVdMOZVA8aCxOAK9kBRQLm.jpg"
+    },
+    {
+      "id": "tt37961714",
+      "type": "movie",
+      "name": "Surviving Hurricane Otis",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Two estranged brothers struggle to survive Hurricane Otis in Acapulco, where their bond and courage turn adversity into hope.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "97 min",
+      "poster": "https://image.tmdb.org/t/p/w500/chZa8Jd9kSDj11bekGjwwotFPEw.jpg",
+      "director": [
+        "Jorge Michel Grau"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/cpNMIRCrDl0sxDL1tHBzfWi0UZC.jpg"
     },
     {
       "id": "tt21740488",
@@ -844,7 +844,7 @@
       "id": "tt34895535",
       "type": "movie",
       "name": "Nimrods",
-      "releaseInfo": "2026",
+      "releaseInfo": "2025",
       "posterShape": "poster",
       "description": "Three friends journey from Kansas City to Los Angeles, mistakenly believing that their band is opening for Green Day on New Year’s Eve.",
       "genres": [
