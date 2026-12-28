@@ -45,6 +45,15 @@
       ]
     },
     {
+      "id": "tt38686316",
+      "type": "movie",
+      "name": "Ghost Soldier",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
+      "background": "https://images.metahub.space/background/medium/tt38686316/img",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt35603011",
       "type": "movie",
       "name": "Low Expectations",
@@ -207,6 +216,8 @@
       "type": "movie",
       "name": "Club Kid",
       "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg",
       "posterShape": "poster",
       "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "genres": [
@@ -214,11 +225,9 @@
         "Comedy"
       ],
       "runtime": "122 min",
-      "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
       "director": [
         "Jordan Firstman"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg"
+      ]
     },
     {
       "id": "tt37042061",
@@ -236,6 +245,24 @@
         "Lawrence Wahba"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/6KASJGfs5bKPHbMeDHUWIQ2HQTB.jpg"
+    },
+    {
+      "id": "tt2321555",
+      "type": "movie",
+      "name": "The Cat in the Hat",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
+      "background": "https://images.metahub.space/background/medium/tt2321555/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt31179962",
+      "type": "movie",
+      "name": "Jimmy",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt31179962/img",
+      "background": "https://images.metahub.space/background/medium/tt31179962/img",
+      "posterShape": "poster"
     },
     {
       "id": "tt41593500",
@@ -311,6 +338,15 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt32569057",
+      "type": "movie",
+      "name": "Mother's Pride",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt32569057/img",
+      "background": "https://images.metahub.space/background/medium/tt32569057/img",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt32080771",
       "type": "movie",
       "name": "Kung Fu",
@@ -371,6 +407,8 @@
       "type": "movie",
       "name": "I Play Rocky",
       "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w500/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "posterShape": "poster",
       "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "genres": [
@@ -378,17 +416,17 @@
         "History"
       ],
       "runtime": "128 min",
-      "poster": "https://image.tmdb.org/t/p/w500/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
       "director": [
         "Peter Farrelly"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
+      ]
     },
     {
       "id": "tt34385689",
       "type": "movie",
       "name": "Paper Tiger",
       "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "posterShape": "poster",
       "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "genres": [
@@ -397,17 +435,17 @@
         "Thriller"
       ],
       "runtime": "115 min",
-      "poster": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
       "director": [
         "James Gray"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg"
+      ]
     },
     {
       "id": "tt36482679",
       "type": "movie",
       "name": "The Only Living Pickpocket in New York",
       "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w500/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
       "posterShape": "poster",
       "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
       "genres": [
@@ -416,17 +454,17 @@
         "Crime"
       ],
       "runtime": "89 min",
-      "poster": "https://image.tmdb.org/t/p/w500/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
       "director": [
         "Noah Segan"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg"
+      ]
     },
     {
       "id": "tt34374553",
       "type": "movie",
       "name": "Victorian Psycho",
       "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
       "posterShape": "poster",
       "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
       "genres": [
@@ -434,11 +472,9 @@
         "Thriller"
       ],
       "runtime": "102 min",
-      "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
       "director": [
         "Zachary Wigon"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg"
+      ]
     },
     {
       "id": "tt13652154",
@@ -495,6 +531,33 @@
         "Josef Kubota Wladyka"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/dEu8lwu4q6k3m8xOLxGJzYoxjix.jpg"
+    },
+    {
+      "id": "tt17055444",
+      "type": "movie",
+      "name": "Hershey",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt17055444/img",
+      "background": "https://images.metahub.space/background/medium/tt17055444/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38807532",
+      "type": "movie",
+      "name": "Batman: Knightfall Part 2: Knightquest",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38807532/img",
+      "background": "https://images.metahub.space/background/medium/tt38807532/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42192423",
+      "type": "movie",
+      "name": "You Can't Leave",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt42192423/img",
+      "background": "https://images.metahub.space/background/medium/tt42192423/img",
+      "posterShape": "poster"
     },
     {
       "id": "tt32020174",
@@ -628,131 +691,18 @@
       "type": "movie",
       "name": "Klara and the Sun",
       "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
       "posterShape": "poster",
-      "director": [
-        "Taika Waititi"
-      ],
-      "runtime": "116 min",
       "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
       "genres": [
         "Science Fiction",
         "Drama"
-      ]
-    },
-    {
-      "id": "tt2056785",
-      "type": "movie",
-      "name": "Wildwood",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
-      "background": "https://images.metahub.space/background/medium/tt2056785/img",
-      "posterShape": "poster",
-      "director": [
-        "Travis Knight"
       ],
-      "runtime": "132 min"
-    },
-    {
-      "id": "tt34890576",
-      "type": "movie",
-      "name": "Clayface",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34890576/img",
-      "background": "https://images.metahub.space/background/medium/tt34890576/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt35866986",
-      "type": "movie",
-      "name": "How to Rob a Bank",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
-      "background": "https://images.metahub.space/background/medium/tt35866986/img",
-      "posterShape": "poster",
+      "runtime": "116 min",
+      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
       "director": [
-        "David Leitch"
+        "Taika Waititi"
       ],
-      "runtime": "126 min"
-    },
-    {
-      "id": "tt35974872",
-      "type": "movie",
-      "name": "Gunman",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt35974872/img",
-      "background": "https://images.metahub.space/background/medium/tt35974872/img",
-      "posterShape": "poster",
-      "director": [
-        "Cris Tapia Marchiori"
-      ],
-      "runtime": "80 min"
-    },
-    {
-      "id": "tt34430279",
-      "type": "movie",
-      "name": "The Travel Companion",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt34430279/img",
-      "background": "https://images.metahub.space/background/medium/tt34430279/img",
-      "posterShape": "poster",
-      "director": [
-        "Travis Wood, Alex Mallis"
-      ],
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt36870674",
-      "type": "movie",
-      "name": "A Simple Soldier",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt36870674/img",
-      "background": "https://images.metahub.space/background/medium/tt36870674/img",
-      "posterShape": "poster",
-      "director": [
-        "Artem Ryzhykov, Juan Camilo Cruz"
-      ],
-      "runtime": "96 min"
-    },
-    {
-      "id": "tt10712788",
-      "type": "movie",
-      "name": "Fox Hunt",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt10712788/img",
-      "background": "https://images.metahub.space/background/medium/tt10712788/img",
-      "posterShape": "poster",
-      "director": [
-        "Leo Zhang"
-      ],
-      "runtime": "105 min"
-    },
-    {
-      "id": "tt0427340",
-      "type": "movie",
-      "name": "Masters of the Universe",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt0427340/img",
-      "background": "https://images.metahub.space/background/medium/tt0427340/img",
-      "posterShape": "poster",
-      "director": [
-        "Travis Knight"
-      ],
-      "runtime": "141 min"
-    },
-    {
-      "id": "tt10098420",
-      "type": "movie",
-      "name": "Drummer Boy",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt10098420/img",
-      "background": "https://images.metahub.space/background/medium/tt10098420/img",
-      "posterShape": "poster",
-      "director": [
-        "Ben Smallbone, Joel David Smallbone"
-      ],
-      "runtime": "129 min"
+      "background": "https://image.tmdb.org/t/p/w1280/hvOwnZAskObHN3jAffyXV1X1rg2.jpg"
     },
     {
       "id": "tt44766123",
@@ -970,6 +920,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/wfegr3ygaiVoajN6oazXVxpuj4F.jpg"
     },
     {
+      "id": "tt34890576",
+      "type": "movie",
+      "name": "Clayface",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34890576/img",
+      "background": "https://images.metahub.space/background/medium/tt34890576/img",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt34386754",
       "type": "movie",
       "name": "Once Upon a Time in the Middle East",
@@ -1027,18 +986,18 @@
       "type": "movie",
       "name": "You Can See Everything",
       "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
       "posterShape": "poster",
+      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "175 min",
+      "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
       "director": [
         "Nathan Fielder",
         "Lance Oppenheim"
       ],
-      "runtime": "175 min",
-      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "genres": [
-        "Documentary"
-      ]
+      "background": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg"
     },
     {
       "id": "tt35410859",
@@ -1198,167 +1157,19 @@
       "type": "movie",
       "name": "A Talent for Murder",
       "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w500/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
       "posterShape": "poster",
-      "director": [
-        "Anton Corbijn"
-      ],
-      "runtime": "106 min",
       "description": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
       "genres": [
         "Thriller",
         "Drama",
         "Crime"
-      ]
-    },
-    {
-      "id": "tt29703555",
-      "type": "movie",
-      "name": "Hallowarrior",
-      "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w500/kwbCAGU3yV06GLq9FZd6MVltWGo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AhDipoeCX5rGckm4r7nLHR46VVZ.jpg",
-      "posterShape": "poster",
-      "director": [
-        "Ben Sottak"
       ],
-      "runtime": "80 min",
-      "description": "Pumpkin, the last girl on earth and sole survivor of a humanity-ending plague, scavenges the wasteland for supplies on the eve of Halloween. Pumpkin’s lonely holiday ritual is interrupted by the arrival of a savage gang of raiders at her doorstep, led by the fearsome Thalia. Outnumbered and armed with candy, wit and weapons, Pumpkin must ferociously fight back to survive the night.",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt33764258",
-      "type": "movie",
-      "name": "The Odyssey",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
-      "background": "https://images.metahub.space/background/medium/tt33764258/img",
-      "posterShape": "poster",
+      "runtime": "106 min",
+      "poster": "https://image.tmdb.org/t/p/w500/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
       "director": [
-        "Christopher Nolan"
+        "Anton Corbijn"
       ],
-      "runtime": "172 min"
-    },
-    {
-      "id": "tt37263549",
-      "type": "movie",
-      "name": "Take Me Home",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37263549/img",
-      "background": "https://images.metahub.space/background/medium/tt37263549/img",
-      "posterShape": "poster",
-      "director": [
-        "Liz Sargent"
-      ],
-      "runtime": "99 min"
-    },
-    {
-      "id": "tt33184695",
-      "type": "movie",
-      "name": "Rolling Loud: The Movie",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33184695/img",
-      "background": "https://images.metahub.space/background/medium/tt33184695/img",
-      "posterShape": "poster",
-      "director": [
-        "Jeremy Garelick"
-      ],
-      "runtime": "95 min"
-    },
-    {
-      "id": "tt29870331",
-      "type": "movie",
-      "name": "Appofeniacs",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt29870331/img",
-      "background": "https://images.metahub.space/background/medium/tt29870331/img",
-      "posterShape": "poster",
-      "director": [
-        "Chris Marrs Piliero"
-      ],
-      "runtime": "89 min"
-    },
-    {
-      "id": "tt33306263",
-      "type": "movie",
-      "name": "Lucid",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt33306263/img",
-      "background": "https://images.metahub.space/background/medium/tt33306263/img",
-      "posterShape": "poster",
-      "director": [
-        "Ramsey Fendall, Deanna Milligan"
-      ],
-      "runtime": "108 min"
-    },
-    {
-      "id": "tt29256561",
-      "type": "movie",
-      "name": "The Beast",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt29256561/img",
-      "background": "https://images.metahub.space/background/medium/tt29256561/img",
-      "posterShape": "poster",
-      "director": [
-        "Renny Harlin"
-      ],
-      "runtime": "99 min"
-    },
-    {
-      "id": "tt39637432",
-      "type": "movie",
-      "name": "Manhood",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt39637432/img",
-      "background": "https://images.metahub.space/background/medium/tt39637432/img",
-      "posterShape": "poster",
-      "director": [
-        "Daniel Lombroso"
-      ],
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt27803347",
-      "type": "movie",
-      "name": "The Optimist",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt27803347/img",
-      "background": "https://images.metahub.space/background/medium/tt27803347/img",
-      "posterShape": "poster",
-      "director": [
-        "Finn Taylor"
-      ],
-      "runtime": "102 min"
-    },
-    {
-      "id": "tt42643242",
-      "type": "movie",
-      "name": "The Influencer Project",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt42643242/img",
-      "background": "https://images.metahub.space/background/medium/tt42643242/img",
-      "posterShape": "poster",
-      "director": [
-        "Mike Nybroe"
-      ],
-      "runtime": "95 min"
-    },
-    {
-      "id": "tt34570050",
-      "type": "movie",
-      "name": "Long Haired Businessmen",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34570050/img",
-      "background": "https://images.metahub.space/background/medium/tt34570050/img",
-      "posterShape": "poster",
-      "director": [
-        "Scott Gairdner"
-      ],
-      "runtime": "82 min"
+      "background": "https://image.tmdb.org/t/p/w1280/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg"
     },
     {
       "id": "tt27739255",
@@ -1619,22 +1430,241 @@
       "background": "https://image.tmdb.org/t/p/w1280/fzlch1j1aVGJKI0GB6IdgbG5gpJ.jpg"
     },
     {
+      "id": "tt43515101",
+      "type": "movie",
+      "name": "All Wishes Come True!",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Eight grassroot mortals use their street smarts and hilarious schemes to defy powerful gods, earning their title as the Eight Immortals.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Crime"
+      ],
+      "runtime": "143 min",
+      "poster": "https://image.tmdb.org/t/p/w500/wJ9FLxq3Q6D4ve8TUepYsr0PL3p.jpg",
+      "director": [
+        "Mu Zhengyang"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/aazqIVNIqgRp3YwUNv5nEhdJE0T.jpg"
+    },
+    {
+      "id": "tt27041231",
+      "type": "movie",
+      "name": "Musk",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "235 min",
+      "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+      "director": [
+        "Alex Gibney"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg"
+    },
+    {
+      "id": "tt39602215",
+      "type": "movie",
+      "name": "The Samurai and the Prisoner",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "When Lord Murashige rises up against the tyrannical Oda, he finds himself besieged within the walls of his own castle. Isolated, he is confronted with a series of mysterious crimes that shatter the fragile order of his court, plunging the fortress into fear and suspicion. With Oda's army closing in and a traitor hiding among his ranks, Murashige is forced into an uneasy alliance with Kanbei, a brilliant and dangerous strategist held prisoner in the dungeon, as he must outwit his enemies and uncover the truth before time runs out.",
+      "genres": [
+        "Drama",
+        "History",
+        "Mystery"
+      ],
+      "runtime": "147 min",
+      "poster": "https://image.tmdb.org/t/p/w500/1GWVlPM1v6k84LsmDkfDzLlGf0O.jpg",
+      "director": [
+        "Kiyoshi Kurosawa"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dk1EJbIBFKByf1ZyoAIm0GNRnl4.jpg"
+    },
+    {
       "id": "tt34385184",
       "type": "movie",
       "name": "Misty Green",
       "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w500/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vb8ynrTs7xp7gaEIplf0zcjJZeh.jpg",
       "posterShape": "poster",
-      "director": [
-        "Chris Rock"
-      ],
-      "runtime": "103 min",
       "description": "Years after her Hollywood breakthrough, a talented actress whose career has stalled fights for her second act.",
       "genres": [
         "Drama",
         "Comedy"
+      ],
+      "runtime": "103 min",
+      "poster": "https://image.tmdb.org/t/p/w500/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg",
+      "director": [
+        "Chris Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vb8ynrTs7xp7gaEIplf0zcjJZeh.jpg"
+    },
+    {
+      "id": "tt43656794",
+      "type": "movie",
+      "name": "Making Marie Antoinette",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Eleanor Coppola turns her camera on her daughter, Sofia, as she shoots Marie Antoinette. Catching every detail of the behind-the-scenes and on-set action, Eleanor captures the feat of Sofia’s directing a landmark film aged 34, and muses on what it means for a mother to watch her daughter at work.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "86 min",
+      "poster": "https://image.tmdb.org/t/p/w500/1vt7dhpq5dYA5H5VDEf7IITMbSg.jpg",
+      "director": [
+        "Eleanor Coppola"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/x0jpUyJ5ETwRn5LmAKvDzEVHgb7.jpg"
+    },
+    {
+      "id": "tt36733913",
+      "type": "movie",
+      "name": "Everyone Is Lying to You for Money",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "With any and all things crypto being pushed by celebrities, influencers, and politicians alike, actor-turned-author and director Ben McKenzie decides to investigate. Leveraging his celebrity status to gain access to eager prospectors, McKenzie finds himself unraveling the loosely regulated world of cryptocurrency. This skeptical but evenhanded take on the present and future of what we consider money gives a firsthand account of the chaotic financial frontier of our time.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "90 min",
+      "poster": "https://image.tmdb.org/t/p/w500/oWr91tk4m8YS77sGY64Tg7KQsIb.jpg",
+      "director": [
+        "Ben McKenzie"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1zfDdIeGYSwLi7j1sL9HgEEL30V.jpg"
+    },
+    {
+      "id": "tt35489550",
+      "type": "movie",
+      "name": "Les Rêveurs",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "Elisabeth, an actress, leads writing workshops at Necker Hospital with teenagers experiencing severe psychological distress. Through her interactions with them, she revisits her own story: her institutionalization at age 14. Little by little, the memories resurface. And with them, the discovery of theater, which one day saved her.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": "106 min",
+      "poster": "https://image.tmdb.org/t/p/w500/6W6nKyFSOcHSX1qq4qDsOR8MaSM.jpg",
+      "director": [
+        "Isabelle Carré"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tMaAiX9Jrv5mj2Ozp7tG8xYp3Nk.jpg"
+    },
+    {
+      "id": "tt37803364",
+      "type": "movie",
+      "name": "Possible Love",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Documentary filmmaker Ye-ji and her wealthy husband Sang-woo cross paths with Ho-seok, a laid-off, traumatized striker, and his wife, Mi-ok. As filming pulls them together, socioeconomic imbalances and unspoken tensions put both marriages to the test.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "167 min",
+      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+      "director": [
+        "Lee Chang-dong"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg"
+    },
+    {
+      "id": "tt39163238",
+      "type": "movie",
+      "name": "When a Witness Recants",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "In 1983, author Ta-Nehisi Coates learned that a 14-year-old boy was murdered in his Baltimore middle school. Upon revisiting the case, he uncovers the truth: Three innocent teenagers were wrongfully convicted and spent 36 years in prison — creating a lasting impact on the accused, the witnesses, and their community.",
+      "genres": [
+        "Documentary",
+        "Animation"
+      ],
+      "runtime": "112 min",
+      "poster": "https://image.tmdb.org/t/p/w500/jWHwiwbLAjLCg9WZlE1eMKvV5Nr.jpg",
+      "director": [
+        "Dawn Porter"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zQO6OyZRA4cXWEU48eAKLs9rbjs.jpg"
+    },
+    {
+      "id": "tt32192760",
+      "type": "movie",
+      "name": "A New Dawn",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "runtime": "75 min",
+      "poster": "https://image.tmdb.org/t/p/w500/4GafNuDJud38SeXWCBJjx2nJsa1.jpg",
+      "director": [
+        "Yoshitoshi Shinomiya"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/uuVLGMIIGwz9QbBlvDvGlfU5HkI.jpg"
+    },
+    {
+      "id": "tt32322281",
+      "type": "movie",
+      "name": "Fatherhood",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "Between 1979 and 2016, trans people in Norway were forced to undergo sterilisation, depriving them of their right to bear children. Kris has dreamed of becoming a father since kindergarten. Anticipating a euphoric pregnancy, he exudes a sage positivity despite past and present injustices. Together with Sindre and David, and their devoted families, Kris becomes a part of the resistance forging change",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "77 min",
+      "poster": "https://image.tmdb.org/t/p/w500/d45PbkfTJAUBo3qIRhCThLkKfqJ.jpg",
+      "director": [
+        "August B. Hanssen",
+        "Even Benestad"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6MwKuvIWs3PWFzCYNSy6Uldfqqz.jpg"
+    },
+    {
+      "id": "tt34206385",
+      "type": "movie",
+      "name": "Primetime",
+      "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+      "posterShape": "poster",
+      "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "runtime": "110 min",
+      "director": [
+        "Lance Oppenheim"
       ]
+    },
+    {
+      "id": "tt35856037",
+      "type": "movie",
+      "name": "Your Mother Your Mother Your Mother",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within.",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Action",
+        "Drama"
+      ],
+      "runtime": "112 min",
+      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+      "director": [
+        "Bassam Tariq"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg"
     }
   ]
 }

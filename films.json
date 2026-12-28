@@ -40,6 +40,14 @@
     "letterboxd": "https://letterboxd.com/film/mr-nelson-did-you-kill-people/"
   },
   {
+    "imdb": "tt38686316",
+    "title": "Ghost Soldier",
+    "year": 2026,
+    "posts": [],
+    "date": "2026-12-26",
+    "added": "2026-12-28"
+  },
+  {
     "imdb": "tt35603011",
     "title": "Low Expectations",
     "year": 2026,
@@ -64,6 +72,30 @@
     "language": "Russian",
     "runtime": "142 min",
     "letterboxd": "https://letterboxd.com/film/minotaur-2026/"
+  },
+  {
+    "imdb": "tt2321555",
+    "title": "The Cat in the Hat",
+    "year": 2026,
+    "posts": [],
+    "date": "2026-12-22",
+    "added": "2026-12-28"
+  },
+  {
+    "imdb": "tt38058097",
+    "title": "Club Kid",
+    "year": 2026,
+    "posts": [],
+    "date": "2026-12-22",
+    "added": "2026-12-28"
+  },
+  {
+    "imdb": "tt31179962",
+    "title": "Jimmy",
+    "year": 2026,
+    "posts": [],
+    "date": "2026-12-22",
+    "added": "2026-12-28"
   },
   {
     "imdb": "tt41593500",
@@ -98,6 +130,70 @@
     "added": "2026-12-27"
   },
   {
+    "imdb": "tt32569057",
+    "title": "Mother's Pride",
+    "year": 2026,
+    "posts": [],
+    "date": "2026-12-18",
+    "added": "2026-12-28"
+  },
+  {
+    "imdb": "tt11995650",
+    "title": "I Play Rocky",
+    "year": 2026,
+    "posts": [],
+    "date": "2026-12-15",
+    "added": "2026-12-28"
+  },
+  {
+    "imdb": "tt17055444",
+    "title": "Hershey",
+    "year": 2026,
+    "posts": [],
+    "date": "2026-12-15",
+    "added": "2026-12-28"
+  },
+  {
+    "imdb": "tt34385689",
+    "title": "Paper Tiger",
+    "year": 2026,
+    "posts": [],
+    "date": "2026-12-15",
+    "added": "2026-12-28"
+  },
+  {
+    "imdb": "tt36482679",
+    "title": "The Only Living Pickpocket in New York",
+    "year": 2026,
+    "posts": [],
+    "date": "2026-12-15",
+    "added": "2026-12-28"
+  },
+  {
+    "imdb": "tt34374553",
+    "title": "Victorian Psycho",
+    "year": 2026,
+    "posts": [],
+    "date": "2026-12-15",
+    "added": "2026-12-28"
+  },
+  {
+    "imdb": "tt38807532",
+    "title": "Batman: Knightfall Part 2: Knightquest",
+    "year": 2026,
+    "posts": [],
+    "date": "2026-12-15",
+    "added": "2026-12-28"
+  },
+  {
+    "imdb": "tt42192423",
+    "title": "You Can't Leave",
+    "year": 2026,
+    "posts": [],
+    "date": "2026-12-15",
+    "added": "2026-12-28"
+  },
+  {
     "imdb": "tt39196981",
     "title": "Chronovisor",
     "year": 2026,
@@ -106,118 +202,12 @@
     "added": "2026-12-27"
   },
   {
-    "imdb": "tt2056785",
-    "title": "Wildwood",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2130171513290518674"
-    ],
-    "added": "2026-12-28",
-    "director": "Travis Knight",
-    "runtime": "132 min"
-  },
-  {
     "imdb": "tt34890576",
     "title": "Clayface",
     "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2130171513290518674"
-    ],
+    "posts": [],
     "date": "2026-11-28",
     "added": "2026-12-27"
-  },
-  {
-    "imdb": "tt35866986",
-    "title": "How to Rob a Bank",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2130171513290518674"
-    ],
-    "added": "2026-12-28",
-    "director": "David Leitch",
-    "runtime": "126 min"
-  },
-  {
-    "imdb": "tt14371256",
-    "title": "Klara and the Sun",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2130171513290518674"
-    ],
-    "added": "2026-12-28",
-    "director": "Taika Waititi",
-    "runtime": "116 min"
-  },
-  {
-    "imdb": "tt35974872",
-    "title": "Gunman",
-    "year": 2025,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2130171513290518674"
-    ],
-    "added": "2026-12-28",
-    "director": "Cris Tapia Marchiori",
-    "language": "Spanish",
-    "runtime": "80 min"
-  },
-  {
-    "imdb": "tt34430279",
-    "title": "The Travel Companion",
-    "year": 2025,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2130171513290518674"
-    ],
-    "added": "2026-12-28",
-    "director": "Travis Wood, Alex Mallis",
-    "language": "English",
-    "runtime": "91 min"
-  },
-  {
-    "imdb": "tt36870674",
-    "title": "A Simple Soldier",
-    "year": 2025,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2130171513290518674"
-    ],
-    "added": "2026-12-28",
-    "director": "Artem Ryzhykov, Juan Camilo Cruz",
-    "language": "Ukrainian",
-    "runtime": "96 min"
-  },
-  {
-    "imdb": "tt10712788",
-    "title": "Fox Hunt",
-    "year": 2025,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2130171513290518674"
-    ],
-    "added": "2026-12-28",
-    "director": "Leo Zhang",
-    "language": "Chinese",
-    "runtime": "105 min"
-  },
-  {
-    "imdb": "tt0427340",
-    "title": "Masters of the Universe",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2130171513290518674"
-    ],
-    "added": "2026-12-28",
-    "director": "Travis Knight",
-    "runtime": "141 min"
-  },
-  {
-    "imdb": "tt10098420",
-    "title": "Drummer Boy",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2130171513290518674"
-    ],
-    "added": "2026-12-28",
-    "director": "Ben Smallbone, Joel David Smallbone",
-    "language": "English",
-    "runtime": "129 min"
   },
   {
     "imdb": "tt39386522",
@@ -236,18 +226,6 @@
     "added": "2026-12-27"
   },
   {
-    "imdb": "tt45368240",
-    "title": "You Can See Everything",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2125079483422216576"
-    ],
-    "added": "2026-12-28",
-    "director": "Nathan Fielder, Lance Oppenheim",
-    "language": "English",
-    "runtime": "174 min"
-  },
-  {
     "imdb": "tt36867663",
     "title": "Big Girls Don't Cry",
     "year": 2026,
@@ -262,162 +240,6 @@
     "posts": [],
     "date": "2026-11-24",
     "added": "2026-12-27"
-  },
-  {
-    "imdb": "tt33764258",
-    "title": "The Odyssey",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2122565438378832319"
-    ],
-    "added": "2026-12-28",
-    "director": "Christopher Nolan",
-    "language": "English",
-    "runtime": "172 min"
-  },
-  {
-    "imdb": "tt14129116",
-    "title": "A Talent for Murder",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2122565438378832319"
-    ],
-    "added": "2026-12-28",
-    "director": "Anton Corbijn",
-    "language": "English",
-    "runtime": "106 min"
-  },
-  {
-    "imdb": "tt37263549",
-    "title": "Take Me Home",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2122565438378832319"
-    ],
-    "added": "2026-12-28",
-    "director": "Liz Sargent",
-    "language": "English",
-    "runtime": "99 min"
-  },
-  {
-    "imdb": "tt33184695",
-    "title": "Rolling Loud: The Movie",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2122565438378832319"
-    ],
-    "added": "2026-12-28",
-    "director": "Jeremy Garelick",
-    "language": "English",
-    "runtime": "95 min"
-  },
-  {
-    "imdb": "tt29870331",
-    "title": "Appofeniacs",
-    "year": 2025,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2122565438378832319"
-    ],
-    "added": "2026-12-28",
-    "director": "Chris Marrs Piliero",
-    "language": "English",
-    "runtime": "89 min"
-  },
-  {
-    "imdb": "tt29703555",
-    "title": "Hallowarrior",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2122565438378832319"
-    ],
-    "added": "2026-12-28",
-    "director": "Ben Sottak",
-    "language": "English",
-    "runtime": "80 min"
-  },
-  {
-    "imdb": "tt33306263",
-    "title": "Lucid",
-    "year": 2025,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2122565438378832319"
-    ],
-    "added": "2026-12-28",
-    "director": "Ramsey Fendall, Deanna Milligan",
-    "language": "English",
-    "runtime": "108 min"
-  },
-  {
-    "imdb": "tt29256561",
-    "title": "The Beast",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2122565438378832319"
-    ],
-    "added": "2026-12-28",
-    "director": "Renny Harlin",
-    "language": "English",
-    "runtime": "99 min"
-  },
-  {
-    "imdb": "tt39637432",
-    "title": "Manhood",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2122565438378832319"
-    ],
-    "added": "2026-12-28",
-    "director": "Daniel Lombroso",
-    "language": "English",
-    "runtime": "91 min"
-  },
-  {
-    "imdb": "tt27803347",
-    "title": "The Optimist",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2122565438378832319"
-    ],
-    "added": "2026-12-28",
-    "director": "Finn Taylor",
-    "language": "English",
-    "runtime": "102 min"
-  },
-  {
-    "imdb": "tt42643242",
-    "title": "The Influencer Project",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2122565438378832319"
-    ],
-    "added": "2026-12-28",
-    "director": "Mike Nybroe",
-    "language": "English",
-    "runtime": "95 min"
-  },
-  {
-    "imdb": "tt34570050",
-    "title": "Long Haired Businessmen",
-    "year": 2026,
-    "posts": [
-      "https://x.com/LifeIsAFilmFest/status/2122565438378832319"
-    ],
-    "added": "2026-12-28",
-    "director": "Scott Gairdner",
-    "language": "English",
-    "runtime": "82 min"
-  },
-  {
-    "imdb": "tt34385184",
-    "title": "Misty Green",
-    "year": 2026,
-    "posts": [
-      "https://x.com/S_All_Good_Man/status/2118726594596348006"
-    ],
-    "added": "2026-12-28",
-    "director": "Chris Rock",
-    "language": "English",
-    "runtime": "103 min"
   },
   {
     "imdb": "tt34206385",
