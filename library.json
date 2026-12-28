@@ -229,7 +229,7 @@
     "Documentary"
    ],
    "runtime": "75 min",
-   "poster": "https://image.tmdb.org/t/p/w500/vnoQL5i7p7IV3G7vkysuVRK0ndn.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/bnDGKoG06uJMwIb5QSNsKcL89aR.jpg",
    "director": [
     "Lawrence Wahba"
    ],
@@ -446,8 +446,8 @@
    "runtime": "121 min",
    "poster": "https://image.tmdb.org/t/p/w500/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
    "director": [
-    "Kelly O'Sullivan",
-    "Alex Thompson"
+    "Alex Thompson",
+    "Kelly O'Sullivan"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg"
   }
@@ -947,12 +947,12 @@
     "Documentary"
    ],
    "runtime": "175 min",
-   "poster": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
    "director": [
     "Nathan Fielder",
     "Lance Oppenheim"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg"
   }
  },
  {
@@ -1117,8 +1117,8 @@
    "runtime": "101 min",
    "poster": "https://image.tmdb.org/t/p/w500/tUqCflwDzyPwmv8J5rUrVLoQUY.jpg",
    "director": [
-    "Arnaud Larrieu",
-    "Jean-Marie Larrieu"
+    "Jean-Marie Larrieu",
+    "Arnaud Larrieu"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/1umiZBQ6oUbyKATwyxAVRlDELnd.jpg"
   }
@@ -1396,8 +1396,8 @@
    "runtime": "107 min",
    "poster": "https://image.tmdb.org/t/p/w500/qDcws8pGIRgxwq7CoSL1MbFbvEz.jpg",
    "director": [
-    "James Krisel",
-    "Colin Krisel"
+    "Colin Krisel",
+    "James Krisel"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/qRL4a5J8unmbDbnwdEMFsXWm0J8.jpg"
   }
@@ -1472,6 +1472,26 @@
  {
   "date": "2026-11-06",
   "meta": {
+   "id": "tt27041231",
+   "type": "movie",
+   "name": "Musk",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live.",
+   "genres": [
+    "Documentary"
+   ],
+   "runtime": "235 min",
+   "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+   "director": [
+    "Alex Gibney"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg"
+  }
+ },
+ {
+  "date": "2026-11-06",
+  "meta": {
    "id": "tt39602215",
    "type": "movie",
    "name": "The Samurai and the Prisoner",
@@ -1489,26 +1509,6 @@
     "Kiyoshi Kurosawa"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/dk1EJbIBFKByf1ZyoAIm0GNRnl4.jpg"
-  }
- },
- {
-  "date": "2026-11-06",
-  "meta": {
-   "id": "tt27041231",
-   "type": "movie",
-   "name": "Musk",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live.",
-   "genres": [
-    "Documentary"
-   ],
-   "runtime": "235 min",
-   "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
-   "director": [
-    "Alex Gibney"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg"
   }
  },
  {
@@ -1601,7 +1601,7 @@
    "name": "Possible Love",
    "releaseInfo": "2026",
    "posterShape": "poster",
-   "description": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
+   "description": "Documentary filmmaker Ye-ji and her wealthy husband Sang-woo cross paths with Ho-seok, a laid-off, traumatized striker, and his wife, Mi-ok. As filming pulls them together, socioeconomic imbalances and unspoken tensions put both marriages to the test.",
    "genres": [
     "Drama"
    ],
@@ -1954,26 +1954,6 @@
  {
   "date": "2026-10-23",
   "meta": {
-   "id": "tt37961714",
-   "type": "movie",
-   "name": "Surviving Hurricane Otis",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Two estranged brothers struggle to survive Hurricane Otis in Acapulco, where their bond and courage turn adversity into hope.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "97 min",
-   "poster": "https://image.tmdb.org/t/p/w500/chZa8Jd9kSDj11bekGjwwotFPEw.jpg",
-   "director": [
-    "Jorge Michel Grau"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/cpNMIRCrDl0sxDL1tHBzfWi0UZC.jpg"
-  }
- },
- {
-  "date": "2026-10-23",
-  "meta": {
    "id": "tt33998222",
    "type": "movie",
    "name": "Love Language",
@@ -1990,6 +1970,26 @@
     "Joey Power"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/snrOynVdMOZVA8aCxOAK9kBRQLm.jpg"
+  }
+ },
+ {
+  "date": "2026-10-23",
+  "meta": {
+   "id": "tt37961714",
+   "type": "movie",
+   "name": "Surviving Hurricane Otis",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Two estranged brothers struggle to survive Hurricane Otis in Acapulco, where their bond and courage turn adversity into hope.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "97 min",
+   "poster": "https://image.tmdb.org/t/p/w500/chZa8Jd9kSDj11bekGjwwotFPEw.jpg",
+   "director": [
+    "Jorge Michel Grau"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/cpNMIRCrDl0sxDL1tHBzfWi0UZC.jpg"
   }
  },
  {
@@ -2891,7 +2891,7 @@
    "id": "tt34895535",
    "type": "movie",
    "name": "Nimrods",
-   "releaseInfo": "2026",
+   "releaseInfo": "2025",
    "posterShape": "poster",
    "description": "Three friends journey from Kansas City to Los Angeles, mistakenly believing that their band is opening for Green Day on New Year’s Eve.",
    "genres": [
@@ -4158,27 +4158,6 @@
  {
   "date": "2026-07-10",
   "meta": {
-   "id": "tt38226226",
-   "type": "movie",
-   "name": "CAMP",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Emily is the cause of two tragedies early in her life; her dad suggests she go to a Camp for troubled youth to ease her guilt. When Emily arrives, she is taken in by the other counsellors; they accept her as she is and wrap her in a veil of peace & forgiveness. Emily stands at the forefront of a new kind of life, but there’s a voice out there in the woods she can’t ignore, telling Emily to go home.",
-   "genres": [
-    "Drama",
-    "Horror"
-   ],
-   "runtime": "111 min",
-   "poster": "https://image.tmdb.org/t/p/w500/pQrlFAiakpphxCrR5lmHT3GR7Td.jpg",
-   "director": [
-    "Avalon Fast"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/eCLS2vvfyXfG64FZocHs9baVvKA.jpg"
-  }
- },
- {
-  "date": "2026-07-10",
-  "meta": {
    "id": "tt28088049",
    "type": "movie",
    "name": "Bitter Christmas",
@@ -4195,6 +4174,27 @@
     "Pedro Almodóvar"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/vkaujALtN1SZGr4M54selGTImVY.jpg"
+  }
+ },
+ {
+  "date": "2026-07-10",
+  "meta": {
+   "id": "tt38226226",
+   "type": "movie",
+   "name": "CAMP",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Emily is the cause of two tragedies early in her life; her dad suggests she go to a Camp for troubled youth to ease her guilt. When Emily arrives, she is taken in by the other counsellors; they accept her as she is and wrap her in a veil of peace & forgiveness. Emily stands at the forefront of a new kind of life, but there’s a voice out there in the woods she can’t ignore, telling Emily to go home.",
+   "genres": [
+    "Drama",
+    "Horror"
+   ],
+   "runtime": "111 min",
+   "poster": "https://image.tmdb.org/t/p/w500/pQrlFAiakpphxCrR5lmHT3GR7Td.jpg",
+   "director": [
+    "Avalon Fast"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/eCLS2vvfyXfG64FZocHs9baVvKA.jpg"
   }
  },
  {
