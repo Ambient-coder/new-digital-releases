@@ -19,6 +19,42 @@
       "background": "https://image.tmdb.org/t/p/w1280/lW9uSLT4t7trf1rG0nnOj14AoXT.jpg"
     },
     {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
+      "background": "https://images.metahub.space/background/medium/tt31450459/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38773219",
+      "type": "movie",
+      "name": "Ebenezer",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
+      "background": "https://images.metahub.space/background/medium/tt38773219/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34966140",
+      "type": "movie",
+      "name": "Focker In-Law",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
+      "background": "https://images.metahub.space/background/medium/tt34966140/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32558705",
+      "type": "movie",
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt32558705/img",
+      "background": "https://images.metahub.space/background/medium/tt32558705/img",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt30324264",
       "type": "movie",
       "name": "Only Rebels Win",
@@ -1599,77 +1635,6 @@
         "Isabelle Carré"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/tMaAiX9Jrv5mj2Ozp7tG8xYp3Nk.jpg"
-    },
-    {
-      "id": "tt37803364",
-      "type": "movie",
-      "name": "Possible Love",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Documentary filmmaker Ye-ji and her wealthy husband Sang-woo cross paths with Ho-seok, a laid-off, traumatized striker, and his wife, Mi-ok. As filming pulls them together, socioeconomic imbalances and unspoken tensions put both marriages to the test.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "167 min",
-      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
-      "director": [
-        "Lee Chang-dong"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg"
-    },
-    {
-      "id": "tt39163238",
-      "type": "movie",
-      "name": "When a Witness Recants",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "In 1983, author Ta-Nehisi Coates learned that a 14-year-old boy was murdered in his Baltimore middle school. Upon revisiting the case, he uncovers the truth: Three innocent teenagers were wrongfully convicted and spent 36 years in prison — creating a lasting impact on the accused, the witnesses, and their community.",
-      "genres": [
-        "Documentary",
-        "Animation"
-      ],
-      "runtime": "112 min",
-      "poster": "https://image.tmdb.org/t/p/w500/jWHwiwbLAjLCg9WZlE1eMKvV5Nr.jpg",
-      "director": [
-        "Dawn Porter"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zQO6OyZRA4cXWEU48eAKLs9rbjs.jpg"
-    },
-    {
-      "id": "tt32192760",
-      "type": "movie",
-      "name": "A New Dawn",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
-      "genres": [
-        "Animation",
-        "Drama"
-      ],
-      "runtime": "75 min",
-      "poster": "https://image.tmdb.org/t/p/w500/4GafNuDJud38SeXWCBJjx2nJsa1.jpg",
-      "director": [
-        "Yoshitoshi Shinomiya"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/uuVLGMIIGwz9QbBlvDvGlfU5HkI.jpg"
-    },
-    {
-      "id": "tt32322281",
-      "type": "movie",
-      "name": "Fatherhood",
-      "releaseInfo": "2025",
-      "posterShape": "poster",
-      "description": "Between 1979 and 2016, trans people in Norway were forced to undergo sterilisation, depriving them of their right to bear children. Kris has dreamed of becoming a father since kindergarten. Anticipating a euphoric pregnancy, he exudes a sage positivity despite past and present injustices. Together with Sindre and David, and their devoted families, Kris becomes a part of the resistance forging change",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime": "77 min",
-      "poster": "https://image.tmdb.org/t/p/w500/d45PbkfTJAUBo3qIRhCThLkKfqJ.jpg",
-      "director": [
-        "August B. Hanssen",
-        "Even Benestad"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6MwKuvIWs3PWFzCYNSy6Uldfqqz.jpg"
     }
   ]
 }

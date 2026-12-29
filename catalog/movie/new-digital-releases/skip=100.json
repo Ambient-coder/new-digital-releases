@@ -1,6 +1,77 @@
 {
   "metas": [
     {
+      "id": "tt37803364",
+      "type": "movie",
+      "name": "Possible Love",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Documentary filmmaker Ye-ji and her wealthy husband Sang-woo cross paths with Ho-seok, a laid-off, traumatized striker, and his wife, Mi-ok. As filming pulls them together, socioeconomic imbalances and unspoken tensions put both marriages to the test.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "167 min",
+      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+      "director": [
+        "Lee Chang-dong"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg"
+    },
+    {
+      "id": "tt39163238",
+      "type": "movie",
+      "name": "When a Witness Recants",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "In 1983, author Ta-Nehisi Coates learned that a 14-year-old boy was murdered in his Baltimore middle school. Upon revisiting the case, he uncovers the truth: Three innocent teenagers were wrongfully convicted and spent 36 years in prison — creating a lasting impact on the accused, the witnesses, and their community.",
+      "genres": [
+        "Documentary",
+        "Animation"
+      ],
+      "runtime": "112 min",
+      "poster": "https://image.tmdb.org/t/p/w500/jWHwiwbLAjLCg9WZlE1eMKvV5Nr.jpg",
+      "director": [
+        "Dawn Porter"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zQO6OyZRA4cXWEU48eAKLs9rbjs.jpg"
+    },
+    {
+      "id": "tt32192760",
+      "type": "movie",
+      "name": "A New Dawn",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "The Obinata Fireworks Shop factory is getting prepared for an administrative action for confiscation tomorrow. It has been six years since Keitaro has been holed up in a closed-down factory creating fireworks by himself, chasing after an illusion of his father who vanished. It is a story about three young people who overcome the extreme weather conditions, disasters and environmental problems imposed on them and establish their own identities.",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "runtime": "75 min",
+      "poster": "https://image.tmdb.org/t/p/w500/4GafNuDJud38SeXWCBJjx2nJsa1.jpg",
+      "director": [
+        "Yoshitoshi Shinomiya"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/uuVLGMIIGwz9QbBlvDvGlfU5HkI.jpg"
+    },
+    {
+      "id": "tt32322281",
+      "type": "movie",
+      "name": "Fatherhood",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "Between 1979 and 2016, trans people in Norway were forced to undergo sterilisation, depriving them of their right to bear children. Kris has dreamed of becoming a father since kindergarten. Anticipating a euphoric pregnancy, he exudes a sage positivity despite past and present injustices. Together with Sindre and David, and their devoted families, Kris becomes a part of the resistance forging change",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "77 min",
+      "poster": "https://image.tmdb.org/t/p/w500/d45PbkfTJAUBo3qIRhCThLkKfqJ.jpg",
+      "director": [
+        "August B. Hanssen",
+        "Even Benestad"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6MwKuvIWs3PWFzCYNSy6Uldfqqz.jpg"
+    },
+    {
       "id": "tt34206385",
       "type": "movie",
       "name": "Primetime",
@@ -1724,78 +1795,6 @@
         "Maite Alberdi"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/jJ3SrQoGsCa6xMfbfgB19OazGwX.jpg"
-    },
-    {
-      "id": "tt38504753",
-      "type": "movie",
-      "name": "Conrad & Crab – Idiotic Gems",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Two less-than-splendid members of the judicial police of Perpignan arrive in the small town of Sainte-Marie-aux-Mines to watch over activities at the local gem market fair. In investigating a seemingly trivial matter, they stumble onto a potentially bigger criminal network.",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "runtime": "96 min",
-      "poster": "https://image.tmdb.org/t/p/w500/bHlEwrm55rI9DXyQV7PVxHvuoch.jpg",
-      "director": [
-        "Claude Schmitz"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1uAYYlpOqzM61Ml4tURU12tqNQl.jpg"
-    },
-    {
-      "id": "tt23644354",
-      "type": "movie",
-      "name": "Behind the Palm Trees",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Mehdi leads an exemplary life with his family and Selma, his new girlfriend in Marrakech. For the young couple, things are going smoothly until Mehdi meets Marie, a young French woman caught up in the social life of the expatriate community.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "runtime": "97 min",
-      "poster": "https://image.tmdb.org/t/p/w500/47k5xBtbReL4lZKBNDUbT0hHWJa.jpg",
-      "director": [
-        "Meryem Benm'Barek-Aloïsi"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jJ9FyTTjBUA2I4flVXK9tVprDal.jpg"
-    },
-    {
-      "id": "tt14173636",
-      "type": "movie",
-      "name": "The Invite",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "runtime": "107 min",
-      "poster": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
-      "director": [
-        "Olivia Wilde"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg"
-    },
-    {
-      "id": "tt36834010",
-      "type": "movie",
-      "name": "Gail Daughtry and the Celebrity Sex Pass",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "After her fiance sleeps with his celebrity crush, Kansas hairdresser Gail heads to Hollywood to even the score with her own famous fantasy — Jon Hamm.",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": "94 min",
-      "poster": "https://image.tmdb.org/t/p/w500/98T4bnMjJs71WOVZoeY8edZhfgZ.jpg",
-      "director": [
-        "David Wain"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7Mmzdcq0NDPlIt79WwtUMYa1zjI.jpg"
     }
   ]
 }
