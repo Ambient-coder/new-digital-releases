@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tt39814688",
+      "type": "movie",
+      "name": "Santiago: The Camino Therapy",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Fred and Adam have nothing in common. Yet, they will meet while walking the Way of St. James as a form of spiritual path.",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "runtime": "113 min",
+      "poster": "https://image.tmdb.org/t/p/w500/4FaoBpDtzhZk9R907epSN5WCelq.jpg",
+      "director": [
+        "Yann Samuell"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lW9uSLT4t7trf1rG0nnOj14AoXT.jpg"
+    },
+    {
       "id": "tt30324264",
       "type": "movie",
       "name": "Only Rebels Win",
@@ -67,24 +85,6 @@
       "runtime": "100 min"
     },
     {
-      "id": "tt37304295",
-      "type": "movie",
-      "name": "Fatherland",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "runtime": "82 min",
-      "poster": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
-      "director": [
-        "Paweł Pawlikowski"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
-    },
-    {
       "id": "tt35233952",
       "type": "movie",
       "name": "GROTESQQQUE",
@@ -103,6 +103,25 @@
         "Atsushi Nishigori"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/U7fU0Q0drwnBPzQwFHnQ8E0X0B.jpg"
+    },
+    {
+      "id": "tt38807889",
+      "type": "movie",
+      "name": "Monster Mia",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "12-year-old Mia and her scruffy pet rat Quentin are sent to the mysterious Rotwood Academy after one too many problems at school. The new school gives her the creeps, and Mia needs to figure a way out before the students realize she isn't a monster like them! But the vice principal Van Vlad hosts a particular dislike for humans, and Mia is scared he has seen through her act...",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Family"
+      ],
+      "runtime": "82 min",
+      "poster": "https://image.tmdb.org/t/p/w500/t6XnZqHGq6dCLixjHTjEb0q73tX.jpg",
+      "director": [
+        "Verena Fels"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tWUDo5HL2lCKhn3RMBPHBgnrOOA.jpg"
     },
     {
       "id": "tt18246200",
@@ -153,6 +172,24 @@
         "Andrey Zvyagintsev"
       ],
       "runtime": "142 min"
+    },
+    {
+      "id": "tt37304295",
+      "type": "movie",
+      "name": "Fatherland",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "runtime": "82 min",
+      "poster": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+      "director": [
+        "Paweł Pawlikowski"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
     },
     {
       "id": "tt32359586",
@@ -206,8 +243,8 @@
       "runtime": "85 min",
       "poster": "https://image.tmdb.org/t/p/w500/hi7MNT0OtviWqXxJDTxLxpfdoKp.jpg",
       "director": [
-        "Nicolas Athané",
-        "Marco Nguyen"
+        "Marco Nguyen",
+        "Nicolas Athané"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg"
     },
@@ -217,7 +254,7 @@
       "name": "Club Kid",
       "releaseInfo": "2026",
       "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
       "posterShape": "poster",
       "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "genres": [
@@ -464,7 +501,7 @@
       "name": "Victorian Psycho",
       "releaseInfo": "2026",
       "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nJdUhDy9by9Hg1zS2vz6fVWPjkl.jpg",
       "posterShape": "poster",
       "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
       "genres": [
@@ -648,24 +685,6 @@
         "Lance Hammer"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/308iVAhH5ByQb0wvaJmY3o79apn.jpg"
-    },
-    {
-      "id": "tt37371373",
-      "type": "movie",
-      "name": "The Vile",
-      "releaseInfo": "2025",
-      "posterShape": "poster",
-      "description": "Amani, a devoted wife and mother whose seemingly stable family life is shattered when her husband returns home with a second wife, Zahra, who is pregnant with his first son. Determined to remain in the home and protect her daughter Noor, Amani fights to preserve her place within the family as increasingly disturbing events begin to take hold. As the line between psychological torment and supernatural threat starts to blur, Amani becomes convinced that Zahra is hiding something sinister — and her search for the truth threatens to consume her.",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "runtime": "97 min",
-      "poster": "https://image.tmdb.org/t/p/w500/3fpUyDsqPcQX2A3opogdVKFqR1g.jpg",
-      "director": [
-        "Majid al-Ansari"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/XKaCqddQsHCT3U5FspRYrRqIbx.jpg"
     },
     {
       "id": "tt39196981",
@@ -868,6 +887,23 @@
       "background": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg"
     },
     {
+      "id": "tt50986427",
+      "type": "movie",
+      "name": "Marcos: Another World Is Possible",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "For centuries, Indigenous peoples were sidelined. When the Zapatistas rose up for justice and democracy, they stunned the world and changed Mexico.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "131 min",
+      "poster": "https://image.tmdb.org/t/p/w500/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg",
+      "director": [
+        "Diego Enrique Osorno"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg"
+    },
+    {
       "id": "tt35465639",
       "type": "movie",
       "name": "In the Land of Arto",
@@ -1000,23 +1036,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg"
     },
     {
-      "id": "tt35410859",
-      "type": "movie",
-      "name": "Fjord",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "147 min",
-      "poster": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
-      "director": [
-        "Cristian Mungiu"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg"
-    },
-    {
       "id": "tt29611136",
       "type": "movie",
       "name": "Wicker",
@@ -1031,10 +1050,27 @@
       "runtime": "105 min",
       "poster": "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg",
       "director": [
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
+        "Eleanor Wilson",
+        "Alex Huston Fischer"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg"
+    },
+    {
+      "id": "tt35410859",
+      "type": "movie",
+      "name": "Fjord",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "147 min",
+      "poster": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+      "director": [
+        "Cristian Mungiu"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg"
     },
     {
       "id": "tt9213874",
@@ -1059,9 +1095,17 @@
       "type": "movie",
       "name": "Big Girls Don't Cry",
       "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36867663/img",
-      "background": "https://images.metahub.space/background/medium/tt36867663/img",
-      "posterShape": "poster"
+      "poster": "https://image.tmdb.org/t/p/w500/cuChyQhIhDvEBQqqszcAlBlw61H.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5SXqcE79Jn210KsFgIyIy7t1Kdo.jpg",
+      "posterShape": "poster",
+      "description": "Over one transformative summer in rural New Zealand in 2006, 14-year-old Sid discovers desire, identity, and the internet as she imitates the people she longs to be loved by.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "99 min",
+      "director": [
+        "Paloma Schneideman"
+      ]
     },
     {
       "id": "tt33402927",
@@ -1387,10 +1431,28 @@
       "runtime": "107 min",
       "poster": "https://image.tmdb.org/t/p/w500/qDcws8pGIRgxwq7CoSL1MbFbvEz.jpg",
       "director": [
-        "Colin Krisel",
-        "James Krisel"
+        "James Krisel",
+        "Colin Krisel"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/qRL4a5J8unmbDbnwdEMFsXWm0J8.jpg"
+    },
+    {
+      "id": "tt39453578",
+      "type": "movie",
+      "name": "The Good Lawyer",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "After a courtroom overdose lands him in rehab, a lawyer has one week to save his career and prepare for his own trial, with the help of a dogged intern.",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "runtime": "121 min",
+      "poster": "https://image.tmdb.org/t/p/w500/rVkMvD7CpBueGmNIz2uVgluhTjS.jpg",
+      "director": [
+        "Tristan Séguéla"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fzlch1j1aVGJKI0GB6IdgbG5gpJ.jpg"
     },
     {
       "id": "tt27802226",
@@ -1410,24 +1472,6 @@
         "Tina Gharavi"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg"
-    },
-    {
-      "id": "tt39453578",
-      "type": "movie",
-      "name": "The Good Lawyer",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "After a courtroom overdose lands him in rehab, a lawyer has one week to save his career and prepare for his own trial, with the help of a dogged intern.",
-      "genres": [
-        "Thriller",
-        "Drama"
-      ],
-      "runtime": "121 min",
-      "poster": "https://image.tmdb.org/t/p/w500/rVkMvD7CpBueGmNIz2uVgluhTjS.jpg",
-      "director": [
-        "Tristan Séguéla"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fzlch1j1aVGJKI0GB6IdgbG5gpJ.jpg"
     },
     {
       "id": "tt43515101",
@@ -1626,45 +1670,6 @@
         "Even Benestad"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/6MwKuvIWs3PWFzCYNSy6Uldfqqz.jpg"
-    },
-    {
-      "id": "tt34206385",
-      "type": "movie",
-      "name": "Primetime",
-      "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
-      "posterShape": "poster",
-      "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Crime"
-      ],
-      "runtime": "110 min",
-      "director": [
-        "Lance Oppenheim"
-      ]
-    },
-    {
-      "id": "tt35856037",
-      "type": "movie",
-      "name": "Your Mother Your Mother Your Mother",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within.",
-      "genres": [
-        "Crime",
-        "Thriller",
-        "Action",
-        "Drama"
-      ],
-      "runtime": "112 min",
-      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
-      "director": [
-        "Bassam Tariq"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg"
     }
   ]
 }
