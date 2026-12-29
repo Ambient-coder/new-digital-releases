@@ -1,23 +1,23 @@
 [
  {
-  "date": "2026-12-25",
+  "date": "2026-12-29",
   "meta": {
-   "id": "tt37304295",
+   "id": "tt39814688",
    "type": "movie",
-   "name": "Fatherland",
+   "name": "Santiago: The Camino Therapy",
    "releaseInfo": "2026",
    "posterShape": "poster",
-   "description": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+   "description": "Fred and Adam have nothing in common. Yet, they will meet while walking the Way of St. James as a form of spiritual path.",
    "genres": [
     "Drama",
-    "History"
+    "Comedy"
    ],
-   "runtime": "82 min",
-   "poster": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+   "runtime": "113 min",
+   "poster": "https://image.tmdb.org/t/p/w500/4FaoBpDtzhZk9R907epSN5WCelq.jpg",
    "director": [
-    "Paweł Pawlikowski"
+    "Yann Samuell"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/lW9uSLT4t7trf1rG0nnOj14AoXT.jpg"
   }
  },
  {
@@ -63,6 +63,28 @@
     "Jack Auen"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/s3qfgrfNLVIXM5H6mqiIbHsPIgc.jpg"
+  }
+ },
+ {
+  "date": "2026-12-25",
+  "meta": {
+   "id": "tt38807889",
+   "type": "movie",
+   "name": "Monster Mia",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "12-year-old Mia and her scruffy pet rat Quentin are sent to the mysterious Rotwood Academy after one too many problems at school. The new school gives her the creeps, and Mia needs to figure a way out before the students realize she isn't a monster like them! But the vice principal Van Vlad hosts a particular dislike for humans, and Mia is scared he has seen through her act...",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Family"
+   ],
+   "runtime": "82 min",
+   "poster": "https://image.tmdb.org/t/p/w500/t6XnZqHGq6dCLixjHTjEb0q73tX.jpg",
+   "director": [
+    "Verena Fels"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/tWUDo5HL2lCKhn3RMBPHBgnrOOA.jpg"
   }
  },
  {
@@ -132,6 +154,27 @@
  {
   "date": "2026-12-24",
   "meta": {
+   "id": "tt37304295",
+   "type": "movie",
+   "name": "Fatherland",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "runtime": "82 min",
+   "poster": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+   "director": [
+    "Paweł Pawlikowski"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
+  }
+ },
+ {
+  "date": "2026-12-24",
+  "meta": {
    "id": "tt32359586",
    "type": "movie",
    "name": "The Unknown",
@@ -189,8 +232,8 @@
    "runtime": "85 min",
    "poster": "https://image.tmdb.org/t/p/w500/hi7MNT0OtviWqXxJDTxLxpfdoKp.jpg",
    "director": [
-    "Nicolas Athané",
-    "Marco Nguyen"
+    "Marco Nguyen",
+    "Nicolas Athané"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg"
   }
@@ -213,7 +256,7 @@
    "director": [
     "Jordan Firstman"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg"
   }
  },
  {
@@ -427,7 +470,7 @@
    "director": [
     "Zachary Wigon"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/nJdUhDy9by9Hg1zS2vz6fVWPjkl.jpg"
   }
  },
  {
@@ -598,27 +641,6 @@
     "Lance Hammer"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/308iVAhH5ByQb0wvaJmY3o79apn.jpg"
-  }
- },
- {
-  "date": "2026-12-10",
-  "meta": {
-   "id": "tt37371373",
-   "type": "movie",
-   "name": "The Vile",
-   "releaseInfo": "2025",
-   "posterShape": "poster",
-   "description": "Amani, a devoted wife and mother whose seemingly stable family life is shattered when her husband returns home with a second wife, Zahra, who is pregnant with his first son. Determined to remain in the home and protect her daughter Noor, Amani fights to preserve her place within the family as increasingly disturbing events begin to take hold. As the line between psychological torment and supernatural threat starts to blur, Amani becomes convinced that Zahra is hiding something sinister — and her search for the truth threatens to consume her.",
-   "genres": [
-    "Horror",
-    "Thriller"
-   ],
-   "runtime": "97 min",
-   "poster": "https://image.tmdb.org/t/p/w500/3fpUyDsqPcQX2A3opogdVKFqR1g.jpg",
-   "director": [
-    "Majid al-Ansari"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/XKaCqddQsHCT3U5FspRYrRqIbx.jpg"
   }
  },
  {
@@ -835,6 +857,26 @@
  {
   "date": "2026-12-02",
   "meta": {
+   "id": "tt50986427",
+   "type": "movie",
+   "name": "Marcos: Another World Is Possible",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "For centuries, Indigenous peoples were sidelined. When the Zapatistas rose up for justice and democracy, they stunned the world and changed Mexico.",
+   "genres": [
+    "Documentary"
+   ],
+   "runtime": "131 min",
+   "poster": "https://image.tmdb.org/t/p/w500/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg",
+   "director": [
+    "Diego Enrique Osorno"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "meta": {
    "id": "tt35465639",
    "type": "movie",
    "name": "In the Land of Arto",
@@ -958,26 +1000,6 @@
  {
   "date": "2026-11-24",
   "meta": {
-   "id": "tt35410859",
-   "type": "movie",
-   "name": "Fjord",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "147 min",
-   "poster": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
-   "director": [
-    "Cristian Mungiu"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg"
-  }
- },
- {
-  "date": "2026-11-24",
-  "meta": {
    "id": "tt29611136",
    "type": "movie",
    "name": "Wicker",
@@ -992,10 +1014,30 @@
    "runtime": "105 min",
    "poster": "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg",
    "director": [
-    "Alex Huston Fischer",
-    "Eleanor Wilson"
+    "Eleanor Wilson",
+    "Alex Huston Fischer"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg"
+  }
+ },
+ {
+  "date": "2026-11-24",
+  "meta": {
+   "id": "tt35410859",
+   "type": "movie",
+   "name": "Fjord",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "147 min",
+   "poster": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+   "director": [
+    "Cristian Mungiu"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg"
   }
  },
  {
@@ -1017,6 +1059,26 @@
     "Alex Goyette"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg"
+  }
+ },
+ {
+  "date": "2026-11-24",
+  "meta": {
+   "id": "tt36867663",
+   "type": "movie",
+   "name": "Big Girls Don't Cry",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Over one transformative summer in rural New Zealand in 2006, 14-year-old Sid discovers desire, identity, and the internet as she imitates the people she longs to be loved by.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "99 min",
+   "poster": "https://image.tmdb.org/t/p/w500/cuChyQhIhDvEBQqqszcAlBlw61H.jpg",
+   "director": [
+    "Paloma Schneideman"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/5SXqcE79Jn210KsFgIyIy7t1Kdo.jpg"
   }
  },
  {
@@ -1396,10 +1458,31 @@
    "runtime": "107 min",
    "poster": "https://image.tmdb.org/t/p/w500/qDcws8pGIRgxwq7CoSL1MbFbvEz.jpg",
    "director": [
-    "Colin Krisel",
-    "James Krisel"
+    "James Krisel",
+    "Colin Krisel"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/qRL4a5J8unmbDbnwdEMFsXWm0J8.jpg"
+  }
+ },
+ {
+  "date": "2026-11-09",
+  "meta": {
+   "id": "tt39453578",
+   "type": "movie",
+   "name": "The Good Lawyer",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "After a courtroom overdose lands him in rehab, a lawyer has one week to save his career and prepare for his own trial, with the help of a dogged intern.",
+   "genres": [
+    "Thriller",
+    "Drama"
+   ],
+   "runtime": "121 min",
+   "poster": "https://image.tmdb.org/t/p/w500/rVkMvD7CpBueGmNIz2uVgluhTjS.jpg",
+   "director": [
+    "Tristan Séguéla"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/fzlch1j1aVGJKI0GB6IdgbG5gpJ.jpg"
   }
  },
  {
@@ -1422,27 +1505,6 @@
     "Tina Gharavi"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg"
-  }
- },
- {
-  "date": "2026-11-09",
-  "meta": {
-   "id": "tt39453578",
-   "type": "movie",
-   "name": "The Good Lawyer",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "After a courtroom overdose lands him in rehab, a lawyer has one week to save his career and prepare for his own trial, with the help of a dogged intern.",
-   "genres": [
-    "Thriller",
-    "Drama"
-   ],
-   "runtime": "121 min",
-   "poster": "https://image.tmdb.org/t/p/w500/rVkMvD7CpBueGmNIz2uVgluhTjS.jpg",
-   "director": [
-    "Tristan Séguéla"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/fzlch1j1aVGJKI0GB6IdgbG5gpJ.jpg"
   }
  },
  {
@@ -1695,7 +1757,7 @@
    "director": [
     "Lance Oppenheim"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg"
   }
  },
  {
@@ -1710,7 +1772,6 @@
    "genres": [
     "Crime",
     "Thriller",
-    "Action",
     "Drama"
    ],
    "runtime": "112 min",
@@ -1954,6 +2015,26 @@
  {
   "date": "2026-10-23",
   "meta": {
+   "id": "tt37961714",
+   "type": "movie",
+   "name": "Surviving Hurricane Otis",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Two estranged brothers struggle to survive Hurricane Otis in Acapulco, where their bond and courage turn adversity into hope.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "97 min",
+   "poster": "https://image.tmdb.org/t/p/w500/chZa8Jd9kSDj11bekGjwwotFPEw.jpg",
+   "director": [
+    "Jorge Michel Grau"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/cpNMIRCrDl0sxDL1tHBzfWi0UZC.jpg"
+  }
+ },
+ {
+  "date": "2026-10-23",
+  "meta": {
    "id": "tt33998222",
    "type": "movie",
    "name": "Love Language",
@@ -1970,26 +2051,6 @@
     "Joey Power"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/snrOynVdMOZVA8aCxOAK9kBRQLm.jpg"
-  }
- },
- {
-  "date": "2026-10-23",
-  "meta": {
-   "id": "tt37961714",
-   "type": "movie",
-   "name": "Surviving Hurricane Otis",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Two estranged brothers struggle to survive Hurricane Otis in Acapulco, where their bond and courage turn adversity into hope.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "97 min",
-   "poster": "https://image.tmdb.org/t/p/w500/chZa8Jd9kSDj11bekGjwwotFPEw.jpg",
-   "director": [
-    "Jorge Michel Grau"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/cpNMIRCrDl0sxDL1tHBzfWi0UZC.jpg"
   }
  },
  {
@@ -2442,6 +2503,27 @@
  {
   "date": "2026-10-13",
   "meta": {
+   "id": "tt36639400",
+   "type": "movie",
+   "name": "The Last Blossom",
+   "releaseInfo": "2025",
+   "posterShape": "poster",
+   "description": "An elderly inmate serving a life sentence awaits a lonely death in solitary—until a voice calls out to him. It belongs to a balsam flower, Housenka, that speaks like a human. Through their 'conversation', the old man reflects on the life he's led.",
+   "genres": [
+    "Animation",
+    "Drama"
+   ],
+   "runtime": "91 min",
+   "poster": "https://image.tmdb.org/t/p/w500/pFQrsh38XqJ31zZ9zQ3rrb7EepD.jpg",
+   "director": [
+    "Baku Kinoshita"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/q9BznLtUUuHfHzyT3NOKzqM6oxz.jpg"
+  }
+ },
+ {
+  "date": "2026-10-13",
+  "meta": {
    "id": "tt35455708",
    "type": "movie",
    "name": "A Place for Her",
@@ -2457,27 +2539,6 @@
     "Mélisa Godet"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/6Ysw2aEUujGSIGve8x9y5uAFwZA.jpg"
-  }
- },
- {
-  "date": "2026-10-12",
-  "meta": {
-   "id": "tt32212403",
-   "type": "movie",
-   "name": "Sunny Dancer",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Reluctantly sent to a summer retreat for young cancer survivors, a teenager in remission unexpectedly finds deep connections and new beginnings among fellow campers.",
-   "genres": [
-    "Drama",
-    "Comedy"
-   ],
-   "runtime": "106 min",
-   "poster": "https://image.tmdb.org/t/p/w500/mXdejPfToSVFlEzv1QYoIh2N53e.jpg",
-   "director": [
-    "George Jaques"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/hRsl1RMijpUCtLH3nZzRMnTjFYl.jpg"
   }
  },
  {
@@ -2500,6 +2561,27 @@
     "Yûta Shimotsu"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/t8twfnytLPitdJzNVU1yjP4gjD7.jpg"
+  }
+ },
+ {
+  "date": "2026-10-12",
+  "meta": {
+   "id": "tt32212403",
+   "type": "movie",
+   "name": "Sunny Dancer",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Reluctantly sent to a summer retreat for young cancer survivors, a teenager in remission unexpectedly finds deep connections and new beginnings among fellow campers.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "runtime": "106 min",
+   "poster": "https://image.tmdb.org/t/p/w500/mXdejPfToSVFlEzv1QYoIh2N53e.jpg",
+   "director": [
+    "George Jaques"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/hRsl1RMijpUCtLH3nZzRMnTjFYl.jpg"
   }
  },
  {
@@ -2819,7 +2901,7 @@
    "director": [
     "Jane Schoenbrun"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/d1n2ySWSanU34eEsluRjfrjRq52.jpg"
   }
  },
  {
@@ -2883,27 +2965,6 @@
     "Andrew Patterson"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/nBSlvQrDX60rmngwcxMeMq33I9m.jpg"
-  }
- },
- {
-  "date": "2026-09-15",
-  "meta": {
-   "id": "tt34895535",
-   "type": "movie",
-   "name": "Nimrods",
-   "releaseInfo": "2025",
-   "posterShape": "poster",
-   "description": "Three friends journey from Kansas City to Los Angeles, mistakenly believing that their band is opening for Green Day on New Year’s Eve.",
-   "genres": [
-    "Comedy",
-    "Music"
-   ],
-   "runtime": "107 min",
-   "poster": "https://image.tmdb.org/t/p/w500/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
-   "director": [
-    "Lee Kirk"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/xZBJj34pgaFCvAEoesIKDxVq3oe.jpg"
   }
  },
  {
@@ -3203,6 +3264,28 @@
  {
   "date": "2026-08-28",
   "meta": {
+   "id": "tt38221401",
+   "type": "movie",
+   "name": "Blood Ties",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "A former martial arts athlete must face a network of loan sharks to save her younger brother, who is trapped in online gambling debt and risking their family’s safety.",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "runtime": "119 min",
+   "poster": "https://image.tmdb.org/t/p/w500/lF9amilOGIudUIq6NgDnz2YrPPa.jpg",
+   "director": [
+    "Sidharta Tata"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/j5L5e211nYRd8DiLNDXbeGUsx7D.jpg"
+  }
+ },
+ {
+  "date": "2026-08-28",
+  "meta": {
    "id": "tt35449517",
    "type": "movie",
    "name": "Back to the Family",
@@ -3397,6 +3480,26 @@
  {
   "date": "2026-08-21",
   "meta": {
+   "id": "tt33837526",
+   "type": "movie",
+   "name": "The Fence",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Horn is welcoming his partner Léone into the hut he shares with Cal, when a man called Alboury appears. He stays there until they return the body of his brother, who was killed on the site.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "107 min",
+   "poster": "https://image.tmdb.org/t/p/w500/bV0HUg3xU0APddmja298tVOQNy1.jpg",
+   "director": [
+    "Claire Denis"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/jnYmYoRUruZBU9aNxAbAhYtqDnE.jpg"
+  }
+ },
+ {
+  "date": "2026-08-21",
+  "meta": {
    "id": "tt36543744",
    "type": "movie",
    "name": "Bouchra",
@@ -3418,26 +3521,6 @@
   }
  },
  {
-  "date": "2026-08-21",
-  "meta": {
-   "id": "tt33837526",
-   "type": "movie",
-   "name": "The Fence",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Horn is welcoming his partner Léone into the hut he shares with Cal, when a man called Alboury appears. He stays there until they return the body of his brother, who was killed on the site.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "107 min",
-   "poster": "https://image.tmdb.org/t/p/w500/bV0HUg3xU0APddmja298tVOQNy1.jpg",
-   "director": [
-    "Claire Denis"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/jnYmYoRUruZBU9aNxAbAhYtqDnE.jpg"
-  }
- },
- {
   "date": "2026-08-20",
   "meta": {
    "id": "tt38984207",
@@ -3455,6 +3538,26 @@
     "Gavin Lin"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/5K8zQhHIr6GiOIpM18DWsgy2COv.jpg"
+  }
+ },
+ {
+  "date": "2026-08-20",
+  "meta": {
+   "id": "tt29808010",
+   "type": "movie",
+   "name": "Milano",
+   "releaseInfo": "2024",
+   "posterShape": "poster",
+   "description": "Alain raises his deaf son Milano alone and wants to give him a better life than he has, but despite the best intentions, his failure becomes apparent. Their father-son relationship comes under pressure when Milano wants to meet his biological mother.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "119 min",
+   "poster": "https://image.tmdb.org/t/p/w500/bpYIfiGFZDC5U1kEPBN4jiVto00.jpg",
+   "director": [
+    "Christina Vandekerckhove"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/lPwM6DdhvIxw0XVk2ofeiCxVLX.jpg"
   }
  },
  {
@@ -3732,28 +3835,6 @@
  {
   "date": "2026-08-07",
   "meta": {
-   "id": "tt37333137",
-   "type": "movie",
-   "name": "Main Vaapas Aaunga",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Haunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
-   "genres": [
-    "Romance",
-    "Drama",
-    "Mystery"
-   ],
-   "runtime": "167 min",
-   "poster": "https://image.tmdb.org/t/p/w500/wHTNsZxvlfRAndc52hGlbdCUXKS.jpg",
-   "director": [
-    "Imtiaz Ali"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/v4tFlu2kFJGumXHONjTe4FgzTFS.jpg"
-  }
- },
- {
-  "date": "2026-08-07",
-  "meta": {
    "id": "tt42186253",
    "type": "movie",
    "name": "THE RIBBON HERO",
@@ -3772,6 +3853,28 @@
     "Yuki Igarashi"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/8SEb8rEZ9DYqBT7U3FI5nBOS1lV.jpg"
+  }
+ },
+ {
+  "date": "2026-08-07",
+  "meta": {
+   "id": "tt37333137",
+   "type": "movie",
+   "name": "Main Vaapas Aaunga",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Haunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
+   "genres": [
+    "Romance",
+    "Drama",
+    "Mystery"
+   ],
+   "runtime": "167 min",
+   "poster": "https://image.tmdb.org/t/p/w500/wHTNsZxvlfRAndc52hGlbdCUXKS.jpg",
+   "director": [
+    "Imtiaz Ali"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/v4tFlu2kFJGumXHONjTe4FgzTFS.jpg"
   }
  },
  {
@@ -3813,8 +3916,8 @@
    "runtime": "112 min",
    "poster": "https://image.tmdb.org/t/p/w500/2Sfvl3ZgSoGPxBxOiAGoIaOsG97.jpg",
    "director": [
-    "Lise Akoka",
-    "Romane Gueret"
+    "Romane Gueret",
+    "Lise Akoka"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/zhnMS3Adt7w6uliwE5hpAEfhpcT.jpg"
   }
@@ -4158,27 +4261,6 @@
  {
   "date": "2026-07-10",
   "meta": {
-   "id": "tt28088049",
-   "type": "movie",
-   "name": "Bitter Christmas",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break.",
-   "genres": [
-    "Drama",
-    "Comedy"
-   ],
-   "runtime": "111 min",
-   "poster": "https://image.tmdb.org/t/p/w500/kiPGcHX0YT49nrab76G0bqw3gHW.jpg",
-   "director": [
-    "Pedro Almodóvar"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/vkaujALtN1SZGr4M54selGTImVY.jpg"
-  }
- },
- {
-  "date": "2026-07-10",
-  "meta": {
    "id": "tt38226226",
    "type": "movie",
    "name": "CAMP",
@@ -4200,6 +4282,27 @@
  {
   "date": "2026-07-10",
   "meta": {
+   "id": "tt28088049",
+   "type": "movie",
+   "name": "Bitter Christmas",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "runtime": "111 min",
+   "poster": "https://image.tmdb.org/t/p/w500/kiPGcHX0YT49nrab76G0bqw3gHW.jpg",
+   "director": [
+    "Pedro Almodóvar"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/vkaujALtN1SZGr4M54selGTImVY.jpg"
+  }
+ },
+ {
+  "date": "2026-07-10",
+  "meta": {
    "id": "tt38235625",
    "type": "movie",
    "name": "Boulevard",
@@ -4216,28 +4319,6 @@
     "Sonia Méndez"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/98uiDns59GUw26SQSCFmuSHTki3.jpg"
-  }
- },
- {
-  "date": "2026-07-10",
-  "meta": {
-   "id": "tt28263483",
-   "type": "movie",
-   "name": "Gangland",
-   "releaseInfo": "2025",
-   "posterShape": "poster",
-   "description": "A weathered tribal cop and his new trainee must find a ruthless fugitive, whose return to their rural Indigenous reservation has exposed its darkest secrets and could ignite a violent gang war.",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "runtime": "104 min",
-   "poster": "https://image.tmdb.org/t/p/w500/zLwuYxDnZ6U64poRnDKFFdwjLcj.jpg",
-   "director": [
-    "Vincent Grashaw"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/f7zRlpm2SRAcTs7jBm32VNIH5KC.jpg"
   }
  },
  {
