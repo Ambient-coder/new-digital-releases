@@ -1,22 +1,23 @@
 {
   "metas": [
     {
-      "id": "tt39814688",
+      "id": "tt40224018",
       "type": "movie",
-      "name": "Santiago: The Camino Therapy",
+      "name": "Samurai Vengeance",
       "releaseInfo": "2026",
       "posterShape": "poster",
-      "description": "Fred and Adam have nothing in common. Yet, they will meet while walking the Way of St. James as a form of spiritual path.",
+      "description": "In January 1810 in Edo, Kikunosuke, the 17-year-old-son of a murdered samurai, takes revenge on his father's murderer, Sakubai, who was his father's former retainer. Kikunosuke gloriously defeats the swaggering Sakubai in single combat in front of a theater, witnessed by a huge audience that had just finished watching a production of 47 Ronin. With Sakubai's severed head, Kikunosuke has achieved his revenge and ensured that his family won't be exiled. 18 months later, a ronin named Soichiro Kase from Kikunosuke's domain arrives at the theater. While he seems silly and smooth-talking, he's very keen on finding out more about the incident and Kikunosuke's time working at the theater. The theater's staff – the barker Ippachi, the swordsmanship teacher Sagara, the costumer Hotaru, the craftsman Kyuzo, and the playwright Kinji – are apprehensive and suspicious at his digging. However, not everything is as it seems.",
       "genres": [
-        "Drama",
-        "Comedy"
+        "Mystery",
+        "Action",
+        "Drama"
       ],
-      "runtime": "113 min",
-      "poster": "https://image.tmdb.org/t/p/w500/4FaoBpDtzhZk9R907epSN5WCelq.jpg",
+      "runtime": "120 min",
+      "poster": "https://image.tmdb.org/t/p/w500/ks2xQQw2HMbDzz9TdTMW2PoMYLy.jpg",
       "director": [
-        "Yann Samuell"
+        "Takashi Minamoto"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/lW9uSLT4t7trf1rG0nnOj14AoXT.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/apOAqQBb8gBLQW8UX2JWBgiG3tq.jpg"
     },
     {
       "id": "tt31450459",
@@ -563,8 +564,8 @@
       "runtime": "121 min",
       "poster": "https://image.tmdb.org/t/p/w500/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
       "director": [
-        "Alex Thompson",
-        "Kelly O'Sullivan"
+        "Kelly O'Sullivan",
+        "Alex Thompson"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg"
     },
@@ -848,7 +849,7 @@
       "director": [
         "Alex Prager"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/kmZ3yh3npE6o3saIqO6bXU9hl2.jpg"
     },
     {
       "id": "tt38192494",
@@ -1084,10 +1085,10 @@
         "Comedy"
       ],
       "runtime": "105 min",
-      "poster": "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
       "director": [
-        "Eleanor Wilson",
-        "Alex Huston Fischer"
+        "Alex Huston Fischer",
+        "Eleanor Wilson"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg"
     },
@@ -1227,8 +1228,8 @@
       "runtime": "101 min",
       "poster": "https://image.tmdb.org/t/p/w500/tUqCflwDzyPwmv8J5rUrVLoQUY.jpg",
       "director": [
-        "Jean-Marie Larrieu",
-        "Arnaud Larrieu"
+        "Arnaud Larrieu",
+        "Jean-Marie Larrieu"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1umiZBQ6oUbyKATwyxAVRlDELnd.jpg"
     },
@@ -1432,6 +1433,24 @@
       "background": "https://image.tmdb.org/t/p/w1280/8mdZuwDtyhidCrb7ffsfl0FLeoN.jpg"
     },
     {
+      "id": "tt36980182",
+      "type": "movie",
+      "name": "The Incomer",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "On an Orkney isle, siblings Isla and Sandy survive by hunting seabirds, retelling the stories of their ancestors, and defending the isle from dreaded \"Incomers\". Their world is upended with the arrival of an awkward council worker who has come to uproot them from their homeland.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": "102 min",
+      "poster": "https://image.tmdb.org/t/p/w500/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+      "director": [
+        "Louis Paxton"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/e5PVIoe27b1jdDXHlz975J7p3FH.jpg"
+    },
+    {
       "id": "tt39120306",
       "type": "movie",
       "name": "The Awakening",
@@ -1582,7 +1601,7 @@
       "director": [
         "Chris Rock"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/vb8ynrTs7xp7gaEIplf0zcjJZeh.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/kRGZNEcXcQMplFIANHLMAi4v2My.jpg"
     },
     {
       "id": "tt43656794",
@@ -1617,24 +1636,6 @@
         "Ben McKenzie"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1zfDdIeGYSwLi7j1sL9HgEEL30V.jpg"
-    },
-    {
-      "id": "tt35489550",
-      "type": "movie",
-      "name": "Les Rêveurs",
-      "releaseInfo": "2025",
-      "posterShape": "poster",
-      "description": "Elisabeth, an actress, leads writing workshops at Necker Hospital with teenagers experiencing severe psychological distress. Through her interactions with them, she revisits her own story: her institutionalization at age 14. Little by little, the memories resurface. And with them, the discovery of theater, which one day saved her.",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": "106 min",
-      "poster": "https://image.tmdb.org/t/p/w500/6W6nKyFSOcHSX1qq4qDsOR8MaSM.jpg",
-      "director": [
-        "Isabelle Carré"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/tMaAiX9Jrv5mj2Ozp7tG8xYp3Nk.jpg"
     }
   ]
 }
