@@ -1,23 +1,24 @@
 [
  {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "meta": {
-   "id": "tt39814688",
+   "id": "tt40224018",
    "type": "movie",
-   "name": "Santiago: The Camino Therapy",
+   "name": "Samurai Vengeance",
    "releaseInfo": "2026",
    "posterShape": "poster",
-   "description": "Fred and Adam have nothing in common. Yet, they will meet while walking the Way of St. James as a form of spiritual path.",
+   "description": "In January 1810 in Edo, Kikunosuke, the 17-year-old-son of a murdered samurai, takes revenge on his father's murderer, Sakubai, who was his father's former retainer. Kikunosuke gloriously defeats the swaggering Sakubai in single combat in front of a theater, witnessed by a huge audience that had just finished watching a production of 47 Ronin. With Sakubai's severed head, Kikunosuke has achieved his revenge and ensured that his family won't be exiled. 18 months later, a ronin named Soichiro Kase from Kikunosuke's domain arrives at the theater. While he seems silly and smooth-talking, he's very keen on finding out more about the incident and Kikunosuke's time working at the theater. The theater's staff – the barker Ippachi, the swordsmanship teacher Sagara, the costumer Hotaru, the craftsman Kyuzo, and the playwright Kinji – are apprehensive and suspicious at his digging. However, not everything is as it seems.",
    "genres": [
-    "Drama",
-    "Comedy"
+    "Mystery",
+    "Action",
+    "Drama"
    ],
-   "runtime": "113 min",
-   "poster": "https://image.tmdb.org/t/p/w500/4FaoBpDtzhZk9R907epSN5WCelq.jpg",
+   "runtime": "120 min",
+   "poster": "https://image.tmdb.org/t/p/w500/ks2xQQw2HMbDzz9TdTMW2PoMYLy.jpg",
    "director": [
-    "Yann Samuell"
+    "Takashi Minamoto"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/lW9uSLT4t7trf1rG0nnOj14AoXT.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/apOAqQBb8gBLQW8UX2JWBgiG3tq.jpg"
   }
  },
  {
@@ -489,8 +490,8 @@
    "runtime": "121 min",
    "poster": "https://image.tmdb.org/t/p/w500/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
    "director": [
-    "Alex Thompson",
-    "Kelly O'Sullivan"
+    "Kelly O'Sullivan",
+    "Alex Thompson"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg"
   }
@@ -767,7 +768,7 @@
    "director": [
     "Alex Prager"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/kmZ3yh3npE6o3saIqO6bXU9hl2.jpg"
   }
  },
  {
@@ -1012,10 +1013,10 @@
     "Comedy"
    ],
    "runtime": "105 min",
-   "poster": "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
    "director": [
-    "Eleanor Wilson",
-    "Alex Huston Fischer"
+    "Alex Huston Fischer",
+    "Eleanor Wilson"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg"
   }
@@ -1179,8 +1180,8 @@
    "runtime": "101 min",
    "poster": "https://image.tmdb.org/t/p/w500/tUqCflwDzyPwmv8J5rUrVLoQUY.jpg",
    "director": [
-    "Jean-Marie Larrieu",
-    "Arnaud Larrieu"
+    "Arnaud Larrieu",
+    "Jean-Marie Larrieu"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/1umiZBQ6oUbyKATwyxAVRlDELnd.jpg"
   }
@@ -1420,6 +1421,27 @@
  {
   "date": "2026-11-10",
   "meta": {
+   "id": "tt36980182",
+   "type": "movie",
+   "name": "The Incomer",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "On an Orkney isle, siblings Isla and Sandy survive by hunting seabirds, retelling the stories of their ancestors, and defending the isle from dreaded \"Incomers\". Their world is upended with the arrival of an awkward council worker who has come to uproot them from their homeland.",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "runtime": "102 min",
+   "poster": "https://image.tmdb.org/t/p/w500/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+   "director": [
+    "Louis Paxton"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/e5PVIoe27b1jdDXHlz975J7p3FH.jpg"
+  }
+ },
+ {
+  "date": "2026-11-10",
+  "meta": {
    "id": "tt39120306",
    "type": "movie",
    "name": "The Awakening",
@@ -1591,7 +1613,7 @@
    "director": [
     "Chris Rock"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/vb8ynrTs7xp7gaEIplf0zcjJZeh.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/kRGZNEcXcQMplFIANHLMAi4v2My.jpg"
   }
  },
  {
@@ -2156,7 +2178,7 @@
    "director": [
     "Elegance Bratton"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/ibinpckYUdPCp4XDo4UfyUBo5kQ.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/mGzptfDkAw4yOdEfEQGz9na6kAV.jpg"
   }
  },
  {
@@ -2289,27 +2311,6 @@
  {
   "date": "2026-10-16",
   "meta": {
-   "id": "tt36271247",
-   "type": "movie",
-   "name": "Clean Hands",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Based on a true story, a veteran narcotics officer turned recovery advocate and his daughter, who struggles with addiction, confront the American drug crisis from opposing sides of the law while navigating their complicated family bond.",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "runtime": "108 min",
-   "poster": "https://image.tmdb.org/t/p/w500/szIEtkFLOMsPX6AVQSfzalNEEDd.jpg",
-   "director": [
-    "Jake Allyn"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/py3XG3mFkdVMcw7VwfZ4HaXZIIU.jpg"
-  }
- },
- {
-  "date": "2026-10-16",
-  "meta": {
    "id": "tt39150035",
    "type": "movie",
    "name": "The Disciple: A Wu-Tang Fable",
@@ -2396,26 +2397,6 @@
  {
   "date": "2026-10-15",
   "meta": {
-   "id": "tt32318707",
-   "type": "movie",
-   "name": "Adam's Sake",
-   "releaseInfo": "2025",
-   "posterShape": "poster",
-   "description": "A head nurse defies hospital rules to let a mother stay with her malnourished son. As they navigate a complex crisis, the nurse's empathy proves just as vital to the boy's healing as medicine.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "78 min",
-   "poster": "https://image.tmdb.org/t/p/w500/2Gdj7NZht38M7BAAn1TbcEdbu5h.jpg",
-   "director": [
-    "Laura Wandel"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/1pfkf2gOSmDpayNB9U81B69Vuz6.jpg"
-  }
- },
- {
-  "date": "2026-10-15",
-  "meta": {
    "id": "tt32472708",
    "type": "movie",
    "name": "Sleepless City",
@@ -2431,6 +2412,26 @@
     "Guillermo Galoe"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/gPc45rItdIFMNM1H2EUALJqFCsX.jpg"
+  }
+ },
+ {
+  "date": "2026-10-15",
+  "meta": {
+   "id": "tt32318707",
+   "type": "movie",
+   "name": "Adam's Sake",
+   "releaseInfo": "2025",
+   "posterShape": "poster",
+   "description": "A head nurse defies hospital rules to let a mother stay with her malnourished son. As they navigate a complex crisis, the nurse's empathy proves just as vital to the boy's healing as medicine.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "78 min",
+   "poster": "https://image.tmdb.org/t/p/w500/2Gdj7NZht38M7BAAn1TbcEdbu5h.jpg",
+   "director": [
+    "Laura Wandel"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/1pfkf2gOSmDpayNB9U81B69Vuz6.jpg"
   }
  },
  {
@@ -2481,6 +2482,27 @@
  {
   "date": "2026-10-13",
   "meta": {
+   "id": "tt36639400",
+   "type": "movie",
+   "name": "The Last Blossom",
+   "releaseInfo": "2025",
+   "posterShape": "poster",
+   "description": "An elderly inmate serving a life sentence awaits a lonely death in solitary—until a voice calls out to him. It belongs to a balsam flower, Housenka, that speaks like a human. Through their 'conversation', the old man reflects on the life he's led.",
+   "genres": [
+    "Animation",
+    "Drama"
+   ],
+   "runtime": "91 min",
+   "poster": "https://image.tmdb.org/t/p/w500/pFQrsh38XqJ31zZ9zQ3rrb7EepD.jpg",
+   "director": [
+    "Baku Kinoshita"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/q9BznLtUUuHfHzyT3NOKzqM6oxz.jpg"
+  }
+ },
+ {
+  "date": "2026-10-13",
+  "meta": {
    "id": "tt37818327",
    "type": "movie",
    "name": "The Sun Never Sets",
@@ -2498,27 +2520,6 @@
     "Joe Swanberg"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/ckDLzhqHG40CoNUwQWrAvzCYRIe.jpg"
-  }
- },
- {
-  "date": "2026-10-13",
-  "meta": {
-   "id": "tt36639400",
-   "type": "movie",
-   "name": "The Last Blossom",
-   "releaseInfo": "2025",
-   "posterShape": "poster",
-   "description": "An elderly inmate serving a life sentence awaits a lonely death in solitary—until a voice calls out to him. It belongs to a balsam flower, Housenka, that speaks like a human. Through their 'conversation', the old man reflects on the life he's led.",
-   "genres": [
-    "Animation",
-    "Drama"
-   ],
-   "runtime": "91 min",
-   "poster": "https://image.tmdb.org/t/p/w500/pFQrsh38XqJ31zZ9zQ3rrb7EepD.jpg",
-   "director": [
-    "Baku Kinoshita"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/q9BznLtUUuHfHzyT3NOKzqM6oxz.jpg"
   }
  },
  {
@@ -2544,6 +2545,27 @@
  {
   "date": "2026-10-12",
   "meta": {
+   "id": "tt32212403",
+   "type": "movie",
+   "name": "Sunny Dancer",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Reluctantly sent to a summer retreat for young cancer survivors, a teenager in remission unexpectedly finds deep connections and new beginnings among fellow campers.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "runtime": "106 min",
+   "poster": "https://image.tmdb.org/t/p/w500/mXdejPfToSVFlEzv1QYoIh2N53e.jpg",
+   "director": [
+    "George Jaques"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/hRsl1RMijpUCtLH3nZzRMnTjFYl.jpg"
+  }
+ },
+ {
+  "date": "2026-10-12",
+  "meta": {
    "id": "tt37694048",
    "type": "movie",
    "name": "New Group",
@@ -2561,27 +2583,6 @@
     "Yûta Shimotsu"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/t8twfnytLPitdJzNVU1yjP4gjD7.jpg"
-  }
- },
- {
-  "date": "2026-10-12",
-  "meta": {
-   "id": "tt32212403",
-   "type": "movie",
-   "name": "Sunny Dancer",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Reluctantly sent to a summer retreat for young cancer survivors, a teenager in remission unexpectedly finds deep connections and new beginnings among fellow campers.",
-   "genres": [
-    "Drama",
-    "Comedy"
-   ],
-   "runtime": "106 min",
-   "poster": "https://image.tmdb.org/t/p/w500/mXdejPfToSVFlEzv1QYoIh2N53e.jpg",
-   "director": [
-    "George Jaques"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/hRsl1RMijpUCtLH3nZzRMnTjFYl.jpg"
   }
  },
  {
@@ -2639,9 +2640,7 @@
    "genres": [
     "Crime",
     "Drama",
-    "Fantasy",
-    "Horror",
-    "Science Fiction"
+    "Fantasy"
    ],
    "runtime": "89 min",
    "poster": "https://image.tmdb.org/t/p/w500/w2zymRakHhwKUnRCLPKrBiL8inL.jpg",
@@ -2690,6 +2689,26 @@
     "Kent Jones"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/vZtrJjhxMUhlnvdNd83nFJsWZsO.jpg"
+  }
+ },
+ {
+  "date": "2026-10-02",
+  "meta": {
+   "id": "tt36981462",
+   "type": "movie",
+   "name": "Union County",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Assigned to a county-mandated drug court program, Cody Parsons embarks on the tenuous journey toward recovery amid the opioid epidemic in rural Ohio.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "97 min",
+   "poster": "https://image.tmdb.org/t/p/w500/1HW5lVwsuLo6CHW3i9Cm240jLL2.jpg",
+   "director": [
+    "Adam Meeks"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/xrSKUFhwZ6eughI0fYtLUFjnOLc.jpg"
   }
  },
  {
@@ -3480,26 +3499,6 @@
  {
   "date": "2026-08-21",
   "meta": {
-   "id": "tt33837526",
-   "type": "movie",
-   "name": "The Fence",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Horn is welcoming his partner Léone into the hut he shares with Cal, when a man called Alboury appears. He stays there until they return the body of his brother, who was killed on the site.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "107 min",
-   "poster": "https://image.tmdb.org/t/p/w500/bV0HUg3xU0APddmja298tVOQNy1.jpg",
-   "director": [
-    "Claire Denis"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/jnYmYoRUruZBU9aNxAbAhYtqDnE.jpg"
-  }
- },
- {
-  "date": "2026-08-21",
-  "meta": {
    "id": "tt36543744",
    "type": "movie",
    "name": "Bouchra",
@@ -3518,6 +3517,26 @@
     "Meriem Bennani"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/zWK4BJMWFqlTQqa6S5Ta2kWJ8jE.jpg"
+  }
+ },
+ {
+  "date": "2026-08-21",
+  "meta": {
+   "id": "tt33837526",
+   "type": "movie",
+   "name": "The Fence",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Horn is welcoming his partner Léone into the hut he shares with Cal, when a man called Alboury appears. He stays there until they return the body of his brother, who was killed on the site.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "107 min",
+   "poster": "https://image.tmdb.org/t/p/w500/bV0HUg3xU0APddmja298tVOQNy1.jpg",
+   "director": [
+    "Claire Denis"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/jnYmYoRUruZBU9aNxAbAhYtqDnE.jpg"
   }
  },
  {
@@ -3916,8 +3935,8 @@
    "runtime": "112 min",
    "poster": "https://image.tmdb.org/t/p/w500/2Sfvl3ZgSoGPxBxOiAGoIaOsG97.jpg",
    "director": [
-    "Romane Gueret",
-    "Lise Akoka"
+    "Lise Akoka",
+    "Romane Gueret"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/zhnMS3Adt7w6uliwE5hpAEfhpcT.jpg"
   }
@@ -4378,8 +4397,8 @@
    "runtime": "100 min",
    "poster": "https://image.tmdb.org/t/p/w500/sYOPEWwPz31cXNVPy4Q4SvdU8Kc.jpg",
    "director": [
-    "Nicolas Charlet",
-    "Bruno Lavaine"
+    "Bruno Lavaine",
+    "Nicolas Charlet"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/bzGhdOMMeyBn9CFYMhtqUkevG0j.jpg"
   }
@@ -4402,26 +4421,6 @@
     "Hille Norden"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/zqBi91lpVw1zGZD8xWQc19kIkth.jpg"
-  }
- },
- {
-  "date": "2026-06-29",
-  "meta": {
-   "id": "tt33362861",
-   "type": "movie",
-   "name": "Wild Foxes",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "At a sports boarding school, talented young boxer Camille narrowly survives a fatal accident, saved by his best friend Matteo. After a swift recovery, an inexplicable pain gradually takes hold of him, threatening his dreams of greatness and his relationship with the team. In the ring and in a man's world, there’s no room for weakness.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "92 min",
-   "poster": "https://image.tmdb.org/t/p/w500/bIHE1cDsDBrLohkthzIZf04bqXk.jpg",
-   "director": [
-    "Valery Carnoy"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/4nIyi27tm4j2GvRcaMyI2ARrzmt.jpg"
   }
  }
 ]
