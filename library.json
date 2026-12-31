@@ -63,7 +63,7 @@
     "Kevin Walker",
     "Jack Auen"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/s3qfgrfNLVIXM5H6mqiIbHsPIgc.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/nglHC0njEu23TC6W4LwlKpYLV34.jpg"
   }
  },
  {
@@ -198,28 +198,6 @@
  {
   "date": "2026-12-24",
   "meta": {
-   "id": "tt42834526",
-   "type": "movie",
-   "name": "God Skin",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Win, takes a lethal gamble to fund his mother's medical treatment when Itt, an old friend, lures him into the Arena. In this brutal underground circuit, fighters are marked with \"God Skin\" tattoos to gain a ruthless edge.",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Fantasy"
-   ],
-   "runtime": "127 min",
-   "poster": "https://image.tmdb.org/t/p/w500/cSvtf1ImbwLogBuxehoHzngpfsf.jpg",
-   "director": [
-    "Paween Purijitpanya"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/97N6gxiBB2Dk71g8v0XxSi8Hyeb.jpg"
-  }
- },
- {
-  "date": "2026-12-24",
-  "meta": {
    "id": "tt36955518",
    "type": "movie",
    "name": "Jim Queen",
@@ -240,6 +218,28 @@
   }
  },
  {
+  "date": "2026-12-24",
+  "meta": {
+   "id": "tt42834526",
+   "type": "movie",
+   "name": "God Skin",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Win, takes a lethal gamble to fund his mother's medical treatment when Itt, an old friend, lures him into the Arena. In this brutal underground circuit, fighters are marked with \"God Skin\" tattoos to gain a ruthless edge.",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Fantasy"
+   ],
+   "runtime": "127 min",
+   "poster": "https://image.tmdb.org/t/p/w500/cSvtf1ImbwLogBuxehoHzngpfsf.jpg",
+   "director": [
+    "Paween Purijitpanya"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/97N6gxiBB2Dk71g8v0XxSi8Hyeb.jpg"
+  }
+ },
+ {
   "date": "2026-12-22",
   "meta": {
    "id": "tt38058097",
@@ -257,7 +257,7 @@
    "director": [
     "Jordan Firstman"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/1Dpk5rfOwzegr9UvpHYpBEMdXSm.jpg"
   }
  },
  {
@@ -937,6 +937,25 @@
   }
  },
  {
+  "date": "2026-12-01",
+  "meta": {
+   "id": "tt37596354",
+   "type": "movie",
+   "name": "The Heart of Eternity",
+   "releaseInfo": "2025",
+   "posterShape": "poster",
+   "description": "",
+   "genres": [
+    "Documentary"
+   ],
+   "runtime": "77 min",
+   "poster": "https://image.tmdb.org/t/p/w500/pzgyb4Sn7pYXNGZxSloGdW5beGa.jpg",
+   "director": [
+    "Louise Chevillotte"
+   ]
+  }
+ },
+ {
   "date": "2026-11-27",
   "meta": {
    "id": "tt34386754",
@@ -955,6 +974,28 @@
     "Wen Muye"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/x4sR1INMC2cy66mrP2HHF10eju1.jpg"
+  }
+ },
+ {
+  "date": "2026-11-27",
+  "meta": {
+   "id": "tt33382323",
+   "type": "movie",
+   "name": "The Holy Boy",
+   "releaseInfo": "2025",
+   "posterShape": "poster",
+   "description": "A PE teacher moves to a isolated mountain village where the people appear to live in unshakeable serenity, but soon stumbles across a disturbing ritual. Once a week, the locals are freed of their pain by a lonely boy born with the power to heal one's soul just by hugging them. Trying to rescue him from this madness, the man unleashes his dark side.",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Thriller"
+   ],
+   "runtime": "122 min",
+   "poster": "https://image.tmdb.org/t/p/w500/dFCZSGLICRiwKFBzWhBw3EoaQGK.jpg",
+   "director": [
+    "Paolo Strippoli"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/n7wHpEFThBgm15bUH7e07frPJvV.jpg"
   }
  },
  {
@@ -1009,14 +1050,14 @@
    "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
    "genres": [
     "Romance",
-    "Fantasy",
-    "Comedy"
+    "Comedy",
+    "Fantasy"
    ],
    "runtime": "105 min",
    "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
    "director": [
-    "Alex Huston Fischer",
-    "Eleanor Wilson"
+    "Eleanor Wilson",
+    "Alex Huston Fischer"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg"
   }
@@ -1700,6 +1741,28 @@
  {
   "date": "2026-11-05",
   "meta": {
+   "id": "tt39400541",
+   "type": "movie",
+   "name": "One Year to Live, Buy a Man",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Given a year to live, frugal 40-year-old Yui finally lets herself spend: \"buying\" nightclub host Sena. What begins as a contract takes an unexpected turn.",
+   "genres": [
+    "Romance",
+    "Drama",
+    "Comedy"
+   ],
+   "runtime": "109 min",
+   "poster": "https://image.tmdb.org/t/p/w500/fez7kLyGzpowduJapTFZZ1feCS0.jpg",
+   "director": [
+    "Hiroki Kazama"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/6vGH7JZFLzFawpwCcnNweF8j3KD.jpg"
+  }
+ },
+ {
+  "date": "2026-11-05",
+  "meta": {
    "id": "tt39163238",
    "type": "movie",
    "name": "When a Witness Recants",
@@ -1779,7 +1842,7 @@
    "director": [
     "Lance Oppenheim"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg"
   }
  },
  {
@@ -1993,6 +2056,28 @@
  {
   "date": "2026-10-27",
   "meta": {
+   "id": "tt34611096",
+   "type": "movie",
+   "name": "The Stunt Driver",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Based on a true story, a Canadian stunt driver recruits a top sports manager and rocket car designers to attempt a record-breaking jump across the Saint Lawrence River, hoping to achieve fame and fortune.",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "History"
+   ],
+   "runtime": "99 min",
+   "poster": "https://image.tmdb.org/t/p/w500/jFiMdTG8Hw41A3VxrzLEWtMFIYX.jpg",
+   "director": [
+    "Michael Dowse"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/mCSWDVb87GpfQKEyvHIlBt6Obht.jpg"
+  }
+ },
+ {
+  "date": "2026-10-27",
+  "meta": {
    "id": "tt28784376",
    "type": "movie",
    "name": "Mum, I'm Alien Pregnant",
@@ -2057,27 +2142,6 @@
  {
   "date": "2026-10-23",
   "meta": {
-   "id": "tt33998222",
-   "type": "movie",
-   "name": "Love Language",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "After a failed engagement, a woman discovers a talent for writing wedding vows, but her growing success and new romance are complicated when she’s hired to write vows for her former college flame’s wedding.",
-   "genres": [
-    "Romance",
-    "Comedy"
-   ],
-   "runtime": "104 min",
-   "poster": "https://image.tmdb.org/t/p/w500/sCQde3BSMpDgA1qpE0zzboFdwl0.jpg",
-   "director": [
-    "Joey Power"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/snrOynVdMOZVA8aCxOAK9kBRQLm.jpg"
-  }
- },
- {
-  "date": "2026-10-23",
-  "meta": {
    "id": "tt21740488",
    "type": "movie",
    "name": "Junk",
@@ -2095,6 +2159,27 @@
     "Jack Begert"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/nMr0MRxGQPQADYBM25RAwDQrk4B.jpg"
+  }
+ },
+ {
+  "date": "2026-10-23",
+  "meta": {
+   "id": "tt33998222",
+   "type": "movie",
+   "name": "Love Language",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "After a failed engagement, a woman discovers a talent for writing wedding vows, but her growing success and new romance are complicated when she’s hired to write vows for her former college flame’s wedding.",
+   "genres": [
+    "Romance",
+    "Comedy"
+   ],
+   "runtime": "104 min",
+   "poster": "https://image.tmdb.org/t/p/w500/sCQde3BSMpDgA1qpE0zzboFdwl0.jpg",
+   "director": [
+    "Joey Power"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/snrOynVdMOZVA8aCxOAK9kBRQLm.jpg"
   }
  },
  {
@@ -2236,7 +2321,7 @@
     "Horror"
    ],
    "runtime": "112 min",
-   "poster": "https://image.tmdb.org/t/p/w500/4XqjJ4iobn199K9Ox1rUREjV8lN.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/fS8ODtNJhhqWbFMmT3cWvFz9Khl.jpg",
    "director": [
     "Yuriyan Retriever"
    ],
@@ -2306,6 +2391,27 @@
     "Hernán Goldfrid"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/3eZQoaWm2cDE2QV02GUHUrWsxAC.jpg"
+  }
+ },
+ {
+  "date": "2026-10-16",
+  "meta": {
+   "id": "tt36271247",
+   "type": "movie",
+   "name": "Clean Hands",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Based on a true story, a veteran narcotics officer turned recovery advocate and his daughter, who struggles with addiction, confront the American drug crisis from opposing sides of the law while navigating their complicated family bond.",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "runtime": "108 min",
+   "poster": "https://image.tmdb.org/t/p/w500/szIEtkFLOMsPX6AVQSfzalNEEDd.jpg",
+   "director": [
+    "Jake Allyn"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/py3XG3mFkdVMcw7VwfZ4HaXZIIU.jpg"
   }
  },
  {
@@ -2694,26 +2800,6 @@
  {
   "date": "2026-10-02",
   "meta": {
-   "id": "tt36981462",
-   "type": "movie",
-   "name": "Union County",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Assigned to a county-mandated drug court program, Cody Parsons embarks on the tenuous journey toward recovery amid the opioid epidemic in rural Ohio.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "97 min",
-   "poster": "https://image.tmdb.org/t/p/w500/1HW5lVwsuLo6CHW3i9Cm240jLL2.jpg",
-   "director": [
-    "Adam Meeks"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/xrSKUFhwZ6eughI0fYtLUFjnOLc.jpg"
-  }
- },
- {
-  "date": "2026-10-02",
-  "meta": {
    "id": "tt39453404",
    "type": "movie",
    "name": "Schumacher ’94 – The Birth of a Legend",
@@ -2729,6 +2815,26 @@
     "Christin Freitag"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/8ADvnUHcEyt2247A1EL9WK4IdMI.jpg"
+  }
+ },
+ {
+  "date": "2026-10-02",
+  "meta": {
+   "id": "tt36981462",
+   "type": "movie",
+   "name": "Union County",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Assigned to a county-mandated drug court program, Cody Parsons embarks on the tenuous journey toward recovery amid the opioid epidemic in rural Ohio.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "97 min",
+   "poster": "https://image.tmdb.org/t/p/w500/1HW5lVwsuLo6CHW3i9Cm240jLL2.jpg",
+   "director": [
+    "Adam Meeks"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/xrSKUFhwZ6eughI0fYtLUFjnOLc.jpg"
   }
  },
  {
@@ -2948,7 +3054,7 @@
   "meta": {
    "id": "tt41228546",
    "type": "movie",
-   "name": "Sultana",
+   "name": "SULTANA",
    "releaseInfo": "2026",
    "posterShape": "poster",
    "description": "Sultana is a drama set in Istanbul's one and only strip club, telling a story of a women, power, rivalry and solidarity. A new Turkish story where women are not victims in a fairy tale, but warriors learning that the 'handsome prince' is often the real monster- and their only salvation is each other. Meral the long reigning queen of the one and only strip club of Istanbul which is Sultana, takes a talented new Belarusian dancer named Anna under her wing. But she soon realizes she has created a rival powerful enough to replace her, and a ruthless power struggle erupts between the two women.",
@@ -3345,26 +3451,6 @@
   }
  },
  {
-  "date": "2026-08-27",
-  "meta": {
-   "id": "tt31382021",
-   "type": "movie",
-   "name": "Levitating",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "In a town where pleasure equals being possessed by spiritual beings, Bayu aspires to be the shaman of a trance party so he can fundraise enough money to prevent an impending eviction.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "119 min",
-   "poster": "https://image.tmdb.org/t/p/w500/o8OCBngD7ded6iieicpDdXsk1xD.jpg",
-   "director": [
-    "Wregas Bhanuteja"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/4DUFiYoX7DBTFGrDSyW7lc8Wgm9.jpg"
-  }
- },
- {
   "date": "2026-08-26",
   "meta": {
    "id": "tt39368189",
@@ -3477,28 +3563,6 @@
  {
   "date": "2026-08-21",
   "meta": {
-   "id": "tt37540328",
-   "type": "movie",
-   "name": "Back to the 90s",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "When a mysterious glitch sends a rising boyband back to 1995 - just days before the biggest showcase of their lives - the five friends race to reverse the time slip. But as unexpected connections form and the past pulls them in deeper, getting home means confronting what they're willing to leave behind - and who they truly are to each other.",
-   "genres": [
-    "Comedy",
-    "Romance",
-    "Music"
-   ],
-   "runtime": "92 min",
-   "poster": "https://image.tmdb.org/t/p/w500/2T0j25ofU6aUei6J6ek2hlTL1wc.jpg",
-   "director": [
-    "Facundo Scalerandi"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/wJaqJIBZB8D5rPTwQDnGyhTX6RB.jpg"
-  }
- },
- {
-  "date": "2026-08-21",
-  "meta": {
    "id": "tt36543744",
    "type": "movie",
    "name": "Bouchra",
@@ -3517,6 +3581,28 @@
     "Meriem Bennani"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/zWK4BJMWFqlTQqa6S5Ta2kWJ8jE.jpg"
+  }
+ },
+ {
+  "date": "2026-08-21",
+  "meta": {
+   "id": "tt37540328",
+   "type": "movie",
+   "name": "Back to the 90s",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "When a mysterious glitch sends a rising boyband back to 1995 - just days before the biggest showcase of their lives - the five friends race to reverse the time slip. But as unexpected connections form and the past pulls them in deeper, getting home means confronting what they're willing to leave behind - and who they truly are to each other.",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Music"
+   ],
+   "runtime": "92 min",
+   "poster": "https://image.tmdb.org/t/p/w500/2T0j25ofU6aUei6J6ek2hlTL1wc.jpg",
+   "director": [
+    "Facundo Scalerandi"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/wJaqJIBZB8D5rPTwQDnGyhTX6RB.jpg"
   }
  },
  {
@@ -3562,26 +3648,6 @@
  {
   "date": "2026-08-20",
   "meta": {
-   "id": "tt29808010",
-   "type": "movie",
-   "name": "Milano",
-   "releaseInfo": "2024",
-   "posterShape": "poster",
-   "description": "Alain raises his deaf son Milano alone and wants to give him a better life than he has, but despite the best intentions, his failure becomes apparent. Their father-son relationship comes under pressure when Milano wants to meet his biological mother.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "119 min",
-   "poster": "https://image.tmdb.org/t/p/w500/bpYIfiGFZDC5U1kEPBN4jiVto00.jpg",
-   "director": [
-    "Christina Vandekerckhove"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/lPwM6DdhvIxw0XVk2ofeiCxVLX.jpg"
-  }
- },
- {
-  "date": "2026-08-20",
-  "meta": {
    "id": "tt7132924",
    "type": "movie",
    "name": "Bang Bang",
@@ -3597,6 +3663,26 @@
     "Vincent Grashaw"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/haq6qT4lrRf7pnNsTddPiF8MvWt.jpg"
+  }
+ },
+ {
+  "date": "2026-08-20",
+  "meta": {
+   "id": "tt29808010",
+   "type": "movie",
+   "name": "Milano",
+   "releaseInfo": "2024",
+   "posterShape": "poster",
+   "description": "Alain raises his deaf son Milano alone and wants to give him a better life than he has, but despite the best intentions, his failure becomes apparent. Their father-son relationship comes under pressure when Milano wants to meet his biological mother.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "119 min",
+   "poster": "https://image.tmdb.org/t/p/w500/bpYIfiGFZDC5U1kEPBN4jiVto00.jpg",
+   "director": [
+    "Christina Vandekerckhove"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/lPwM6DdhvIxw0XVk2ofeiCxVLX.jpg"
   }
  },
  {
@@ -3660,7 +3746,7 @@
    "director": [
     "Mark Jenkin"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/8nchwqjrC1YGT8aNNsHtGz87VTT.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/72k7OKimwdvAfgv3Dcfy1xQ5T2H.jpg"
   }
  },
  {
@@ -3854,6 +3940,28 @@
  {
   "date": "2026-08-07",
   "meta": {
+   "id": "tt37333137",
+   "type": "movie",
+   "name": "Main Vaapas Aaunga",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Haunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
+   "genres": [
+    "Romance",
+    "Drama",
+    "Mystery"
+   ],
+   "runtime": "167 min",
+   "poster": "https://image.tmdb.org/t/p/w500/wHTNsZxvlfRAndc52hGlbdCUXKS.jpg",
+   "director": [
+    "Imtiaz Ali"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/v4tFlu2kFJGumXHONjTe4FgzTFS.jpg"
+  }
+ },
+ {
+  "date": "2026-08-07",
+  "meta": {
    "id": "tt42186253",
    "type": "movie",
    "name": "THE RIBBON HERO",
@@ -3872,28 +3980,6 @@
     "Yuki Igarashi"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/8SEb8rEZ9DYqBT7U3FI5nBOS1lV.jpg"
-  }
- },
- {
-  "date": "2026-08-07",
-  "meta": {
-   "id": "tt37333137",
-   "type": "movie",
-   "name": "Main Vaapas Aaunga",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Haunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
-   "genres": [
-    "Romance",
-    "Drama",
-    "Mystery"
-   ],
-   "runtime": "167 min",
-   "poster": "https://image.tmdb.org/t/p/w500/wHTNsZxvlfRAndc52hGlbdCUXKS.jpg",
-   "director": [
-    "Imtiaz Ali"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/v4tFlu2kFJGumXHONjTe4FgzTFS.jpg"
   }
  },
  {
@@ -3935,8 +4021,8 @@
    "runtime": "112 min",
    "poster": "https://image.tmdb.org/t/p/w500/2Sfvl3ZgSoGPxBxOiAGoIaOsG97.jpg",
    "director": [
-    "Lise Akoka",
-    "Romane Gueret"
+    "Romane Gueret",
+    "Lise Akoka"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/zhnMS3Adt7w6uliwE5hpAEfhpcT.jpg"
   }
@@ -4324,7 +4410,7 @@
   "meta": {
    "id": "tt38235625",
    "type": "movie",
-   "name": "Boulevard",
+   "name": "BOULEVARD",
    "releaseInfo": "2026",
    "posterShape": "poster",
    "description": "Hasley, a girl with a list of unfulfilled dreams, and Luke, a complex and vulnerable boy marked by a tragic past, find refuge on the boulevard where they discover if love can conquer all.",
@@ -4397,8 +4483,8 @@
    "runtime": "100 min",
    "poster": "https://image.tmdb.org/t/p/w500/sYOPEWwPz31cXNVPy4Q4SvdU8Kc.jpg",
    "director": [
-    "Bruno Lavaine",
-    "Nicolas Charlet"
+    "Nicolas Charlet",
+    "Bruno Lavaine"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/bzGhdOMMeyBn9CFYMhtqUkevG0j.jpg"
   }
