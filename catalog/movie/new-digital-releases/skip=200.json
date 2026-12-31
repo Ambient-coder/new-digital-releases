@@ -1,6 +1,79 @@
 {
   "metas": [
     {
+      "id": "tt35674521",
+      "type": "movie",
+      "name": "Rose of Nevada",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "When a fishing boat, the Rose of Nevada, lost with all hands 30 years ago, mysteriously reappears in the old harbour of a forgotten Cornish village, for those who remember, it’s surely a sign. The boat must go out to sea again and maybe then the luck of the devastated village will turn. Young father Nick and enigmatic newcomer Liam join captain Murgey, and they head to sea. But when they return, satisfied with their haul, something is amiss – they’ve slipped back in time, and the villagers greet them as if they are the original crew.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Fantasy"
+      ],
+      "runtime": "114 min",
+      "poster": "https://image.tmdb.org/t/p/w500/1x34FPfKP8uYO7LlzopbHpJFGAh.jpg",
+      "director": [
+        "Mark Jenkin"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/72k7OKimwdvAfgv3Dcfy1xQ5T2H.jpg"
+    },
+    {
+      "id": "tt40001699",
+      "type": "movie",
+      "name": "Here the Whole Time",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "An insecure teenager's vacation plans are ruined by an unexpected visitor: his neighbor and school crush who will spend two weeks sleeping at his house. The days that promised peace, tranquility and epic series marathons end up bringing a whirlwind of feelings and unresolved issues.",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "runtime": "101 min",
+      "poster": "https://image.tmdb.org/t/p/w500/y3zqa6qmLz2C2bUImOgYs6JxDNT.jpg",
+      "director": [
+        "Daniel Lieff"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bwsGEeiEnKqsZ9vm3G82as8xUu7.jpg"
+    },
+    {
+      "id": "tt33269988",
+      "type": "movie",
+      "name": "The Birthday Party",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "The late 1970s, somewhere in the Mediterranean: Marcos Timoleon, a tycoon, is throwing a lavish, extravagant birthday party for Sofia on his exclusive private island. The party is a perfect excuse for various people in his life to approach him with their own agendas.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "103 min",
+      "poster": "https://image.tmdb.org/t/p/w500/sXN4IvB4hM2AYYx9BhdzhokrjvH.jpg",
+      "director": [
+        "Miguel Ángel Jiménez"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/VhBMTmRt7lFKddjCqFTe0jRa1E.jpg"
+    },
+    {
+      "id": "tt18316986",
+      "type": "movie",
+      "name": "All Night Wrong",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Gary and Ell (a married man with an inferiority complex, and a grieving young widow) meet on a blind date only to wind up stealing a killer's car along with a dead body and $40,000.",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime": "91 min",
+      "poster": "https://image.tmdb.org/t/p/w500/jFN9LcCG4a02wRWm2qfJ6nLY8BO.jpg",
+      "director": [
+        "Jason James"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/qmAcOMXT6oyzHntXvPM5jVUYX2n.jpg"
+    },
+    {
       "id": "tt33565722",
       "type": "movie",
       "name": "A Child of My Own",
@@ -108,6 +181,25 @@
       "background": "https://image.tmdb.org/t/p/w1280/dcJFy0rtVZp4LqPw1aqyxa046VP.jpg"
     },
     {
+      "id": "tt37333137",
+      "type": "movie",
+      "name": "Main Vaapas Aaunga",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Haunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": "167 min",
+      "poster": "https://image.tmdb.org/t/p/w500/wHTNsZxvlfRAndc52hGlbdCUXKS.jpg",
+      "director": [
+        "Imtiaz Ali"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/v4tFlu2kFJGumXHONjTe4FgzTFS.jpg"
+    },
+    {
       "id": "tt42186253",
       "type": "movie",
       "name": "THE RIBBON HERO",
@@ -126,25 +218,6 @@
         "Yuki Igarashi"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/8SEb8rEZ9DYqBT7U3FI5nBOS1lV.jpg"
-    },
-    {
-      "id": "tt37333137",
-      "type": "movie",
-      "name": "Main Vaapas Aaunga",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Haunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
-      "genres": [
-        "Romance",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": "167 min",
-      "poster": "https://image.tmdb.org/t/p/w500/wHTNsZxvlfRAndc52hGlbdCUXKS.jpg",
-      "director": [
-        "Imtiaz Ali"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/v4tFlu2kFJGumXHONjTe4FgzTFS.jpg"
     },
     {
       "id": "tt32358025",
@@ -180,8 +253,8 @@
       "runtime": "112 min",
       "poster": "https://image.tmdb.org/t/p/w500/2Sfvl3ZgSoGPxBxOiAGoIaOsG97.jpg",
       "director": [
-        "Lise Akoka",
-        "Romane Gueret"
+        "Romane Gueret",
+        "Lise Akoka"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/zhnMS3Adt7w6uliwE5hpAEfhpcT.jpg"
     },
@@ -512,7 +585,7 @@
     {
       "id": "tt38235625",
       "type": "movie",
-      "name": "Boulevard",
+      "name": "BOULEVARD",
       "releaseInfo": "2026",
       "posterShape": "poster",
       "description": "Hasley, a girl with a list of unfulfilled dreams, and Luke, a complex and vulnerable boy marked by a tragic past, find refuge on the boulevard where they discover if love can conquer all.",
@@ -576,8 +649,8 @@
       "runtime": "100 min",
       "poster": "https://image.tmdb.org/t/p/w500/sYOPEWwPz31cXNVPy4Q4SvdU8Kc.jpg",
       "director": [
-        "Bruno Lavaine",
-        "Nicolas Charlet"
+        "Nicolas Charlet",
+        "Bruno Lavaine"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/bzGhdOMMeyBn9CFYMhtqUkevG0j.jpg"
     },
