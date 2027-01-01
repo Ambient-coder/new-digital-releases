@@ -257,7 +257,7 @@
    "director": [
     "Jordan Firstman"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/1Dpk5rfOwzegr9UvpHYpBEMdXSm.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg"
   }
  },
  {
@@ -446,7 +446,7 @@
     "Crime"
    ],
    "runtime": "89 min",
-   "poster": "https://image.tmdb.org/t/p/w500/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
    "director": [
     "Noah Segan"
    ],
@@ -490,8 +490,8 @@
    "runtime": "121 min",
    "poster": "https://image.tmdb.org/t/p/w500/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
    "director": [
-    "Kelly O'Sullivan",
-    "Alex Thompson"
+    "Alex Thompson",
+    "Kelly O'Sullivan"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg"
   }
@@ -537,26 +537,6 @@
     "Josef Kubota Wladyka"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/dEu8lwu4q6k3m8xOLxGJzYoxjix.jpg"
-  }
- },
- {
-  "date": "2026-12-13",
-  "meta": {
-   "id": "tt32020174",
-   "type": "movie",
-   "name": "The Return of the Projectionist",
-   "releaseInfo": "2024",
-   "posterShape": "poster",
-   "description": "There may be a 50-year age difference between Samid and Ayaz, but they share a passion for film. Both are brimming with ideas to revive the cinema in their village in the hills of Azerbaijan. Once the long-awaited Holy Grail – a projector bulb – arrives after many months, the cinema is packed out with locals... But will the magic work?",
-   "genres": [
-    "Documentary"
-   ],
-   "runtime": "88 min",
-   "poster": "https://image.tmdb.org/t/p/w500/39J1m2NKBipY7ptSh0aCOm3o1k7.jpg",
-   "director": [
-    "Orkhan Aghazadeh"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/eepT3IcSikHsRv4R3oXdV6JjGQ1.jpg"
   }
  },
  {
@@ -606,6 +586,26 @@
  {
   "date": "2026-12-11",
   "meta": {
+   "id": "tt27541205",
+   "type": "movie",
+   "name": "Queen at Sea",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "121 min",
+   "poster": "https://image.tmdb.org/t/p/w500/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
+   "director": [
+    "Lance Hammer"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/308iVAhH5ByQb0wvaJmY3o79apn.jpg"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "meta": {
    "id": "tt36957857",
    "type": "movie",
    "name": "Jean-Michel Basquiat",
@@ -622,26 +622,6 @@
     "Viridiana Lieberman"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/2Nv7OisWCeSOvQClWG1iYewzf8I.jpg"
-  }
- },
- {
-  "date": "2026-12-11",
-  "meta": {
-   "id": "tt27541205",
-   "type": "movie",
-   "name": "Queen at Sea",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "121 min",
-   "poster": "https://image.tmdb.org/t/p/w500/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
-   "director": [
-    "Lance Hammer"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/308iVAhH5ByQb0wvaJmY3o79apn.jpg"
   }
  },
  {
@@ -785,7 +765,7 @@
     "Thriller"
    ],
    "runtime": "149 min",
-   "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
    "director": [
     "Jithu Madhavan"
    ],
@@ -898,6 +878,26 @@
  {
   "date": "2026-12-01",
   "meta": {
+   "id": "tt39132432",
+   "type": "movie",
+   "name": "Seized",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution.",
+   "genres": [
+    "Documentary"
+   ],
+   "runtime": "94 min",
+   "poster": "https://image.tmdb.org/t/p/w500/urer0sUAMuerqJ5j8TxZPCyKCOW.jpg",
+   "director": [
+    "Sharon Liese"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/wfegr3ygaiVoajN6oazXVxpuj4F.jpg"
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "meta": {
    "id": "tt30343084",
    "type": "movie",
    "name": "Out Standing",
@@ -914,26 +914,6 @@
     "Mélanie Charbonneau"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/sqsOmG3dTCFvzY14vDPiHkxyu4d.jpg"
-  }
- },
- {
-  "date": "2026-12-01",
-  "meta": {
-   "id": "tt39132432",
-   "type": "movie",
-   "name": "Seized",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution.",
-   "genres": [
-    "Documentary"
-   ],
-   "runtime": "94 min",
-   "poster": "https://image.tmdb.org/t/p/w500/urer0sUAMuerqJ5j8TxZPCyKCOW.jpg",
-   "director": [
-    "Sharon Liese"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/wfegr3ygaiVoajN6oazXVxpuj4F.jpg"
   }
  },
  {
@@ -1042,6 +1022,26 @@
  {
   "date": "2026-11-24",
   "meta": {
+   "id": "tt35410859",
+   "type": "movie",
+   "name": "Fjord",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "147 min",
+   "poster": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+   "director": [
+    "Cristian Mungiu"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg"
+  }
+ },
+ {
+  "date": "2026-11-24",
+  "meta": {
    "id": "tt29611136",
    "type": "movie",
    "name": "Wicker",
@@ -1060,26 +1060,6 @@
     "Alex Huston Fischer"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg"
-  }
- },
- {
-  "date": "2026-11-24",
-  "meta": {
-   "id": "tt35410859",
-   "type": "movie",
-   "name": "Fjord",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "147 min",
-   "poster": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
-   "director": [
-    "Cristian Mungiu"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg"
   }
  },
  {
@@ -1206,28 +1186,6 @@
   }
  },
  {
-  "date": "2026-11-18",
-  "meta": {
-   "id": "tt27811096",
-   "type": "movie",
-   "name": "Jim's Story",
-   "releaseInfo": "2024",
-   "posterShape": "poster",
-   "description": "Aymeric runs into Florence, a former coworker, one evening in Saint-Claude in the Haut-Jura. She is six months pregnant and single. When she gives birth to Jim, Aymeric is there. They spend happy years together until Christophe, Jim's biological father, shows up... It could be the start of a melodrama, it's also the start of an odyssey into fatherhood.",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "runtime": "101 min",
-   "poster": "https://image.tmdb.org/t/p/w500/tUqCflwDzyPwmv8J5rUrVLoQUY.jpg",
-   "director": [
-    "Arnaud Larrieu",
-    "Jean-Marie Larrieu"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/1umiZBQ6oUbyKATwyxAVRlDELnd.jpg"
-  }
- },
- {
   "date": "2026-11-17",
   "meta": {
    "id": "tt14129116",
@@ -1317,26 +1275,6 @@
  {
   "date": "2026-11-13",
   "meta": {
-   "id": "tt32277931",
-   "type": "movie",
-   "name": "A Samurai in Time",
-   "releaseInfo": "2024",
-   "posterShape": "poster",
-   "description": "A samurai who gets hit by lightning wakes up to find himself on a film set in the present day and starts to work as an extra on samurai films.",
-   "genres": [
-    "Comedy"
-   ],
-   "runtime": "131 min",
-   "poster": "https://image.tmdb.org/t/p/w500/oQbxGmLOqZrFLxLrfeIU4TGaOiU.jpg",
-   "director": [
-    "Junichi Yasuda"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/tTUr3JaMRhA7Jt64lmrskF7xNRO.jpg"
-  }
- },
- {
-  "date": "2026-11-13",
-  "meta": {
    "id": "tt34798706",
    "type": "movie",
    "name": "Extra Geography",
@@ -1396,26 +1334,6 @@
     "Dempsey Bryk"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/ru6NaKq9ORiB1vKf2ZfoA6RzIeS.jpg"
-  }
- },
- {
-  "date": "2026-11-12",
-  "meta": {
-   "id": "tt12965010",
-   "type": "movie",
-   "name": "Eureka",
-   "releaseInfo": "2024",
-   "posterShape": "poster",
-   "description": "A cowboy arrives in a town in search of his daughter, a native policewoman arrests various offenders in a snowy landscape, while her niece, a basketball coach, reunites with her grandfather for a decisive journey that will shape her future, and a bird flies through time and space and begins to enter the minds and dreams of a native tribe in the Amazon jungle.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "147 min",
-   "poster": "https://image.tmdb.org/t/p/w500/99pfXDBLpsZBJOYsuj2r75h1UwC.jpg",
-   "director": [
-    "Lisandro Alonso"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/iKyuqk26v044M9Zba18dkYciNlA.jpg"
   }
  },
  {
@@ -1838,7 +1756,7 @@
     "Crime"
    ],
    "runtime": "110 min",
-   "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
    "director": [
     "Lance Oppenheim"
    ],
@@ -1864,7 +1782,7 @@
    "director": [
     "Bassam Tariq"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/wafEKS0fnfUsStcsbesKqKMw4Eu.jpg"
   }
  },
  {
@@ -1881,7 +1799,7 @@
     "Thriller"
    ],
    "runtime": "100 min",
-   "poster": "https://image.tmdb.org/t/p/w500/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/8EbTMbcQP8z8mCbC96rxTBemIPT.jpg",
    "director": [
     "Jonatan Etzler"
    ],
@@ -2014,27 +1932,6 @@
  {
   "date": "2026-10-27",
   "meta": {
-   "id": "tt29512008",
-   "type": "movie",
-   "name": "Filipiñana",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "While working at an elite country club outside Manila, a 17-year-old Ilocana attendant uncovers the violent truths of her workplace, her country, and her own past after attempting to return a lost golf club to the club's president.",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "runtime": "100 min",
-   "poster": "https://image.tmdb.org/t/p/w500/paJZyL5uwTJZLlWbEcN6MbFLGYA.jpg",
-   "director": [
-    "Rafael Manuel"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/7lgpPrmD2XYABOw8Cu3kyUn4usR.jpg"
-  }
- },
- {
-  "date": "2026-10-27",
-  "meta": {
    "id": "tt36187539",
    "type": "movie",
    "name": "The Rays and Shadows",
@@ -2051,6 +1948,27 @@
     "Xavier Giannoli"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/lRi60HBL9fDd3MlouxJU0OUgR2j.jpg"
+  }
+ },
+ {
+  "date": "2026-10-27",
+  "meta": {
+   "id": "tt29512008",
+   "type": "movie",
+   "name": "Filipiñana",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "While working at an elite country club outside Manila, a 17-year-old Ilocana attendant uncovers the violent truths of her workplace, her country, and her own past after attempting to return a lost golf club to the club's president.",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "runtime": "100 min",
+   "poster": "https://image.tmdb.org/t/p/w500/paJZyL5uwTJZLlWbEcN6MbFLGYA.jpg",
+   "director": [
+    "Rafael Manuel"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/7lgpPrmD2XYABOw8Cu3kyUn4usR.jpg"
   }
  },
  {
@@ -2137,28 +2055,6 @@
     "Jorge Michel Grau"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/cpNMIRCrDl0sxDL1tHBzfWi0UZC.jpg"
-  }
- },
- {
-  "date": "2026-10-23",
-  "meta": {
-   "id": "tt21740488",
-   "type": "movie",
-   "name": "Junk",
-   "releaseInfo": "2024",
-   "posterShape": "poster",
-   "description": "It’s nighttime in LA: a pill-addled screenwriter struggles with writer’s block; across town, two young drifters with a lost dog search for their stolen car.",
-   "genres": [
-    "Drama",
-    "Comedy",
-    "Crime"
-   ],
-   "runtime": "99 min",
-   "poster": "https://image.tmdb.org/t/p/w500/2eZwRvxLENG4QmawVCR48LlT3xL.jpg",
-   "director": [
-    "Jack Begert"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/nMr0MRxGQPQADYBM25RAwDQrk4B.jpg"
   }
  },
  {
@@ -2284,7 +2180,7 @@
    "director": [
     "Padraic McKinley"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
   }
  },
  {
@@ -2454,7 +2350,7 @@
    "director": [
     "Jennifer Peedom"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/wUe0QbbPDU2BD3L2QnsZlAr55Je.jpg"
   }
  },
  {
@@ -2625,7 +2521,7 @@
    "director": [
     "Joe Swanberg"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/ckDLzhqHG40CoNUwQWrAvzCYRIe.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/s49gYSIvcYCfFGEGj1OiFtLD3tN.jpg"
   }
  },
  {
@@ -2834,7 +2730,7 @@
    "director": [
     "Adam Meeks"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/xrSKUFhwZ6eughI0fYtLUFjnOLc.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/t6zKpTDxHxDqFNajj2duWqg6y78.jpg"
   }
  },
  {
@@ -3089,7 +2985,7 @@
    "director": [
     "Andrew Patterson"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/nBSlvQrDX60rmngwcxMeMq33I9m.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/lDRDylDTbloFPUOARNPGsfoDXre.jpg"
   }
  },
  {
@@ -3282,27 +3178,6 @@
   }
  },
  {
-  "date": "2026-09-07",
-  "meta": {
-   "id": "tt28626359",
-   "type": "movie",
-   "name": "Rent Free",
-   "releaseInfo": "2024",
-   "posterShape": "poster",
-   "description": "After hitting emotional and financial rock bottom, best friends Ben and Jordan come up with a scheme to spend an entire year living 'rent free' with the help of friends, family and strangers alike in a rapidly changing Austin.",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "runtime": "93 min",
-   "poster": "https://image.tmdb.org/t/p/w500/ejIk8Va0STeI51h05qMTwUfpTNv.jpg",
-   "director": [
-    "Fernando Andrés"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/4O19ysqRwoURQf4nkuvC6dzA7mt.jpg"
-  }
- },
- {
   "date": "2026-09-04",
   "meta": {
    "id": "tt22852560",
@@ -3448,6 +3323,26 @@
     "Chayanop Boonprakob"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/gkb6yj4lRIkOQcLuni8V59YvKex.jpg"
+  }
+ },
+ {
+  "date": "2026-08-27",
+  "meta": {
+   "id": "tt31382021",
+   "type": "movie",
+   "name": "Levitating",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "In a town where pleasure equals being possessed by spiritual beings, Bayu aspires to be the shaman of a trance party so he can fundraise enough money to prevent an impending eviction.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "119 min",
+   "poster": "https://image.tmdb.org/t/p/w500/o8OCBngD7ded6iieicpDdXsk1xD.jpg",
+   "director": [
+    "Wregas Bhanuteja"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/4DUFiYoX7DBTFGrDSyW7lc8Wgm9.jpg"
   }
  },
  {
@@ -3663,68 +3558,6 @@
     "Vincent Grashaw"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/haq6qT4lrRf7pnNsTddPiF8MvWt.jpg"
-  }
- },
- {
-  "date": "2026-08-20",
-  "meta": {
-   "id": "tt29808010",
-   "type": "movie",
-   "name": "Milano",
-   "releaseInfo": "2024",
-   "posterShape": "poster",
-   "description": "Alain raises his deaf son Milano alone and wants to give him a better life than he has, but despite the best intentions, his failure becomes apparent. Their father-son relationship comes under pressure when Milano wants to meet his biological mother.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "119 min",
-   "poster": "https://image.tmdb.org/t/p/w500/bpYIfiGFZDC5U1kEPBN4jiVto00.jpg",
-   "director": [
-    "Christina Vandekerckhove"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/lPwM6DdhvIxw0XVk2ofeiCxVLX.jpg"
-  }
- },
- {
-  "date": "2026-08-20",
-  "meta": {
-   "id": "tt26742888",
-   "type": "movie",
-   "name": "The Daughter",
-   "releaseInfo": "2024",
-   "posterShape": "poster",
-   "description": "Seventeen-year-old hearing-impaired Olga, along with her father Roman, stepmother Maryna and younger brother Sashko, is about to embark on a dangerous journey to the west of the country to escape the advancing Russian forces. However, their house is suddenly occupied by enemy soldiers.",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "runtime": "97 min",
-   "poster": "https://image.tmdb.org/t/p/w500/iq9I3CCFvyQyPQsMLlqtAC6Y2V0.jpg",
-   "director": [
-    "Yehor Olesov"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/2tvI4VlW8mE7UOGQ7JtIKqjj8Ti.jpg"
-  }
- },
- {
-  "date": "2026-08-19",
-  "meta": {
-   "id": "tt30797042",
-   "type": "movie",
-   "name": "This Life of Mine",
-   "releaseInfo": "2024",
-   "posterShape": "poster",
-   "description": "Barbie, once an attractive, devoted mother and partner, faces newfound challenges as she turns 55, descending into darkness, violence, and absurdity while grappling with her identity, relationships, and life's complexities.",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "runtime": "99 min",
-   "poster": "https://image.tmdb.org/t/p/w500/m3LwxOfPHlqe1xiDY8YGdd2XCHa.jpg",
-   "director": [
-    "Sophie Fillières"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/gWyMVLs7YrzRaLWzP9jrSO1Tp1x.jpg"
   }
  },
  {
@@ -4021,8 +3854,8 @@
    "runtime": "112 min",
    "poster": "https://image.tmdb.org/t/p/w500/2Sfvl3ZgSoGPxBxOiAGoIaOsG97.jpg",
    "director": [
-    "Romane Gueret",
-    "Lise Akoka"
+    "Lise Akoka",
+    "Romane Gueret"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/zhnMS3Adt7w6uliwE5hpAEfhpcT.jpg"
   }
@@ -4172,6 +4005,26 @@
     "Adrian Chiarella"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/ekFr4AyEpwyIHK1R3VOYDXN2PqL.jpg"
+  }
+ },
+ {
+  "date": "2026-07-28",
+  "meta": {
+   "id": "tt39643966",
+   "type": "movie",
+   "name": "Mary Oliver: Saved by the Beauty of the World",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "From a lonely childhood to literary fame, her life was shaped by devotion to nature, paying attention, and the long journey toward learning to love and to be loved.  If poetry had a pop icon, Mary Oliver would be it.",
+   "genres": [
+    "Documentary"
+   ],
+   "runtime": "91 min",
+   "poster": "https://image.tmdb.org/t/p/w500/aAZ7Ih2tU65y55CfE0nIFSaow4n.jpg",
+   "director": [
+    "Sasha Waters"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/dUnjTkwLNNWsvx981VcA46toTPi.jpg"
   }
  },
  {
@@ -4429,43 +4282,23 @@
  {
   "date": "2026-07-10",
   "meta": {
-   "id": "tt32151255",
+   "id": "tt28263483",
    "type": "movie",
-   "name": "The Weekend",
-   "releaseInfo": "2024",
+   "name": "Gangland",
+   "releaseInfo": "2025",
    "posterShape": "poster",
-   "description": "This gripping Nigerian thriller will keep you guessing until the very last moment with its unique take on the age-old question: what’s wrong with the in-laws? ​",
+   "description": "A weathered tribal cop and his new trainee must find a ruthless fugitive, whose return to their rural Indigenous reservation has exposed its darkest secrets and could ignite a violent gang war.",
    "genres": [
-    "Drama",
-    "Thriller"
+    "Action",
+    "Crime",
+    "Drama"
    ],
-   "runtime": "117 min",
-   "poster": "https://image.tmdb.org/t/p/w500/gMf764CCh2fVlvNLs8VzsUUQa7O.jpg",
+   "runtime": "104 min",
+   "poster": "https://image.tmdb.org/t/p/w500/zLwuYxDnZ6U64poRnDKFFdwjLcj.jpg",
    "director": [
-    "Daniel Emeke Oriahi"
+    "Vincent Grashaw"
    ],
-   "background": "https://image.tmdb.org/t/p/w1280/2JHlbvWgkRmkmexGBxobMIUJ36G.jpg"
-  }
- },
- {
-  "date": "2026-07-09",
-  "meta": {
-   "id": "tt31015444",
-   "type": "movie",
-   "name": "Direct Action",
-   "releaseInfo": "2024",
-   "posterShape": "poster",
-   "description": "Direct Action documents the everyday of one of the most important activist communities in France in order to see how the success of a radical protest movement can offer a path through the climate crisis facing us all.",
-   "genres": [
-    "Documentary"
-   ],
-   "runtime": "216 min",
-   "poster": "https://image.tmdb.org/t/p/w500/2oHqOdnn0zhwEh2IGHU4djnX8Da.jpg",
-   "director": [
-    "Guillaume Cailleau",
-    "Ben Russell"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/x5N7ufcpoQpPt9K2h8STuSWATvI.jpg"
+   "background": "https://image.tmdb.org/t/p/w1280/f7zRlpm2SRAcTs7jBm32VNIH5KC.jpg"
   }
  },
  {
