@@ -1,75 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt43656794",
-      "type": "movie",
-      "name": "Making Marie Antoinette",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Eleanor Coppola turns her camera on her daughter, Sofia, as she shoots Marie Antoinette. Catching every detail of the behind-the-scenes and on-set action, Eleanor captures the feat of Sofia’s directing a landmark film aged 34, and muses on what it means for a mother to watch her daughter at work.",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime": "86 min",
-      "poster": "https://image.tmdb.org/t/p/w500/1vt7dhpq5dYA5H5VDEf7IITMbSg.jpg",
-      "director": [
-        "Eleanor Coppola"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/x0jpUyJ5ETwRn5LmAKvDzEVHgb7.jpg"
-    },
-    {
-      "id": "tt36733913",
-      "type": "movie",
-      "name": "Everyone Is Lying to You for Money",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "With any and all things crypto being pushed by celebrities, influencers, and politicians alike, actor-turned-author and director Ben McKenzie decides to investigate. Leveraging his celebrity status to gain access to eager prospectors, McKenzie finds himself unraveling the loosely regulated world of cryptocurrency. This skeptical but evenhanded take on the present and future of what we consider money gives a firsthand account of the chaotic financial frontier of our time.",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime": "90 min",
-      "poster": "https://image.tmdb.org/t/p/w500/oWr91tk4m8YS77sGY64Tg7KQsIb.jpg",
-      "director": [
-        "Ben McKenzie"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1zfDdIeGYSwLi7j1sL9HgEEL30V.jpg"
-    },
-    {
-      "id": "tt35489550",
-      "type": "movie",
-      "name": "Les Rêveurs",
-      "releaseInfo": "2025",
-      "posterShape": "poster",
-      "description": "Elisabeth, an actress, leads writing workshops at Necker Hospital with teenagers experiencing severe psychological distress. Through her interactions with them, she revisits her own story: her institutionalization at age 14. Little by little, the memories resurface. And with them, the discovery of theater, which one day saved her.",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": "106 min",
-      "poster": "https://image.tmdb.org/t/p/w500/6W6nKyFSOcHSX1qq4qDsOR8MaSM.jpg",
-      "director": [
-        "Isabelle Carré"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/tMaAiX9Jrv5mj2Ozp7tG8xYp3Nk.jpg"
-    },
-    {
-      "id": "tt37803364",
-      "type": "movie",
-      "name": "Possible Love",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Documentary filmmaker Ye-ji and her wealthy husband Sang-woo cross paths with Ho-seok, a laid-off, traumatized striker, and his wife, Mi-ok. As filming pulls them together, socioeconomic imbalances and unspoken tensions put both marriages to the test.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "167 min",
-      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
-      "director": [
-        "Lee Chang-dong"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg"
-    },
-    {
       "id": "tt39400541",
       "type": "movie",
       "name": "One Year to Live, Buy a Man",
@@ -147,7 +78,7 @@
       "type": "movie",
       "name": "Primetime",
       "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
       "posterShape": "poster",
       "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
@@ -178,7 +109,7 @@
       "director": [
         "Bassam Tariq"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/wafEKS0fnfUsStcsbesKqKMw4Eu.jpg"
     },
     {
       "id": "tt29714073",
@@ -192,7 +123,7 @@
         "Thriller"
       ],
       "runtime": "100 min",
-      "poster": "https://image.tmdb.org/t/p/w500/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/8EbTMbcQP8z8mCbC96rxTBemIPT.jpg",
       "director": [
         "Jonatan Etzler"
       ],
@@ -394,25 +325,6 @@
         "Jorge Michel Grau"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cpNMIRCrDl0sxDL1tHBzfWi0UZC.jpg"
-    },
-    {
-      "id": "tt21740488",
-      "type": "movie",
-      "name": "Junk",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "description": "It’s nighttime in LA: a pill-addled screenwriter struggles with writer’s block; across town, two young drifters with a lost dog search for their stolen car.",
-      "genres": [
-        "Drama",
-        "Comedy",
-        "Crime"
-      ],
-      "runtime": "99 min",
-      "poster": "https://image.tmdb.org/t/p/w500/2eZwRvxLENG4QmawVCR48LlT3xL.jpg",
-      "director": [
-        "Jack Begert"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/nMr0MRxGQPQADYBM25RAwDQrk4B.jpg"
     },
     {
       "id": "tt33998222",
@@ -648,7 +560,7 @@
       "director": [
         "Jennifer Peedom"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/wUe0QbbPDU2BD3L2QnsZlAr55Je.jpg"
     },
     {
       "id": "tt32268992",
@@ -795,7 +707,7 @@
       "director": [
         "Joe Swanberg"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ckDLzhqHG40CoNUwQWrAvzCYRIe.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/s49gYSIvcYCfFGEGj1OiFtLD3tN.jpg"
     },
     {
       "id": "tt35455708",
@@ -974,7 +886,7 @@
       "director": [
         "Adam Meeks"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xrSKUFhwZ6eughI0fYtLUFjnOLc.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/t6zKpTDxHxDqFNajj2duWqg6y78.jpg"
     },
     {
       "id": "tt39150288",
@@ -1193,7 +1105,7 @@
       "director": [
         "Andrew Patterson"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/nBSlvQrDX60rmngwcxMeMq33I9m.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/lDRDylDTbloFPUOARNPGsfoDXre.jpg"
     },
     {
       "id": "tt38589440",
@@ -1358,24 +1270,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/xzY5ZwVZSMMn111DhNcQs2M3J9Q.jpg"
     },
     {
-      "id": "tt28626359",
-      "type": "movie",
-      "name": "Rent Free",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "description": "After hitting emotional and financial rock bottom, best friends Ben and Jordan come up with a scheme to spend an entire year living 'rent free' with the help of friends, family and strangers alike in a rapidly changing Austin.",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": "93 min",
-      "poster": "https://image.tmdb.org/t/p/w500/ejIk8Va0STeI51h05qMTwUfpTNv.jpg",
-      "director": [
-        "Fernando Andrés"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4O19ysqRwoURQf4nkuvC6dzA7mt.jpg"
-    },
-    {
       "id": "tt22852560",
       "type": "movie",
       "name": "The Disappearance of Josef Mengele",
@@ -1435,7 +1329,7 @@
       "name": "The Weight",
       "releaseInfo": "2026",
       "poster": "https://image.tmdb.org/t/p/w500/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/myA2cjsISTbTJQK6HWnZffFJK6j.jpg",
       "posterShape": "poster",
       "description": "When Samuel is torn from his daughter and sent to a brutal prison, Warden Clancy offers him a high-stakes proposition: smuggle gold out of a remote mine with a dangerous crew of prisoners and he’ll win his freedom.",
       "genres": [
@@ -1555,6 +1449,23 @@
         "Chayanop Boonprakob"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/gkb6yj4lRIkOQcLuni8V59YvKex.jpg"
+    },
+    {
+      "id": "tt31382021",
+      "type": "movie",
+      "name": "Levitating",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "In a town where pleasure equals being possessed by spiritual beings, Bayu aspires to be the shaman of a trance party so he can fundraise enough money to prevent an impending eviction.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "119 min",
+      "poster": "https://image.tmdb.org/t/p/w500/o8OCBngD7ded6iieicpDdXsk1xD.jpg",
+      "director": [
+        "Wregas Bhanuteja"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4DUFiYoX7DBTFGrDSyW7lc8Wgm9.jpg"
     },
     {
       "id": "tt39368189",
@@ -1742,57 +1653,149 @@
       "background": "https://image.tmdb.org/t/p/w1280/haq6qT4lrRf7pnNsTddPiF8MvWt.jpg"
     },
     {
-      "id": "tt29808010",
+      "id": "tt35674521",
       "type": "movie",
-      "name": "Milano",
-      "releaseInfo": "2024",
+      "name": "Rose of Nevada",
+      "releaseInfo": "2026",
       "posterShape": "poster",
-      "description": "Alain raises his deaf son Milano alone and wants to give him a better life than he has, but despite the best intentions, his failure becomes apparent. Their father-son relationship comes under pressure when Milano wants to meet his biological mother.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "119 min",
-      "poster": "https://image.tmdb.org/t/p/w500/bpYIfiGFZDC5U1kEPBN4jiVto00.jpg",
-      "director": [
-        "Christina Vandekerckhove"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/lPwM6DdhvIxw0XVk2ofeiCxVLX.jpg"
-    },
-    {
-      "id": "tt26742888",
-      "type": "movie",
-      "name": "The Daughter",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "description": "Seventeen-year-old hearing-impaired Olga, along with her father Roman, stepmother Maryna and younger brother Sashko, is about to embark on a dangerous journey to the west of the country to escape the advancing Russian forces. However, their house is suddenly occupied by enemy soldiers.",
+      "description": "When a fishing boat, the Rose of Nevada, lost with all hands 30 years ago, mysteriously reappears in the old harbour of a forgotten Cornish village, for those who remember, it’s surely a sign. The boat must go out to sea again and maybe then the luck of the devastated village will turn. Young father Nick and enigmatic newcomer Liam join captain Murgey, and they head to sea. But when they return, satisfied with their haul, something is amiss – they’ve slipped back in time, and the villagers greet them as if they are the original crew.",
       "genres": [
         "Drama",
-        "Thriller"
+        "Mystery",
+        "Fantasy"
       ],
-      "runtime": "97 min",
-      "poster": "https://image.tmdb.org/t/p/w500/iq9I3CCFvyQyPQsMLlqtAC6Y2V0.jpg",
+      "runtime": "114 min",
+      "poster": "https://image.tmdb.org/t/p/w500/1x34FPfKP8uYO7LlzopbHpJFGAh.jpg",
       "director": [
-        "Yehor Olesov"
+        "Mark Jenkin"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/2tvI4VlW8mE7UOGQ7JtIKqjj8Ti.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/72k7OKimwdvAfgv3Dcfy1xQ5T2H.jpg"
     },
     {
-      "id": "tt30797042",
+      "id": "tt40001699",
       "type": "movie",
-      "name": "This Life of Mine",
-      "releaseInfo": "2024",
+      "name": "Here the Whole Time",
+      "releaseInfo": "2026",
       "posterShape": "poster",
-      "description": "Barbie, once an attractive, devoted mother and partner, faces newfound challenges as she turns 55, descending into darkness, violence, and absurdity while grappling with her identity, relationships, and life's complexities.",
+      "description": "An insecure teenager's vacation plans are ruined by an unexpected visitor: his neighbor and school crush who will spend two weeks sleeping at his house. The days that promised peace, tranquility and epic series marathons end up bringing a whirlwind of feelings and unresolved issues.",
       "genres": [
         "Comedy",
+        "Romance"
+      ],
+      "runtime": "101 min",
+      "poster": "https://image.tmdb.org/t/p/w500/y3zqa6qmLz2C2bUImOgYs6JxDNT.jpg",
+      "director": [
+        "Daniel Lieff"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bwsGEeiEnKqsZ9vm3G82as8xUu7.jpg"
+    },
+    {
+      "id": "tt33269988",
+      "type": "movie",
+      "name": "The Birthday Party",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "The late 1970s, somewhere in the Mediterranean: Marcos Timoleon, a tycoon, is throwing a lavish, extravagant birthday party for Sofia on his exclusive private island. The party is a perfect excuse for various people in his life to approach him with their own agendas.",
+      "genres": [
         "Drama"
       ],
-      "runtime": "99 min",
-      "poster": "https://image.tmdb.org/t/p/w500/m3LwxOfPHlqe1xiDY8YGdd2XCHa.jpg",
+      "runtime": "103 min",
+      "poster": "https://image.tmdb.org/t/p/w500/sXN4IvB4hM2AYYx9BhdzhokrjvH.jpg",
       "director": [
-        "Sophie Fillières"
+        "Miguel Ángel Jiménez"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/gWyMVLs7YrzRaLWzP9jrSO1Tp1x.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/VhBMTmRt7lFKddjCqFTe0jRa1E.jpg"
+    },
+    {
+      "id": "tt18316986",
+      "type": "movie",
+      "name": "All Night Wrong",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Gary and Ell (a married man with an inferiority complex, and a grieving young widow) meet on a blind date only to wind up stealing a killer's car along with a dead body and $40,000.",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime": "91 min",
+      "poster": "https://image.tmdb.org/t/p/w500/jFN9LcCG4a02wRWm2qfJ6nLY8BO.jpg",
+      "director": [
+        "Jason James"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/qmAcOMXT6oyzHntXvPM5jVUYX2n.jpg"
+    },
+    {
+      "id": "tt33565722",
+      "type": "movie",
+      "name": "A Child of My Own",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Desperate for a baby and burdened by family and societal expectations, a woman fakes a pregnancy and gets tangled in a crime.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "96 min",
+      "poster": "https://image.tmdb.org/t/p/w500/kH2SrPtJY2GS8V3JuRc4QluNdlK.jpg",
+      "director": [
+        "Maite Alberdi"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jJ3SrQoGsCa6xMfbfgB19OazGwX.jpg"
+    },
+    {
+      "id": "tt38504753",
+      "type": "movie",
+      "name": "Conrad & Crab – Idiotic Gems",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Two less-than-splendid members of the judicial police of Perpignan arrive in the small town of Sainte-Marie-aux-Mines to watch over activities at the local gem market fair. In investigating a seemingly trivial matter, they stumble onto a potentially bigger criminal network.",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": "96 min",
+      "poster": "https://image.tmdb.org/t/p/w500/bHlEwrm55rI9DXyQV7PVxHvuoch.jpg",
+      "director": [
+        "Claude Schmitz"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1uAYYlpOqzM61Ml4tURU12tqNQl.jpg"
+    },
+    {
+      "id": "tt23644354",
+      "type": "movie",
+      "name": "Behind the Palm Trees",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Mehdi leads an exemplary life with his family and Selma, his new girlfriend in Marrakech. For the young couple, things are going smoothly until Mehdi meets Marie, a young French woman caught up in the social life of the expatriate community.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": "97 min",
+      "poster": "https://image.tmdb.org/t/p/w500/47k5xBtbReL4lZKBNDUbT0hHWJa.jpg",
+      "director": [
+        "Meryem Benm'Barek-Aloïsi"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jJ9FyTTjBUA2I4flVXK9tVprDal.jpg"
+    },
+    {
+      "id": "tt14173636",
+      "type": "movie",
+      "name": "The Invite",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": "107 min",
+      "poster": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+      "director": [
+        "Olivia Wilde"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg"
     }
   ]
 }

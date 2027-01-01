@@ -291,7 +291,7 @@
       "name": "Club Kid",
       "releaseInfo": "2026",
       "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1Dpk5rfOwzegr9UvpHYpBEMdXSm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
       "posterShape": "poster",
       "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "genres": [
@@ -518,7 +518,7 @@
       "type": "movie",
       "name": "The Only Living Pickpocket in New York",
       "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w500/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
       "posterShape": "poster",
       "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
@@ -564,8 +564,8 @@
       "runtime": "121 min",
       "poster": "https://image.tmdb.org/t/p/w500/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
       "director": [
-        "Kelly O'Sullivan",
-        "Alex Thompson"
+        "Alex Thompson",
+        "Kelly O'Sullivan"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg"
     },
@@ -634,23 +634,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt32020174",
-      "type": "movie",
-      "name": "The Return of the Projectionist",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "description": "There may be a 50-year age difference between Samid and Ayaz, but they share a passion for film. Both are brimming with ideas to revive the cinema in their village in the hills of Azerbaijan. Once the long-awaited Holy Grail – a projector bulb – arrives after many months, the cinema is packed out with locals... But will the magic work?",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime": "88 min",
-      "poster": "https://image.tmdb.org/t/p/w500/39J1m2NKBipY7ptSh0aCOm3o1k7.jpg",
-      "director": [
-        "Orkhan Aghazadeh"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eepT3IcSikHsRv4R3oXdV6JjGQ1.jpg"
-    },
-    {
       "id": "tt38973703",
       "type": "movie",
       "name": "Proxies",
@@ -689,6 +672,23 @@
       "background": "https://image.tmdb.org/t/p/w1280/w0NT4cX6nwFeOXnfyTO193phWdR.jpg"
     },
     {
+      "id": "tt27541205",
+      "type": "movie",
+      "name": "Queen at Sea",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "121 min",
+      "poster": "https://image.tmdb.org/t/p/w500/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
+      "director": [
+        "Lance Hammer"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/308iVAhH5ByQb0wvaJmY3o79apn.jpg"
+    },
+    {
       "id": "tt36957857",
       "type": "movie",
       "name": "Jean-Michel Basquiat",
@@ -705,23 +705,6 @@
         "Viridiana Lieberman"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/2Nv7OisWCeSOvQClWG1iYewzf8I.jpg"
-    },
-    {
-      "id": "tt27541205",
-      "type": "movie",
-      "name": "Queen at Sea",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "121 min",
-      "poster": "https://image.tmdb.org/t/p/w500/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
-      "director": [
-        "Lance Hammer"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/308iVAhH5ByQb0wvaJmY3o79apn.jpg"
     },
     {
       "id": "tt39196981",
@@ -863,7 +846,7 @@
         "Thriller"
       ],
       "runtime": "149 min",
-      "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
       "director": [
         "Jithu Madhavan"
       ],
@@ -958,6 +941,23 @@
       "background": "https://image.tmdb.org/t/p/w1280/yT93VVTM1Fj79pIbnPWPRwOVTgU.jpg"
     },
     {
+      "id": "tt39132432",
+      "type": "movie",
+      "name": "Seized",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "94 min",
+      "poster": "https://image.tmdb.org/t/p/w500/urer0sUAMuerqJ5j8TxZPCyKCOW.jpg",
+      "director": [
+        "Sharon Liese"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wfegr3ygaiVoajN6oazXVxpuj4F.jpg"
+    },
+    {
       "id": "tt30343084",
       "type": "movie",
       "name": "Out Standing",
@@ -974,23 +974,6 @@
         "Mélanie Charbonneau"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/sqsOmG3dTCFvzY14vDPiHkxyu4d.jpg"
-    },
-    {
-      "id": "tt39132432",
-      "type": "movie",
-      "name": "Seized",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution.",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime": "94 min",
-      "poster": "https://image.tmdb.org/t/p/w500/urer0sUAMuerqJ5j8TxZPCyKCOW.jpg",
-      "director": [
-        "Sharon Liese"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wfegr3ygaiVoajN6oazXVxpuj4F.jpg"
     },
     {
       "id": "tt37596354",
@@ -1108,6 +1091,23 @@
       "background": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg"
     },
     {
+      "id": "tt35410859",
+      "type": "movie",
+      "name": "Fjord",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "147 min",
+      "poster": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+      "director": [
+        "Cristian Mungiu"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg"
+    },
+    {
       "id": "tt29611136",
       "type": "movie",
       "name": "Wicker",
@@ -1126,23 +1126,6 @@
         "Alex Huston Fischer"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg"
-    },
-    {
-      "id": "tt35410859",
-      "type": "movie",
-      "name": "Fjord",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "147 min",
-      "poster": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
-      "director": [
-        "Cristian Mungiu"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg"
     },
     {
       "id": "tt9213874",
@@ -1250,25 +1233,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/A8ZP4aE0gq9FrHydF9HU4LCmrtF.jpg"
     },
     {
-      "id": "tt27811096",
-      "type": "movie",
-      "name": "Jim's Story",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "description": "Aymeric runs into Florence, a former coworker, one evening in Saint-Claude in the Haut-Jura. She is six months pregnant and single. When she gives birth to Jim, Aymeric is there. They spend happy years together until Christophe, Jim's biological father, shows up... It could be the start of a melodrama, it's also the start of an odyssey into fatherhood.",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": "101 min",
-      "poster": "https://image.tmdb.org/t/p/w500/tUqCflwDzyPwmv8J5rUrVLoQUY.jpg",
-      "director": [
-        "Arnaud Larrieu",
-        "Jean-Marie Larrieu"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1umiZBQ6oUbyKATwyxAVRlDELnd.jpg"
-    },
-    {
       "id": "tt14129116",
       "type": "movie",
       "name": "A Talent for Murder",
@@ -1344,23 +1308,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/raTby3MY67GCHiF1S0VSwq01fds.jpg"
     },
     {
-      "id": "tt32277931",
-      "type": "movie",
-      "name": "A Samurai in Time",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "description": "A samurai who gets hit by lightning wakes up to find himself on a film set in the present day and starts to work as an extra on samurai films.",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": "131 min",
-      "poster": "https://image.tmdb.org/t/p/w500/oQbxGmLOqZrFLxLrfeIU4TGaOiU.jpg",
-      "director": [
-        "Junichi Yasuda"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/tTUr3JaMRhA7Jt64lmrskF7xNRO.jpg"
-    },
-    {
       "id": "tt34798706",
       "type": "movie",
       "name": "Extra Geography",
@@ -1414,23 +1361,6 @@
         "Dempsey Bryk"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/ru6NaKq9ORiB1vKf2ZfoA6RzIeS.jpg"
-    },
-    {
-      "id": "tt12965010",
-      "type": "movie",
-      "name": "Eureka",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "description": "A cowboy arrives in a town in search of his daughter, a native policewoman arrests various offenders in a snowy landscape, while her niece, a basketball coach, reunites with her grandfather for a decisive journey that will shape her future, and a bird flies through time and space and begins to enter the minds and dreams of a native tribe in the Amazon jungle.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "147 min",
-      "poster": "https://image.tmdb.org/t/p/w500/99pfXDBLpsZBJOYsuj2r75h1UwC.jpg",
-      "director": [
-        "Lisandro Alonso"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/iKyuqk26v044M9Zba18dkYciNlA.jpg"
     },
     {
       "id": "tt37964037",
@@ -1637,6 +1567,75 @@
         "Chris Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/kRGZNEcXcQMplFIANHLMAi4v2My.jpg"
+    },
+    {
+      "id": "tt43656794",
+      "type": "movie",
+      "name": "Making Marie Antoinette",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Eleanor Coppola turns her camera on her daughter, Sofia, as she shoots Marie Antoinette. Catching every detail of the behind-the-scenes and on-set action, Eleanor captures the feat of Sofia’s directing a landmark film aged 34, and muses on what it means for a mother to watch her daughter at work.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "86 min",
+      "poster": "https://image.tmdb.org/t/p/w500/1vt7dhpq5dYA5H5VDEf7IITMbSg.jpg",
+      "director": [
+        "Eleanor Coppola"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/x0jpUyJ5ETwRn5LmAKvDzEVHgb7.jpg"
+    },
+    {
+      "id": "tt36733913",
+      "type": "movie",
+      "name": "Everyone Is Lying to You for Money",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "With any and all things crypto being pushed by celebrities, influencers, and politicians alike, actor-turned-author and director Ben McKenzie decides to investigate. Leveraging his celebrity status to gain access to eager prospectors, McKenzie finds himself unraveling the loosely regulated world of cryptocurrency. This skeptical but evenhanded take on the present and future of what we consider money gives a firsthand account of the chaotic financial frontier of our time.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "90 min",
+      "poster": "https://image.tmdb.org/t/p/w500/oWr91tk4m8YS77sGY64Tg7KQsIb.jpg",
+      "director": [
+        "Ben McKenzie"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1zfDdIeGYSwLi7j1sL9HgEEL30V.jpg"
+    },
+    {
+      "id": "tt35489550",
+      "type": "movie",
+      "name": "Les Rêveurs",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "Elisabeth, an actress, leads writing workshops at Necker Hospital with teenagers experiencing severe psychological distress. Through her interactions with them, she revisits her own story: her institutionalization at age 14. Little by little, the memories resurface. And with them, the discovery of theater, which one day saved her.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": "106 min",
+      "poster": "https://image.tmdb.org/t/p/w500/6W6nKyFSOcHSX1qq4qDsOR8MaSM.jpg",
+      "director": [
+        "Isabelle Carré"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tMaAiX9Jrv5mj2Ozp7tG8xYp3Nk.jpg"
+    },
+    {
+      "id": "tt37803364",
+      "type": "movie",
+      "name": "Possible Love",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Documentary filmmaker Ye-ji and her wealthy husband Sang-woo cross paths with Ho-seok, a laid-off, traumatized striker, and his wife, Mi-ok. As filming pulls them together, socioeconomic imbalances and unspoken tensions put both marriages to the test.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "167 min",
+      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+      "director": [
+        "Lee Chang-dong"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg"
     }
   ]
 }

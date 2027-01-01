@@ -1,151 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt35674521",
-      "type": "movie",
-      "name": "Rose of Nevada",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "When a fishing boat, the Rose of Nevada, lost with all hands 30 years ago, mysteriously reappears in the old harbour of a forgotten Cornish village, for those who remember, it’s surely a sign. The boat must go out to sea again and maybe then the luck of the devastated village will turn. Young father Nick and enigmatic newcomer Liam join captain Murgey, and they head to sea. But when they return, satisfied with their haul, something is amiss – they’ve slipped back in time, and the villagers greet them as if they are the original crew.",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Fantasy"
-      ],
-      "runtime": "114 min",
-      "poster": "https://image.tmdb.org/t/p/w500/1x34FPfKP8uYO7LlzopbHpJFGAh.jpg",
-      "director": [
-        "Mark Jenkin"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/72k7OKimwdvAfgv3Dcfy1xQ5T2H.jpg"
-    },
-    {
-      "id": "tt40001699",
-      "type": "movie",
-      "name": "Here the Whole Time",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "An insecure teenager's vacation plans are ruined by an unexpected visitor: his neighbor and school crush who will spend two weeks sleeping at his house. The days that promised peace, tranquility and epic series marathons end up bringing a whirlwind of feelings and unresolved issues.",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "runtime": "101 min",
-      "poster": "https://image.tmdb.org/t/p/w500/y3zqa6qmLz2C2bUImOgYs6JxDNT.jpg",
-      "director": [
-        "Daniel Lieff"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bwsGEeiEnKqsZ9vm3G82as8xUu7.jpg"
-    },
-    {
-      "id": "tt33269988",
-      "type": "movie",
-      "name": "The Birthday Party",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "The late 1970s, somewhere in the Mediterranean: Marcos Timoleon, a tycoon, is throwing a lavish, extravagant birthday party for Sofia on his exclusive private island. The party is a perfect excuse for various people in his life to approach him with their own agendas.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "103 min",
-      "poster": "https://image.tmdb.org/t/p/w500/sXN4IvB4hM2AYYx9BhdzhokrjvH.jpg",
-      "director": [
-        "Miguel Ángel Jiménez"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/VhBMTmRt7lFKddjCqFTe0jRa1E.jpg"
-    },
-    {
-      "id": "tt18316986",
-      "type": "movie",
-      "name": "All Night Wrong",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Gary and Ell (a married man with an inferiority complex, and a grieving young widow) meet on a blind date only to wind up stealing a killer's car along with a dead body and $40,000.",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Thriller"
-      ],
-      "runtime": "91 min",
-      "poster": "https://image.tmdb.org/t/p/w500/jFN9LcCG4a02wRWm2qfJ6nLY8BO.jpg",
-      "director": [
-        "Jason James"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/qmAcOMXT6oyzHntXvPM5jVUYX2n.jpg"
-    },
-    {
-      "id": "tt33565722",
-      "type": "movie",
-      "name": "A Child of My Own",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Desperate for a baby and burdened by family and societal expectations, a woman fakes a pregnancy and gets tangled in a crime.",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime": "96 min",
-      "poster": "https://image.tmdb.org/t/p/w500/kH2SrPtJY2GS8V3JuRc4QluNdlK.jpg",
-      "director": [
-        "Maite Alberdi"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jJ3SrQoGsCa6xMfbfgB19OazGwX.jpg"
-    },
-    {
-      "id": "tt38504753",
-      "type": "movie",
-      "name": "Conrad & Crab – Idiotic Gems",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Two less-than-splendid members of the judicial police of Perpignan arrive in the small town of Sainte-Marie-aux-Mines to watch over activities at the local gem market fair. In investigating a seemingly trivial matter, they stumble onto a potentially bigger criminal network.",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "runtime": "96 min",
-      "poster": "https://image.tmdb.org/t/p/w500/bHlEwrm55rI9DXyQV7PVxHvuoch.jpg",
-      "director": [
-        "Claude Schmitz"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1uAYYlpOqzM61Ml4tURU12tqNQl.jpg"
-    },
-    {
-      "id": "tt23644354",
-      "type": "movie",
-      "name": "Behind the Palm Trees",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Mehdi leads an exemplary life with his family and Selma, his new girlfriend in Marrakech. For the young couple, things are going smoothly until Mehdi meets Marie, a young French woman caught up in the social life of the expatriate community.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "runtime": "97 min",
-      "poster": "https://image.tmdb.org/t/p/w500/47k5xBtbReL4lZKBNDUbT0hHWJa.jpg",
-      "director": [
-        "Meryem Benm'Barek-Aloïsi"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jJ9FyTTjBUA2I4flVXK9tVprDal.jpg"
-    },
-    {
-      "id": "tt14173636",
-      "type": "movie",
-      "name": "The Invite",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "runtime": "107 min",
-      "poster": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
-      "director": [
-        "Olivia Wilde"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg"
-    },
-    {
       "id": "tt36834010",
       "type": "movie",
       "name": "Gail Daughtry and the Celebrity Sex Pass",
@@ -253,8 +108,8 @@
       "runtime": "112 min",
       "poster": "https://image.tmdb.org/t/p/w500/2Sfvl3ZgSoGPxBxOiAGoIaOsG97.jpg",
       "director": [
-        "Romane Gueret",
-        "Lise Akoka"
+        "Lise Akoka",
+        "Romane Gueret"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/zhnMS3Adt7w6uliwE5hpAEfhpcT.jpg"
     },
@@ -383,6 +238,23 @@
         "Adrian Chiarella"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/ekFr4AyEpwyIHK1R3VOYDXN2PqL.jpg"
+    },
+    {
+      "id": "tt39643966",
+      "type": "movie",
+      "name": "Mary Oliver: Saved by the Beauty of the World",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "From a lonely childhood to literary fame, her life was shaped by devotion to nature, paying attention, and the long journey toward learning to love and to be loved.  If poetry had a pop icon, Mary Oliver would be it.",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": "91 min",
+      "poster": "https://image.tmdb.org/t/p/w500/aAZ7Ih2tU65y55CfE0nIFSaow4n.jpg",
+      "director": [
+        "Sasha Waters"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dUnjTkwLNNWsvx981VcA46toTPi.jpg"
     },
     {
       "id": "tt34754710",
@@ -601,40 +473,23 @@
       "background": "https://image.tmdb.org/t/p/w1280/98uiDns59GUw26SQSCFmuSHTki3.jpg"
     },
     {
-      "id": "tt32151255",
+      "id": "tt28263483",
       "type": "movie",
-      "name": "The Weekend",
-      "releaseInfo": "2024",
+      "name": "Gangland",
+      "releaseInfo": "2025",
       "posterShape": "poster",
-      "description": "This gripping Nigerian thriller will keep you guessing until the very last moment with its unique take on the age-old question: what’s wrong with the in-laws? ​",
+      "description": "A weathered tribal cop and his new trainee must find a ruthless fugitive, whose return to their rural Indigenous reservation has exposed its darkest secrets and could ignite a violent gang war.",
       "genres": [
-        "Drama",
-        "Thriller"
+        "Action",
+        "Crime",
+        "Drama"
       ],
-      "runtime": "117 min",
-      "poster": "https://image.tmdb.org/t/p/w500/gMf764CCh2fVlvNLs8VzsUUQa7O.jpg",
+      "runtime": "104 min",
+      "poster": "https://image.tmdb.org/t/p/w500/zLwuYxDnZ6U64poRnDKFFdwjLcj.jpg",
       "director": [
-        "Daniel Emeke Oriahi"
+        "Vincent Grashaw"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/2JHlbvWgkRmkmexGBxobMIUJ36G.jpg"
-    },
-    {
-      "id": "tt31015444",
-      "type": "movie",
-      "name": "Direct Action",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "description": "Direct Action documents the everyday of one of the most important activist communities in France in order to see how the success of a radical protest movement can offer a path through the climate crisis facing us all.",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime": "216 min",
-      "poster": "https://image.tmdb.org/t/p/w500/2oHqOdnn0zhwEh2IGHU4djnX8Da.jpg",
-      "director": [
-        "Guillaume Cailleau",
-        "Ben Russell"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/x5N7ufcpoQpPt9K2h8STuSWATvI.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/f7zRlpm2SRAcTs7jBm32VNIH5KC.jpg"
     },
     {
       "id": "tt35591633",
