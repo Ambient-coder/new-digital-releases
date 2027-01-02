@@ -1,23 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt36834010",
-      "type": "movie",
-      "name": "Gail Daughtry and the Celebrity Sex Pass",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "After her fiance sleeps with his celebrity crush, Kansas hairdresser Gail heads to Hollywood to even the score with her own famous fantasy — Jon Hamm.",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": "94 min",
-      "poster": "https://image.tmdb.org/t/p/w500/98T4bnMjJs71WOVZoeY8edZhfgZ.jpg",
-      "director": [
-        "David Wain"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7Mmzdcq0NDPlIt79WwtUMYa1zjI.jpg"
-    },
-    {
       "id": "tt38906892",
       "type": "movie",
       "name": "Night Nurse",
@@ -517,23 +500,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt33763941/img",
       "background": "https://images.metahub.space/background/medium/tt33763941/img",
       "posterShape": "poster"
-    },
-    {
-      "id": "tt38256117",
-      "type": "movie",
-      "name": "Easy Girl",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Spending every evening in a new and mysterious stranger’s bed, capricious transient Nore agrees to move into a spare room eagerly offered to her by Jonna, a reserved medical student. Against the odds, this unlikely pair finds solace in each other and fall into an intoxicating pattern of partying hard at night with the local men vying for their attention. As their relationship intensifies, Nore’s troubled past comes to light and threatens to dismantle the blissfully ignorant, inexplicably jubilant lifestyle they’ve built together.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "122 min",
-      "poster": "https://image.tmdb.org/t/p/w500/9e3tub2Bqjlh8w9W6uncOGfrR7c.jpg",
-      "director": [
-        "Hille Norden"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zqBi91lpVw1zGZD8xWQc19kIkth.jpg"
     }
   ]
 }

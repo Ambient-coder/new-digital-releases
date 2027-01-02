@@ -20,6 +20,24 @@
       "background": "https://image.tmdb.org/t/p/w1280/apOAqQBb8gBLQW8UX2JWBgiG3tq.jpg"
     },
     {
+      "id": "tt39814688",
+      "type": "movie",
+      "name": "Santiago: The Camino Therapy",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "Fred and Adam have nothing in common. Yet, they will meet while walking the Way of St. James as a form of spiritual path.",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "runtime": "113 min",
+      "poster": "https://image.tmdb.org/t/p/w500/4FaoBpDtzhZk9R907epSN5WCelq.jpg",
+      "director": [
+        "Yann Samuell"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lW9uSLT4t7trf1rG0nnOj14AoXT.jpg"
+    },
+    {
       "id": "tt31450459",
       "type": "movie",
       "name": "Digger",
@@ -484,7 +502,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "posterShape": "poster",
-      "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "description": "An unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, refusing to let anyone else play the lead against seemingly impossible odds. The result is the ultimate underdog story behind the ultimate underdog movie.",
       "genres": [
         "Drama",
         "History"
@@ -672,23 +690,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/w0NT4cX6nwFeOXnfyTO193phWdR.jpg"
     },
     {
-      "id": "tt27541205",
-      "type": "movie",
-      "name": "Queen at Sea",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "121 min",
-      "poster": "https://image.tmdb.org/t/p/w500/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
-      "director": [
-        "Lance Hammer"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/308iVAhH5ByQb0wvaJmY3o79apn.jpg"
-    },
-    {
       "id": "tt36957857",
       "type": "movie",
       "name": "Jean-Michel Basquiat",
@@ -705,6 +706,23 @@
         "Viridiana Lieberman"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/2Nv7OisWCeSOvQClWG1iYewzf8I.jpg"
+    },
+    {
+      "id": "tt27541205",
+      "type": "movie",
+      "name": "Queen at Sea",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "description": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "121 min",
+      "poster": "https://image.tmdb.org/t/p/w500/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
+      "director": [
+        "Lance Hammer"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/308iVAhH5ByQb0wvaJmY3o79apn.jpg"
     },
     {
       "id": "tt39196981",
@@ -941,6 +959,24 @@
       "background": "https://image.tmdb.org/t/p/w1280/yT93VVTM1Fj79pIbnPWPRwOVTgU.jpg"
     },
     {
+      "id": "tt30343084",
+      "type": "movie",
+      "name": "Out Standing",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "description": "Officer Sandra Perron resigns from the Canadian military after a controversial photo surfaces. Adapting to civilian life amidst an investigation, she denies abuse allegations despite evidence suggesting mistreatment within her unit.",
+      "genres": [
+        "History",
+        "Drama"
+      ],
+      "runtime": "106 min",
+      "poster": "https://image.tmdb.org/t/p/w500/gQRaEoRd1fv1A3orWOA9AdSrIjz.jpg",
+      "director": [
+        "Mélanie Charbonneau"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sqsOmG3dTCFvzY14vDPiHkxyu4d.jpg"
+    },
+    {
       "id": "tt39132432",
       "type": "movie",
       "name": "Seized",
@@ -958,22 +994,22 @@
       "background": "https://image.tmdb.org/t/p/w1280/wfegr3ygaiVoajN6oazXVxpuj4F.jpg"
     },
     {
-      "id": "tt30343084",
+      "id": "tt38983842",
       "type": "movie",
-      "name": "Out Standing",
-      "releaseInfo": "2025",
+      "name": "One in a Million",
+      "releaseInfo": "2026",
       "posterShape": "poster",
-      "description": "Officer Sandra Perron resigns from the Canadian military after a controversial photo surfaces. Adapting to civilian life amidst an investigation, she denies abuse allegations despite evidence suggesting mistreatment within her unit.",
+      "description": "Filmed over 10 years, one girl's epic journey from Syria to Germany and back again. She and her family navigate war, exile, and heartbreak in a foreign land, illuminating the complexities of the refugee experience.",
       "genres": [
-        "History",
-        "Drama"
+        "Documentary"
       ],
-      "runtime": "106 min",
-      "poster": "https://image.tmdb.org/t/p/w500/gQRaEoRd1fv1A3orWOA9AdSrIjz.jpg",
+      "runtime": "107 min",
+      "poster": "https://image.tmdb.org/t/p/w500/r7dTyRmgmtSqlh6jGfyz6QE6puS.jpg",
       "director": [
-        "Mélanie Charbonneau"
+        "Itab Azzam",
+        "Jack Macinnes"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/sqsOmG3dTCFvzY14vDPiHkxyu4d.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/cr3Pk2bWdQQBpfvQD2xV4sL0I7p.jpg"
     },
     {
       "id": "tt37596354",
@@ -999,24 +1035,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt34890576/img",
       "background": "https://images.metahub.space/background/medium/tt34890576/img",
       "posterShape": "poster"
-    },
-    {
-      "id": "tt34386754",
-      "type": "movie",
-      "name": "Once Upon a Time in the Middle East",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Seeking a fresh start, chef Xu Fu travels to the Middle East to support his family and repay his debts. Alongside restaurant manager Ma Junsheng, he transforms the struggling Dragon Restaurant into a thriving business. But when war engulfs the city, their hard-won success is shattered and the restaurant becomes a refuge for those caught in the conflict. As danger closes in, Xu Fu must risk everything to protect his newfound community and preserve a small beacon of hope amid the devastation.",
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "runtime": "141 min",
-      "poster": "https://image.tmdb.org/t/p/w500/uS5RSCYHw9DJFZ0mMLJaPnuKNjA.jpg",
-      "director": [
-        "Wen Muye"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/x4sR1INMC2cy66mrP2HHF10eju1.jpg"
     },
     {
       "id": "tt33382323",
@@ -1150,17 +1168,9 @@
       "type": "movie",
       "name": "Big Girls Don't Cry",
       "releaseInfo": "2026",
-      "poster": "https://image.tmdb.org/t/p/w500/cuChyQhIhDvEBQqqszcAlBlw61H.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5SXqcE79Jn210KsFgIyIy7t1Kdo.jpg",
-      "posterShape": "poster",
-      "description": "Over one transformative summer in rural New Zealand in 2006, 14-year-old Sid discovers desire, identity, and the internet as she imitates the people she longs to be loved by.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "99 min",
-      "director": [
-        "Paloma Schneideman"
-      ]
+      "poster": "https://images.metahub.space/poster/medium/tt36867663/img",
+      "background": "https://images.metahub.space/background/medium/tt36867663/img",
+      "posterShape": "poster"
     },
     {
       "id": "tt33402927",
@@ -1619,23 +1629,6 @@
         "Isabelle Carré"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/tMaAiX9Jrv5mj2Ozp7tG8xYp3Nk.jpg"
-    },
-    {
-      "id": "tt37803364",
-      "type": "movie",
-      "name": "Possible Love",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "description": "Documentary filmmaker Ye-ji and her wealthy husband Sang-woo cross paths with Ho-seok, a laid-off, traumatized striker, and his wife, Mi-ok. As filming pulls them together, socioeconomic imbalances and unspoken tensions put both marriages to the test.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "167 min",
-      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
-      "director": [
-        "Lee Chang-dong"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg"
     }
   ]
 }
