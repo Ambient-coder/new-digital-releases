@@ -22,6 +22,27 @@
   }
  },
  {
+  "date": "2026-12-29",
+  "meta": {
+   "id": "tt39814688",
+   "type": "movie",
+   "name": "Santiago: The Camino Therapy",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Fred and Adam have nothing in common. Yet, they will meet while walking the Way of St. James as a form of spiritual path.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "runtime": "113 min",
+   "poster": "https://image.tmdb.org/t/p/w500/4FaoBpDtzhZk9R907epSN5WCelq.jpg",
+   "director": [
+    "Yann Samuell"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/lW9uSLT4t7trf1rG0nnOj14AoXT.jpg"
+  }
+ },
+ {
   "date": "2026-12-25",
   "meta": {
    "id": "tt35233952",
@@ -396,7 +417,7 @@
    "name": "I Play Rocky",
    "releaseInfo": "2026",
    "posterShape": "poster",
-   "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+   "description": "An unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, refusing to let anyone else play the lead against seemingly impossible odds. The result is the ultimate underdog story behind the ultimate underdog movie.",
    "genres": [
     "Drama",
     "History"
@@ -586,26 +607,6 @@
  {
   "date": "2026-12-11",
   "meta": {
-   "id": "tt27541205",
-   "type": "movie",
-   "name": "Queen at Sea",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "121 min",
-   "poster": "https://image.tmdb.org/t/p/w500/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
-   "director": [
-    "Lance Hammer"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/308iVAhH5ByQb0wvaJmY3o79apn.jpg"
-  }
- },
- {
-  "date": "2026-12-11",
-  "meta": {
    "id": "tt36957857",
    "type": "movie",
    "name": "Jean-Michel Basquiat",
@@ -622,6 +623,26 @@
     "Viridiana Lieberman"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/2Nv7OisWCeSOvQClWG1iYewzf8I.jpg"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "meta": {
+   "id": "tt27541205",
+   "type": "movie",
+   "name": "Queen at Sea",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
+   "genres": [
+    "Drama"
+   ],
+   "runtime": "121 min",
+   "poster": "https://image.tmdb.org/t/p/w500/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
+   "director": [
+    "Lance Hammer"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/308iVAhH5ByQb0wvaJmY3o79apn.jpg"
   }
  },
  {
@@ -878,26 +899,6 @@
  {
   "date": "2026-12-01",
   "meta": {
-   "id": "tt39132432",
-   "type": "movie",
-   "name": "Seized",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution.",
-   "genres": [
-    "Documentary"
-   ],
-   "runtime": "94 min",
-   "poster": "https://image.tmdb.org/t/p/w500/urer0sUAMuerqJ5j8TxZPCyKCOW.jpg",
-   "director": [
-    "Sharon Liese"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/wfegr3ygaiVoajN6oazXVxpuj4F.jpg"
-  }
- },
- {
-  "date": "2026-12-01",
-  "meta": {
    "id": "tt30343084",
    "type": "movie",
    "name": "Out Standing",
@@ -919,6 +920,47 @@
  {
   "date": "2026-12-01",
   "meta": {
+   "id": "tt39132432",
+   "type": "movie",
+   "name": "Seized",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution.",
+   "genres": [
+    "Documentary"
+   ],
+   "runtime": "94 min",
+   "poster": "https://image.tmdb.org/t/p/w500/urer0sUAMuerqJ5j8TxZPCyKCOW.jpg",
+   "director": [
+    "Sharon Liese"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/wfegr3ygaiVoajN6oazXVxpuj4F.jpg"
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "meta": {
+   "id": "tt38983842",
+   "type": "movie",
+   "name": "One in a Million",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "Filmed over 10 years, one girl's epic journey from Syria to Germany and back again. She and her family navigate war, exile, and heartbreak in a foreign land, illuminating the complexities of the refugee experience.",
+   "genres": [
+    "Documentary"
+   ],
+   "runtime": "107 min",
+   "poster": "https://image.tmdb.org/t/p/w500/r7dTyRmgmtSqlh6jGfyz6QE6puS.jpg",
+   "director": [
+    "Itab Azzam",
+    "Jack Macinnes"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/cr3Pk2bWdQQBpfvQD2xV4sL0I7p.jpg"
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "meta": {
    "id": "tt37596354",
    "type": "movie",
    "name": "The Heart of Eternity",
@@ -933,27 +975,6 @@
    "director": [
     "Louise Chevillotte"
    ]
-  }
- },
- {
-  "date": "2026-11-27",
-  "meta": {
-   "id": "tt34386754",
-   "type": "movie",
-   "name": "Once Upon a Time in the Middle East",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Seeking a fresh start, chef Xu Fu travels to the Middle East to support his family and repay his debts. Alongside restaurant manager Ma Junsheng, he transforms the struggling Dragon Restaurant into a thriving business. But when war engulfs the city, their hard-won success is shattered and the restaurant becomes a refuge for those caught in the conflict. As danger closes in, Xu Fu must risk everything to protect his newfound community and preserve a small beacon of hope amid the devastation.",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "runtime": "141 min",
-   "poster": "https://image.tmdb.org/t/p/w500/uS5RSCYHw9DJFZ0mMLJaPnuKNjA.jpg",
-   "director": [
-    "Wen Muye"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/x4sR1INMC2cy66mrP2HHF10eju1.jpg"
   }
  },
  {
@@ -1081,26 +1102,6 @@
     "Alex Goyette"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg"
-  }
- },
- {
-  "date": "2026-11-24",
-  "meta": {
-   "id": "tt36867663",
-   "type": "movie",
-   "name": "Big Girls Don't Cry",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Over one transformative summer in rural New Zealand in 2006, 14-year-old Sid discovers desire, identity, and the internet as she imitates the people she longs to be loved by.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "99 min",
-   "poster": "https://image.tmdb.org/t/p/w500/cuChyQhIhDvEBQqqszcAlBlw61H.jpg",
-   "director": [
-    "Paloma Schneideman"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/5SXqcE79Jn210KsFgIyIy7t1Kdo.jpg"
   }
  },
  {
@@ -1659,28 +1660,6 @@
  {
   "date": "2026-11-05",
   "meta": {
-   "id": "tt39400541",
-   "type": "movie",
-   "name": "One Year to Live, Buy a Man",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Given a year to live, frugal 40-year-old Yui finally lets herself spend: \"buying\" nightclub host Sena. What begins as a contract takes an unexpected turn.",
-   "genres": [
-    "Romance",
-    "Drama",
-    "Comedy"
-   ],
-   "runtime": "109 min",
-   "poster": "https://image.tmdb.org/t/p/w500/fez7kLyGzpowduJapTFZZ1feCS0.jpg",
-   "director": [
-    "Hiroki Kazama"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/6vGH7JZFLzFawpwCcnNweF8j3KD.jpg"
-  }
- },
- {
-  "date": "2026-11-05",
-  "meta": {
    "id": "tt39163238",
    "type": "movie",
    "name": "When a Witness Recants",
@@ -2207,26 +2186,6 @@
  {
   "date": "2026-10-19",
   "meta": {
-   "id": "tt38263629",
-   "type": "movie",
-   "name": "Mag Mag",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "The revenge story of a woman whose partner is murdered by a ghost, and who will soon discover the true identity of the one she must avenge.",
-   "genres": [
-    "Horror"
-   ],
-   "runtime": "112 min",
-   "poster": "https://image.tmdb.org/t/p/w500/fS8ODtNJhhqWbFMmT3cWvFz9Khl.jpg",
-   "director": [
-    "Yuriyan Retriever"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/g01fDs0AeLU50yCy92jsxCCkEHN.jpg"
-  }
- },
- {
-  "date": "2026-10-19",
-  "meta": {
    "id": "tt38266673",
    "type": "movie",
    "name": "Your Letter",
@@ -2242,9 +2201,31 @@
    "runtime": "98 min",
    "poster": "https://image.tmdb.org/t/p/w500/lC6PjARz6pq2kDpbnfkefytKf7O.jpg",
    "director": [
-    "Kim Yong-hwan"
+    "Kim Young-hwan"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/thsAU92Ei2Nbm38ZdkvHI8xLaSc.jpg"
+  }
+ },
+ {
+  "date": "2026-10-19",
+  "meta": {
+   "id": "tt38263629",
+   "type": "movie",
+   "name": "Mag Mag",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "The revenge story of a woman whose partner is murdered by a ghost, and who will soon discover the true identity of the one she must avenge.",
+   "genres": [
+    "Horror",
+    "Comedy",
+    "Romance"
+   ],
+   "runtime": "112 min",
+   "poster": "https://image.tmdb.org/t/p/w500/fS8ODtNJhhqWbFMmT3cWvFz9Khl.jpg",
+   "director": [
+    "Yuriyan Retriever"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/g01fDs0AeLU50yCy92jsxCCkEHN.jpg"
   }
  },
  {
@@ -2484,27 +2465,6 @@
  {
   "date": "2026-10-13",
   "meta": {
-   "id": "tt36639400",
-   "type": "movie",
-   "name": "The Last Blossom",
-   "releaseInfo": "2025",
-   "posterShape": "poster",
-   "description": "An elderly inmate serving a life sentence awaits a lonely death in solitary—until a voice calls out to him. It belongs to a balsam flower, Housenka, that speaks like a human. Through their 'conversation', the old man reflects on the life he's led.",
-   "genres": [
-    "Animation",
-    "Drama"
-   ],
-   "runtime": "91 min",
-   "poster": "https://image.tmdb.org/t/p/w500/pFQrsh38XqJ31zZ9zQ3rrb7EepD.jpg",
-   "director": [
-    "Baku Kinoshita"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/q9BznLtUUuHfHzyT3NOKzqM6oxz.jpg"
-  }
- },
- {
-  "date": "2026-10-13",
-  "meta": {
    "id": "tt37818327",
    "type": "movie",
    "name": "The Sun Never Sets",
@@ -2522,6 +2482,27 @@
     "Joe Swanberg"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/s49gYSIvcYCfFGEGj1OiFtLD3tN.jpg"
+  }
+ },
+ {
+  "date": "2026-10-13",
+  "meta": {
+   "id": "tt36639400",
+   "type": "movie",
+   "name": "The Last Blossom",
+   "releaseInfo": "2025",
+   "posterShape": "poster",
+   "description": "An elderly inmate serving a life sentence awaits a lonely death in solitary—until a voice calls out to him. It belongs to a balsam flower, Housenka, that speaks like a human. Through their 'conversation', the old man reflects on the life he's led.",
+   "genres": [
+    "Animation",
+    "Drama"
+   ],
+   "runtime": "91 min",
+   "poster": "https://image.tmdb.org/t/p/w500/pFQrsh38XqJ31zZ9zQ3rrb7EepD.jpg",
+   "director": [
+    "Baku Kinoshita"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/q9BznLtUUuHfHzyT3NOKzqM6oxz.jpg"
   }
  },
  {
@@ -2711,26 +2692,6 @@
     "Christin Freitag"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/8ADvnUHcEyt2247A1EL9WK4IdMI.jpg"
-  }
- },
- {
-  "date": "2026-10-02",
-  "meta": {
-   "id": "tt36981462",
-   "type": "movie",
-   "name": "Union County",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "Assigned to a county-mandated drug court program, Cody Parsons embarks on the tenuous journey toward recovery amid the opioid epidemic in rural Ohio.",
-   "genres": [
-    "Drama"
-   ],
-   "runtime": "97 min",
-   "poster": "https://image.tmdb.org/t/p/w500/1HW5lVwsuLo6CHW3i9Cm240jLL2.jpg",
-   "director": [
-    "Adam Meeks"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/t6zKpTDxHxDqFNajj2duWqg6y78.jpg"
   }
  },
  {
@@ -3458,6 +3419,28 @@
  {
   "date": "2026-08-21",
   "meta": {
+   "id": "tt37540328",
+   "type": "movie",
+   "name": "Back to the 90s",
+   "releaseInfo": "2026",
+   "posterShape": "poster",
+   "description": "When a mysterious glitch sends a rising boyband back to 1995 - just days before the biggest showcase of their lives - the five friends race to reverse the time slip. But as unexpected connections form and the past pulls them in deeper, getting home means confronting what they're willing to leave behind - and who they truly are to each other.",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Music"
+   ],
+   "runtime": "92 min",
+   "poster": "https://image.tmdb.org/t/p/w500/2T0j25ofU6aUei6J6ek2hlTL1wc.jpg",
+   "director": [
+    "Facundo Scalerandi"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/wJaqJIBZB8D5rPTwQDnGyhTX6RB.jpg"
+  }
+ },
+ {
+  "date": "2026-08-21",
+  "meta": {
    "id": "tt36543744",
    "type": "movie",
    "name": "Bouchra",
@@ -3476,28 +3459,6 @@
     "Meriem Bennani"
    ],
    "background": "https://image.tmdb.org/t/p/w1280/zWK4BJMWFqlTQqa6S5Ta2kWJ8jE.jpg"
-  }
- },
- {
-  "date": "2026-08-21",
-  "meta": {
-   "id": "tt37540328",
-   "type": "movie",
-   "name": "Back to the 90s",
-   "releaseInfo": "2026",
-   "posterShape": "poster",
-   "description": "When a mysterious glitch sends a rising boyband back to 1995 - just days before the biggest showcase of their lives - the five friends race to reverse the time slip. But as unexpected connections form and the past pulls them in deeper, getting home means confronting what they're willing to leave behind - and who they truly are to each other.",
-   "genres": [
-    "Comedy",
-    "Romance",
-    "Music"
-   ],
-   "runtime": "92 min",
-   "poster": "https://image.tmdb.org/t/p/w500/2T0j25ofU6aUei6J6ek2hlTL1wc.jpg",
-   "director": [
-    "Facundo Scalerandi"
-   ],
-   "background": "https://image.tmdb.org/t/p/w1280/wJaqJIBZB8D5rPTwQDnGyhTX6RB.jpg"
   }
  },
  {
